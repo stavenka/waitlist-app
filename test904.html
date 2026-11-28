@@ -369,9 +369,9 @@ async function manualNew(){busy=true;state='manual';document.body.classList.add(
     // room, which opens a field for its name
     '<label>Room</label><div class="seg rseg" data-k="roomtype"><button type="button" data-v="any"></button><button type="button" data-v="exact">A specific room</button></div><div class="rexact" style="display:none"><input name="room" placeholder="Room name, e.g. Deluxe Double Room"></div>'+
     '<label>Breakfast</label>'+seg('breakfast')+'<label>Free cancellation</label>'+seg('cancel')+
-    '<label>'+L('Your currency')+'</label><select name="cur">'+opt(CUR_TOP)+'<option disabled>──────────</option>'+opt(CUR_REST)+'</select>'+
+    '<label>'+L('Your currency')+'</label>'+curSelect()+
     '<div class="err"></div><button class="go" type="button">'+L("Get me the world's lowest price")+'</button>';
-  f.elements.cur.value=myCurrency();
+  // No currency is chosen in advance (the user, 28-11-2026)
   {const lp=f.querySelector('.rseg button[data-v=any]'),gs=f.elements.guests,upd=()=>{const n=+gs.value;lp.textContent='Lowest-priced for\u00a0'+n+'\u00a0guest'+(n>1?'s':'')};gs.addEventListener('change',upd);upd();
    f.querySelectorAll('.rseg button').forEach(x=>x.addEventListener('click',()=>{const ex=f.querySelector('.rexact');ex.style.display=x.dataset.v==='exact'?'block':'none';if(x.dataset.v==='exact')f.elements.room.focus()}))}
   f.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('button').forEach(x=>x.onclick=()=>{g.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===x));g.dataset.v=x.dataset.v}));
@@ -383,6 +383,7 @@ async function manualNew(){busy=true;state='manual';document.body.classList.add(
     if(segv('roomtype')==='exact'&&!v('room')){err.textContent='Please add the room name';f.elements.room.focus();return}
     if(!segv('breakfast')){err.textContent='Please choose whether breakfast is included';return}
     if(!segv('cancel')){err.textContent='Please choose whether free cancellation is included';return}
+    if(!v('cur')){err.textContent="Please choose the currency you'd like to pay in";return}
     const day=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
     const c=v('cur'),sym=(CUR_TOP.find(x=>x[0]===c)||[0,0,c+' '])[2];
     f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';
@@ -630,7 +631,7 @@ async function browserPrompt(){busy=true;document.body.classList.add('nofield');
   b.querySelectorAll('u').forEach(u=>{if(u===b.querySelector('u')){const a=document.createElement('a');a.href=CWS_URL;a.target='_blank';a.rel='noopener';a.style.color='inherit';u.replaceWith(a);a.appendChild(u)}});
   down();busy=false}
 async function installPrompt(line,mode){if(IS_MOBILE)return mobilePrompt();if(NO_CHROME)return browserPrompt();busy=true;document.body.classList.add('nofield');const m1=await say(line);
-  let b;if(mode==='new'||mode==='manual'){await say("This will allow me to fully prepare bookings for you",{logo:false});b=await say("It takes [u]3 clicks[/u] and is free",{logo:false})}
+  let b;if(mode==='new'||mode==='manual'){b=await say("It takes [u]3 clicks[/u] and is free",{logo:false})}
   else b=await say("This will allow me to work in a separate tab in this browser",{logo:false});
   const btn=document.createElement('button');btn.className='btn light';btn.textContent=L('Continue');b.appendChild(btn);down();busy=false;
   btn.onclick=()=>install(btn,mode);
