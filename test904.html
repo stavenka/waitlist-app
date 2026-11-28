@@ -159,6 +159,9 @@ body{padding-left:270px;transition:padding .25s ease}body.sbclosed{padding-left:
 .mform .seg button{flex:1;height:40px;border:0;background:rgb(255,255,255);font:500 14px Inter,sans-serif;color:rgb(63,58,74);cursor:pointer}.mform .seg button+button{border-left:1px solid rgb(217,214,222)}
 .mform .seg button.on{background:rgb(35,32,41);color:rgb(255,255,255)}.mform .price{display:flex;gap:10px}.mform .price select{flex:0 0 230px}
 .mform .rexact{margin-top:10px}
+.mform .fix{display:flex;align-items:center;height:42px;box-sizing:border-box;padding:0 14px;border:1px solid rgb(217,214,222);border-radius:10px;background:rgb(246,245,248);font:600 15px Inter,sans-serif;color:rgb(28,26,36);white-space:nowrap}
+.mform.one{margin-top:14px;max-width:420px}
+.mform.one .row label{margin-top:0}
 .mform .err{color:rgb(180,40,40);font-size:13px;min-height:18px;margin-top:10px}.mform .go{margin-top:6px;width:100%;height:46px;border:0;border-radius:12px;background:rgb(35,32,41);color:rgb(255,255,255);font:600 15px Inter,sans-serif;cursor:pointer}
 @media (max-width:560px){.mform .price{flex-direction:column}.mform .price select{flex:none}}
 </style></head><body>
@@ -444,11 +447,20 @@ function parse(t){const T=t.replace(/[ \t]+/g,' ');const L=T.split(/\n+/).map(s=
   const toDate=s=>{if(!s)return null;const x=new Date(s+(/\d{4}$/.test(s)?'':' '+new Date().getFullYear()));return isNaN(x)?null:x};
   const ci=toDate(out.checkin),co=toDate(out.checkout);
   if(ci&&nights&&(!co||co<=ci)){const n=new Date(ci);n.setDate(n.getDate()+nights);out.checkout=n.getDate()+' '+n.toLocaleString('en-GB',{month:'short'})+' '+n.getFullYear()}
-  m=T.match(/(\d+)\s*adults?/i);if(m)out.adults=+m[1];m=T.match(/(\d+)\s*(children|child|kids?)/i);if(m&&+m[1]>0)out.children=+m[1];
-  m=T.match(/\d+\s*nights?,\s*([^\n]{3,60})/i);if(m)out.room=m[1].trim();
-  m=T.match(/Total(?: price| cost)?\s*:?\s*([€£$])\s?([\d.,]+)/i)||T.match(/Total(?: price| cost)?\s*:?\s*([\d.,]+)\s?(EUR|GBP|USD|€|£|\$)/i);
-  if(m){if(/[€£$]/.test(m[1])){out.cur=m[1];out.total=parseFloat(m[2].replace(/,/g,''))}else{out.cur={EUR:'€',GBP:'£',USD:'$'}[m[2]]||m[2];out.total=parseFloat(m[1].replace(/,/g,''))}}
-  if(/breakfast[^\n]{0,40}included/i.test(T))out.breakfast='Included';
+  m=T.match(/(\d+)\s*adults?/i)||T.match(/(\d+)\s*(?:guests?|people|persons?|travell?ers?)\b/i);if(m&&+m[1]>0)out.adults=+m[1];m=T.match(/(\d+)\s*(children|child|kids?)/i);if(m&&+m[1]>0)out.children=+m[1];
+  m=T.match(/\d+\s*nights?,\s*([^\n]{3,60})/i)||T.match(/(?:^|\n)\s*(?:room(?: type| name)?|your room|accommodation type)\s*[:\-]?\s+([^\n]{3,60})/i);if(m)out.room=m[1].trim();
+  // Price and currency are read separately: a total without a currency keeps the total, and the other way round (the user, 28-11-2026)
+  const CODES='USD|EUR|GBP|CAD|CHF|AUD|AED|BRL|CNY|CZK|DKK|HKD|HUF|IDR|ILS|INR|JPY|KRW|MXN|MYR|NOK|NZD|PHP|PLN|SAR|SEK|SGD|THB|TRY|ZAR',SYM='€|£|\\$|¥|₹|₺|₩|₪|฿';
+  const SYMCODE={'€':'EUR','£':'GBP','$':'USD','¥':'JPY','₹':'INR','₺':'TRY','₩':'KRW','₪':'ILS','฿':'THB'};
+  const PL=/(?:total(?: price| cost| amount)?|amount paid|price|you paid|paid)[^\n\d€£$¥₹₺₩₪฿]{0,25}/i.source;
+  m=null;for(const pl of [/(?:total(?: price| cost| amount)?|amount paid|you paid)[^\n\d€£$¥₹₺₩₪฿]{0,25}/i.source,PL]){m=T.match(new RegExp(pl+'(?:('+CODES+')|('+SYM+'))?\\s?([\\d][\\d.,\\s]*\\d|\\d)\\s?(?:('+CODES+')|('+SYM+'))?','i'));if(m)break}
+  if(m){const raw=m[3].replace(/\s/g,'');const n=/[.,]\d{2}$/.test(raw)?parseFloat(raw.slice(0,-3).replace(/[.,]/g,'')+'.'+raw.slice(-2)):parseFloat(raw.replace(/[.,]/g,''));if(n>0)out.total=n;
+    const c=(m[1]||m[4]||'').toUpperCase(),y=m[2]||m[5];if(c)out.cur=(CUR_TOP.find(x=>x[0]===c)||[0,0,c+' '])[2];else if(y)out.cur=y}
+  if(!out.cur){const l=L.find(l=>/total|price|paid|amount/i.test(l)&&(new RegExp('\\b('+CODES+')\\b|'+SYM)).test(l));if(l){const x=l.match(new RegExp('\\b('+CODES+')\\b|('+SYM+')'));out.cur=x[1]?(CUR_TOP.find(z=>z[0]===x[1].toUpperCase())||[0,0,x[1].toUpperCase()+' '])[2]:x[2]}}
+  if(/breakfast[^\n]{0,40}\bnot included|no breakfast|without breakfast|breakfast\s*[:\-]?\s*(?:no|none|excluded)\b|room only/i.test(T))out.breakfast='Not included';
+  else if(/breakfast[^\n]{0,40}included|breakfast\s*[:\-]?\s*(?:yes|included)|including breakfast|with breakfast|bed (?:and|&) breakfast|breakfast buffet included/i.test(T))out.breakfast='Included';
+  if(/non[\s-]?refundable|not refundable|no refunds?\b|non[\s-]?cancell?able|cannot be cancell?ed|no free cancellation/i.test(T))out.cancel='Not included';
+  else if(/free cancell?ation|cancel for free|fully refundable|cancell?ation\s*[:\-]?\s*free/i.test(T))out.cancel='Included';
   return out}
 async function ocr(src){const img=new Image();img.src=src;await img.decode();const s=Math.max(1,Math.min(4,2000/img.width));const c=document.createElement('canvas');c.width=img.width*s;c.height=img.height*s;const x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(img,0,0,c.width,c.height);
   const {data}=await Tesseract.recognize(c,'eng');return data.text}
@@ -494,8 +506,72 @@ async function readConfirmation({text,img}){busy=true;state='reading';
   const m=document.createElement('div');m.className='msg';m.innerHTML='<span class="lg">'+MARK+'</span><div class="b">Reading your reservation<span class="dots"></span></div>';log.appendChild(m);down();
   let t=text||'';try{if(img)t=await ocr(img)}catch(e){t=''}
   const p=parse(t);p.ota=/booking\.com/i.test(t)?'Booking':/expedia/i.test(t)?'Expedia':/agoda/i.test(t)?'Agoda':/hotels\.com/i.test(t)?'Hotels.com':'your booking';booking=p;m.remove();
-  if(!p.hotel||!p.checkin){busy=false;return failRead()}
-  afterBooking(p,/non[\s-]?refundable|not refundable|no refunds?\b|non[\s-]?cancell?able|cannot be cancell?ed|no free cancellation/i.test(t))}
+  // A hotel by name from the hotel lists, when the email doesn't say it in a way the parser knows
+  if(!p.hotel&&t){try{const h=await findHotel(t);if(h)p.hotel=h}catch(e){}if(!p.hotel){const br=findBrand(t);if(br)p.hotel=br}}
+  if(!p.hotel){busy=false;return failRead()}
+  const miss=missingOf(p);busy=false;if(miss.length)return askMissing(p,miss);
+  afterBooking(p,p.cancel==='Not included')}
+// Part of the reservation read (the user, 28-11-2026). The hotel was found; each of the other 7 details that wasn't is asked:
+// 4 or more missing, or the room among them, in one table with only those fields; otherwise one by one in the chat,
+// each with only the control that gives an exact answer (the chat field stays hidden).
+function missingOf(p){const m=[];if(!(p.adults>0))m.push('guests');if(!p.checkin||!p.checkout)m.push('dates');if(!p.room)m.push('room');
+  if(!p.breakfast)m.push('breakfast');if(!p.cancel)m.push('cancel');if(!(p.total>0))m.push('price');if(!p.cur)m.push('cur');return m}
+const symOf=c=>(CUR_TOP.find(x=>x[0]===c)||[0,0,c+' '])[2];
+const curSelect=()=>'<select name="cur"><option value="" selected disabled>'+L('Currency')+'</option>'+[...CUR_TOP,['',''],...CUR_REST].map(([c,n,s])=>c?'<option value="'+c+'">'+c+' · '+n+(s?' ('+s.trim()+')':'')+'</option>':'<option disabled>──────────</option>').join('')+'</select>';
+const isoDay=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const escH=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+function segWire(f){f.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('button').forEach(x=>x.onclick=()=>{g.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===x));g.dataset.v=x.dataset.v}))}
+function askMissing(p,miss){state='manual';document.body.classList.add('nofield');
+  if(miss.length>=4||miss.includes('room'))return askTable(p,miss);return askSteps(p,miss)}
+async function askTable(p,miss){busy=true;
+  const m=await say("Hmm, I couldn't detect the following from your reservation - please enter:");
+  const seg=k=>'<div class="seg" data-k="'+k+'"><button type="button" data-v="Included">Included</button><button type="button" data-v="Not included">Not included</button></div>';
+  const has=k=>miss.includes(k);let h='';
+  if(has('guests'))h+='<label>Number of guests</label><select name="guests"><option value="" selected disabled>'+L('Choose')+'</option>'+[1,2,3,4,5,6,7,8].map(n=>'<option value="'+n+'">'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>';
+  if(has('dates'))h+='<div class="row"><div><label>Check-in</label><input name="in" type="date"></div><div><label>Check-out</label><input name="out" type="date"></div></div>';
+  if(has('room'))h+='<label>Name of your room</label><input name="room" placeholder="e.g. Deluxe Double Room">';
+  if(has('breakfast'))h+='<label>Breakfast</label>'+seg('breakfast');
+  if(has('cancel'))h+='<label>Free cancellation</label>'+seg('cancel');
+  if(has('price')||has('cur'))h+='<label>Price you paid</label><div class="price">'+(has('cur')?curSelect():'<span class="fix">'+escH(p.cur.trim())+'</span>')+(has('price')?'<input name="total" inputmode="decimal" placeholder="0.00">':'<span class="fix">'+fmt(p.total)+'</span>')+'</div>';
+  const f=document.createElement('form');f.className='mform';f.onsubmit=e=>e.preventDefault();
+  f.innerHTML=h+'<div class="err"></div><button class="go" type="button">Continue</button>';segWire(f);
+  f.querySelector('.go').onclick=()=>{const v=n=>(f.elements[n]?f.elements[n].value:'').trim(),err=f.querySelector('.err'),segv=k=>f.querySelector('.seg[data-k="'+k+'"]').dataset.v||'';
+    if(has('guests')&&!v('guests')){err.textContent='Please choose the number of guests';return}
+    if(has('dates')){if(!v('in')||!v('out')){err.textContent='Please add both dates';return}if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}}
+    if(has('room')&&!v('room')){err.textContent='Please add the room name';return}
+    if(has('breakfast')&&!segv('breakfast')){err.textContent='Please choose whether breakfast is included';return}
+    if(has('cancel')&&!segv('cancel')){err.textContent='Please choose whether free cancellation is included';return}
+    const total=has('price')?parseFloat(v('total').replace(/[^\d.]/g,'')):p.total;
+    if(has('cur')&&!v('cur')||has('price')&&!(total>0)){err.textContent=has('cur')&&has('price')?'Please add the price and its currency':has('cur')?'Please choose the currency':'Please add the price you paid';return}
+    if(has('guests'))p.adults=+v('guests');if(has('dates')){p.checkin=isoDay(v('in'));p.checkout=isoDay(v('out'))}if(has('room'))p.room=v('room');
+    if(has('breakfast'))p.breakfast=segv('breakfast');if(has('cancel'))p.cancel=segv('cancel');p.total=total;if(has('cur'))p.cur=symOf(v('cur'));
+    f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';
+    me(L('Done'));afterBooking(p,p.cancel==='Not included')};
+  (m.querySelector('.b')||m).appendChild(f);
+  const mm=(m.closest&&m.closest('.msg'))||m;mm.style.scrollMarginTop='90px';setTimeout(()=>mm.scrollIntoView({behavior:'smooth',block:'start'}),120);busy=false}
+// One question at a time; each resolves only with an exact answer
+async function askSteps(p,miss){
+  const steps=miss.includes('price')&&miss.includes('cur')?miss.filter(k=>k!=='cur').map(k=>k==='price'?'pricecur':k):miss;
+  const NAME={guests:'the number of guests',dates:'the dates',breakfast:'breakfast',cancel:'free cancellation',price:'the price paid',pricecur:'the price paid and its currency',cur:'the currency'};
+  const Q={guests:'How many guests is this reservation for?',dates:'What check-in and check-out dates is this reservation for?',breakfast:'Was breakfast included in the price?',cancel:'Was free cancellation included in the price?',price:'What was the full price for that reservation?',pricecur:'What was the full price for that reservation?',cur:'What currency is that amount in the reservation?'};
+  for(const k of steps){busy=true;await say("Hmm, I couldn't detect "+NAME[k]+" from your reservation");const b=await say(Q[k],{logo:false});busy=false;
+    await new Promise(done=>{
+      if(k==='breakfast'||k==='cancel'){chips([['Yes',()=>{p[k]='Included';done()}],['No',()=>{p[k]='Not included';done()}]]);return}
+      const f=document.createElement('form');f.className='mform one';f.onsubmit=e=>e.preventDefault();let h='';
+      if(k==='guests')h='<select name="guests"><option value="" selected disabled>'+L('Choose')+'</option>'+[1,2,3,4,5,6,7,8].map(n=>'<option value="'+n+'">'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>';
+      if(k==='dates')h='<div class="row"><div><label>Check-in</label><input name="in" type="date"></div><div><label>Check-out</label><input name="out" type="date"></div></div>';
+      if(k==='price')h='<div class="price"><span class="fix">'+escH(p.cur.trim())+'</span><input name="total" inputmode="decimal" placeholder="0.00"></div>';
+      if(k==='pricecur')h='<div class="price">'+curSelect()+'<input name="total" inputmode="decimal" placeholder="0.00"></div>';
+      if(k==='cur')h='<div class="price">'+curSelect()+'<span class="fix">'+fmt(p.total)+'</span></div>';
+      f.innerHTML=h+'<div class="err"></div><button class="go" type="button">Continue</button>';
+      f.querySelector('.go').onclick=()=>{const v=n=>(f.elements[n]?f.elements[n].value:'').trim(),err=f.querySelector('.err');let echo='';
+        if(k==='guests'){if(!v('guests')){err.textContent='Please choose the number of guests';return}p.adults=+v('guests');echo=v('guests')+' guest'+(+v('guests')>1?'s':'')}
+        if(k==='dates'){if(!v('in')||!v('out')){err.textContent='Please add both dates';return}if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}p.checkin=isoDay(v('in'));p.checkout=isoDay(v('out'));echo=p.checkin+' – '+p.checkout}
+        if(k==='price'||k==='pricecur'){const t=parseFloat(v('total').replace(/[^\d.]/g,''));if(k==='pricecur'&&(!v('cur')||!(t>0))){err.textContent='Please add the price and its currency';return}if(!(t>0)){err.textContent='Please add the price you paid';return}p.total=t;if(k==='pricecur')p.cur=symOf(v('cur'));echo=p.cur+fmt(t)}
+        if(k==='cur'){if(!v('cur')){err.textContent='Please choose the currency';return}p.cur=symOf(v('cur'));echo=p.cur+fmt(p.total)}
+        f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';me(echo);done()};
+      b.appendChild(f);down()})}
+  afterBooking(p,p.cancel==='Not included')}
 // What was booked, then the search (the reservation as read, or as typed into the form).
 async function afterBooking(p,nonref){busy=true;booking=p;
   const rows=[['Hotel',p.hotel],['Check-in',p.checkin],['Check-out',p.checkout||'–'],['Guests',(p.adults||'?')+' adult'+((p.adults||2)>1?'s':'')+(p.children?', '+p.children+' children':'')]];
