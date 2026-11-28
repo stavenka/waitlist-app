@@ -490,13 +490,15 @@ async function failRead(){readFails++;busy=true;state='await_conf';
     '<label>Number of guests</label><select name="guests">'+[1,2,3,4,5].map(n=>'<option value="'+n+'"'+(n===2?' selected':'')+'>'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>'+
     '<label>Name of your room</label><input name="room" placeholder="e.g. Deluxe Double Room">'+
     '<label>Breakfast</label>'+seg('breakfast')+'<label>Free cancellation</label>'+seg('cancel')+
-    '<label>Price you paid</label><div class="price"><select name="cur">'+opt(CUR_TOP)+'<option disabled>──────────</option>'+opt(CUR_REST)+'</select><input name="total" inputmode="decimal" placeholder="0.00"></div>'+
+    '<label>Price you paid</label><div class="price">'+curSelect()+'<input name="total" inputmode="decimal" placeholder="0.00"></div>'+
     '<div class="err"></div><button class="go" type="button">Continue</button>';
   f.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('button').forEach(x=>x.onclick=()=>{g.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===x));g.dataset.v=x.dataset.v}));
   f.querySelector('.go').onclick=()=>{const v=n=>f.elements[n].value.trim(),err=f.querySelector('.err');
     const total=parseFloat(v('total').replace(/[^\d.]/g,''));
     if(!v('hotel')||!v('in')||!v('out')||!(total>0)){err.textContent='Please add the hotel name, check-in/check-out dates and the price you paid';return}
     if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}
+    // No currency is chosen in advance (the user, 28-11-2026)
+    if(!v('cur')){err.textContent='Please choose the currency you paid in';return}
     const segv=k=>f.querySelector('.seg[data-k="'+k+'"]').dataset.v||'';
     if(!segv('breakfast')){err.textContent='Please choose whether breakfast is included';return}
     if(!segv('cancel')){err.textContent='Please choose whether free cancellation is included';return}
