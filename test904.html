@@ -223,7 +223,7 @@ function richChars(t){const out=[];let f={b:0,u:0,g:0},i=0;while(i<t.length){
   if(t.startsWith('[green]',i)){f={...f,g:1};i+=7;continue}if(t.startsWith('[/green]',i)){f={...f,g:0};i+=8;continue}out.push([t[i],f]);i++}return out}
 function richHtml(cs,n){const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');const wrap=(f,s)=>{let x=esc(s);if(f.i)x='<i>'+x+'</i>';if(f.m)x='<span class="mvp">'+x+'</span>';if(f.u)x='<u>'+x+'</u>';if(f.g)x='<span class="g">'+x+'</span>';if(f.b)x='<b>'+x+'</b>';return x};
   let h='',cur=null,buf='';for(let i=0;i<n;i++){const [c,f]=cs[i];if(cur&&cur!==f){h+=wrap(cur,buf);buf=''}cur=f;buf+=c}if(cur)h+=wrap(cur,buf);return h}
-async function typeInto(node,str){const cs=richChars(str);for(let i=1;i<=cs.length;i++){node.innerHTML=richHtml(cs,i);if(i%20===1)down();await sleep(SPEED);if(cs[i-1][1].p)await sleep(1000)}}
+async function typeInto(node,str){const cs=richChars(str);for(let i=1;i<=cs.length;i++){node.innerHTML=richHtml(cs,i);if(i%20===1)down();await sleep(SPEED);if(cs[i-1][1].p)await sleep(500)}}
 // Replies in the language the user writes in (the user, 27-11-2026): English, French, Spanish, Italian, Portuguese and
 // Russian. Each message sets the language when its words make it clear; otherwise the last one stays. L() turns an English
 // line into the current language, also lines with names or numbers in them ({0}, {1}).
