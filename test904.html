@@ -364,7 +364,7 @@ async function manualNew(){busy=true;state='manual';document.body.classList.add(
   const f=document.createElement('form');f.className='mform';f.onsubmit=e=>e.preventDefault();
   f.innerHTML='<label>Hotel name</label><input name="hotel" placeholder="e.g. Hilton '+(searchCity?searchCity.replace(/[<"&]/g,''):'Paris Opera')+'">'+
     '<div class="row"><div><label>Check-in</label><input name="in" type="date"></div><div><label>Check-out</label><input name="out" type="date"></div></div>'+
-    '<label>Number of guests</label><select name="guests">'+[1,2,3,4,5,6,7,8].map(n=>'<option value="'+n+'"'+(n===2?' selected':'')+'>'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>'+
+    '<label>Number of guests</label><select name="guests">'+[1,2,3,4,5].map(n=>'<option value="'+n+'"'+(n===2?' selected':'')+'>'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>'+
     // Room (the user, 28-11-2026): one of two, required - the lowest-priced room for the guests chosen above, or a specific
     // room, which opens a field for its name
     '<label>Room</label><div class="seg rseg" data-k="roomtype"><button type="button" data-v="any"></button><button type="button" data-v="exact">A specific room</button></div><div class="rexact" style="display:none"><input name="room" placeholder="Room name, e.g. Deluxe Double Room"></div>'+
@@ -486,7 +486,7 @@ async function failRead(){readFails++;busy=true;state='await_conf';
   const f=document.createElement('form');f.className='mform';f.onsubmit=e=>e.preventDefault();
   f.innerHTML='<label>Hotel name</label><input name="hotel" placeholder="e.g. Hilton Paris Opera">'+
     '<div class="row"><div><label>Check-in</label><input name="in" type="date"></div><div><label>Check-out</label><input name="out" type="date"></div></div>'+
-    '<label>Number of guests</label><select name="guests">'+[1,2,3,4,5,6,7,8].map(n=>'<option value="'+n+'"'+(n===2?' selected':'')+'>'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>'+
+    '<label>Number of guests</label><select name="guests">'+[1,2,3,4,5].map(n=>'<option value="'+n+'"'+(n===2?' selected':'')+'>'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>'+
     '<label>Name of your room</label><input name="room" placeholder="e.g. Deluxe Double Room">'+
     '<label>Breakfast</label>'+seg('breakfast')+'<label>Free cancellation</label>'+seg('cancel')+
     '<label>Price you paid</label><div class="price"><select name="cur">'+opt(CUR_TOP)+'<option disabled>──────────</option>'+opt(CUR_REST)+'</select><input name="total" inputmode="decimal" placeholder="0.00"></div>'+
@@ -532,7 +532,7 @@ async function askTable(p,miss){busy=true;
   const m=await say("Hmm, I couldn't detect the following from your reservation - please enter:");
   const seg=k=>'<div class="seg" data-k="'+k+'"><button type="button" data-v="Included">Included</button><button type="button" data-v="Not included">Not included</button></div>';
   const has=k=>miss.includes(k);let h='';
-  if(has('guests'))h+='<label>Number of guests</label><select name="guests"><option value="" selected disabled>'+L('Choose')+'</option>'+[1,2,3,4,5,6,7,8].map(n=>'<option value="'+n+'">'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>';
+  if(has('guests'))h+='<label>Number of guests</label><select name="guests"><option value="" selected disabled>'+L('Choose')+'</option>'+[1,2,3,4,5].map(n=>'<option value="'+n+'">'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>';
   if(has('dates'))h+='<div class="row"><div><label>Check-in</label><input name="in" type="date"></div><div><label>Check-out</label><input name="out" type="date"></div></div>';
   if(has('room'))h+='<label>Name of your room</label><input name="room" placeholder="e.g. Deluxe Double Room">';
   if(has('breakfast'))h+='<label>Breakfast</label>'+seg('breakfast');
@@ -563,7 +563,7 @@ async function askSteps(p,miss){
     await new Promise(done=>{
       if(k==='breakfast'||k==='cancel'){chips([['Yes',()=>{p[k]='Included';done()}],['No',()=>{p[k]='Not included';done()}]]);return}
       const f=document.createElement('form');f.className='mform one';f.onsubmit=e=>e.preventDefault();let h='';
-      if(k==='guests')h='<select name="guests"><option value="" selected disabled>'+L('Choose')+'</option>'+[1,2,3,4,5,6,7,8].map(n=>'<option value="'+n+'">'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>';
+      if(k==='guests')h='<select name="guests"><option value="" selected disabled>'+L('Choose')+'</option>'+[1,2,3,4,5].map(n=>'<option value="'+n+'">'+n+' guest'+(n>1?'s':'')+'</option>').join('')+'</select>';
       if(k==='dates')h='<div class="row"><div><label>Check-in</label><input name="in" type="date"></div><div><label>Check-out</label><input name="out" type="date"></div></div>';
       if(k==='price')h='<div class="price"><span class="fix">'+escH(p.cur.trim())+'</span><input name="total" inputmode="decimal" placeholder="0.00"></div>';
       if(k==='pricecur')h='<div class="price">'+curSelect()+'<input name="total" inputmode="decimal" placeholder="0.00"></div>';
