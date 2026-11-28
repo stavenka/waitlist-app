@@ -376,7 +376,7 @@ async function manualNew(){busy=true;state='manual';document.body.classList.add(
    f.querySelectorAll('.rseg button').forEach(x=>x.addEventListener('click',()=>{const ex=f.querySelector('.rexact');ex.style.display=x.dataset.v==='exact'?'block':'none';if(x.dataset.v==='exact')f.elements.room.focus()}))}
   f.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('button').forEach(x=>x.onclick=()=>{g.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===x));g.dataset.v=x.dataset.v}));
   f.querySelector('.go').onclick=()=>{const v=n=>f.elements[n].value.trim(),err=f.querySelector('.err');
-    if(!v('hotel')||!v('in')||!v('out')){err.textContent='Please add the hotel name and both dates';return}
+    if(!v('hotel')||!v('in')||!v('out')){err.textContent='Please add the hotel name and check-in/check-out dates';return}
     if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}
     const segv=k=>f.querySelector('.seg[data-k="'+k+'"]').dataset.v||'';
     if(!segv('roomtype')){err.textContent='Please choose the room';return}
@@ -494,7 +494,7 @@ async function failRead(){readFails++;busy=true;state='await_conf';
   f.querySelectorAll('.seg').forEach(g=>g.querySelectorAll('button').forEach(x=>x.onclick=()=>{g.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===x));g.dataset.v=x.dataset.v}));
   f.querySelector('.go').onclick=()=>{const v=n=>f.elements[n].value.trim(),err=f.querySelector('.err');
     const total=parseFloat(v('total').replace(/[^\d.]/g,''));
-    if(!v('hotel')||!v('in')||!v('out')||!(total>0)){err.textContent='Please add the hotel name, both dates and the price you paid';return}
+    if(!v('hotel')||!v('in')||!v('out')||!(total>0)){err.textContent='Please add the hotel name, check-in/check-out dates and the price you paid';return}
     if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}
     const segv=k=>f.querySelector('.seg[data-k="'+k+'"]').dataset.v||'';
     if(!segv('breakfast')){err.textContent='Please choose whether breakfast is included';return}
@@ -542,7 +542,7 @@ async function askTable(p,miss){busy=true;
   f.innerHTML=h+'<div class="err"></div><button class="go" type="button">Continue</button>';segWire(f);
   f.querySelector('.go').onclick=()=>{const v=n=>(f.elements[n]?f.elements[n].value:'').trim(),err=f.querySelector('.err'),segv=k=>f.querySelector('.seg[data-k="'+k+'"]').dataset.v||'';
     if(has('guests')&&!v('guests')){err.textContent='Please choose the number of guests';return}
-    if(has('dates')){if(!v('in')||!v('out')){err.textContent='Please add both dates';return}if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}}
+    if(has('dates')){if(!v('in')||!v('out')){err.textContent='Please add check-in/check-out dates';return}if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}}
     if(has('room')&&!v('room')){err.textContent='Please add the room name';return}
     if(has('breakfast')&&!segv('breakfast')){err.textContent='Please choose whether breakfast is included';return}
     if(has('cancel')&&!segv('cancel')){err.textContent='Please choose whether free cancellation is included';return}
@@ -571,7 +571,7 @@ async function askSteps(p,miss){
       f.innerHTML=h+'<div class="err"></div><button class="go" type="button">Continue</button>';
       f.querySelector('.go').onclick=()=>{const v=n=>(f.elements[n]?f.elements[n].value:'').trim(),err=f.querySelector('.err');let echo='';
         if(k==='guests'){if(!v('guests')){err.textContent='Please choose the number of guests';return}p.adults=+v('guests');echo=v('guests')+' guest'+(+v('guests')>1?'s':'')}
-        if(k==='dates'){if(!v('in')||!v('out')){err.textContent='Please add both dates';return}if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}p.checkin=isoDay(v('in'));p.checkout=isoDay(v('out'));echo=p.checkin+' – '+p.checkout}
+        if(k==='dates'){if(!v('in')||!v('out')){err.textContent='Please add check-in/check-out dates';return}if(v('out')<=v('in')){err.textContent='Check-out should be after check-in';return}p.checkin=isoDay(v('in'));p.checkout=isoDay(v('out'));echo=p.checkin+' – '+p.checkout}
         if(k==='price'||k==='pricecur'){const t=parseFloat(v('total').replace(/[^\d.]/g,''));if(k==='pricecur'&&(!v('cur')||!(t>0))){err.textContent='Please add the price and its currency';return}if(!(t>0)){err.textContent='Please add the price you paid';return}p.total=t;if(k==='pricecur')p.cur=symOf(v('cur'));echo=p.cur+fmt(t)}
         if(k==='cur'){if(!v('cur')){err.textContent='Please choose the currency';return}p.cur=symOf(v('cur'));echo=p.cur+fmt(p.total)}
         f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';me(echo);done()};
