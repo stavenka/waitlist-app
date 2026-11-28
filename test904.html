@@ -272,7 +272,8 @@ const FIND_X=/(?<!\p{L})(trouve[rz]?|cherche[rz]?|recherche|recommande[rz]?|cons
 const BOOKED_RE=/\b(booked|reservation|reserved|paid|already|my\s+booking|confirmation|beat|my\s+(?:hotel|room|stay|trip))\b|(?<!\p{L})(r[ée]serv[ée]e?s?|r[ée]servation|reservad[oa]|reserva|prenotat[oa]|prenotazione|забронировал\p{L}*|брон\p{L}*)(?!\p{L})/iu;
 let searchCity='';
 async function askFind(city){busy=true;state='choose';await say(SORRY);await say(FIND2,{logo:false});busy=false;
-  document.body.classList.add('nofield');chips([[city?"Search a hotel in "+city:"Search a hotel",()=>{document.body.classList.remove('nofield');searchCity=city||'';newHotel()}]])}
+  // No "Search a hotel in…" button: the choice follows straight away (the user, 28-11-2026)
+  searchCity=city||'';return newHotel(true)}
 async function saySorry(){await say(SORRY);await say(SORRY2,{logo:false});await say("Give me your hotel details, and I'll find you its best price on Earth",{logo:false})}
 function looksLikeConfirmation(t){return /check.?in/i.test(t)&&/check.?out/i.test(t)}
 // A city in the message (the user, 27-11-2026) goes into the question and the new-search button; no city, no city words.
@@ -350,9 +351,9 @@ async function existing(){if(pending){const p=pending;pending=null;return readCo
 function dockBar(){if(document.body.classList.contains('inline')){document.body.classList.remove('inline');document.getElementById('slotBottom').appendChild(bar);const w=log.querySelector('.inl');if(w)w.remove()}}
 // New search (the user, 28-11-2026): first the choice, then the install step only when the extension isn't added yet
 let extInstalled=false,pendingNew=null;const INSTALL_LINE="For the **world's lowest prices**, you'll need to have me installed on your computer";
-async function newHotel(){state='start';pending=null;busy=true;document.body.classList.add('nofield');
-  await say("If you select searching on another website, just [u]choose your room[/u] — and on the next page I'll check that room from 195 countries");busy=false;
-  chips([["Enter hotel search details",()=>manualNew()],["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
+async function newHotel(cont){state='start';pending=null;busy=true;document.body.classList.add('nofield');
+  await say("If you select searching on another website, just [u]choose your room[/u] — and on the next page I'll check that room from 195 countries",{logo:!cont});busy=false;
+  chips([["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}],["Enter hotel search details",()=>manualNew()]])}
 let newManual=false;
 function myCurrency(){const l=(navigator.language||'en-US');const r=(l.split('-')[1]||'').toUpperCase();
   const by={GB:'GBP',US:'USD',CA:'CAD',CH:'CHF',AU:'AUD',NZ:'NZD',IN:'INR',JP:'JPY',BR:'BRL',MX:'MXN',SE:'SEK',NO:'NOK',DK:'DKK',PL:'PLN',CZ:'CZK',HU:'HUF',TR:'TRY',AE:'AED',SG:'SGD',HK:'HKD',ZA:'ZAR',IL:'ILS',KR:'KRW',TH:'THB',MY:'MYR',ID:'IDR',PH:'PHP',SA:'SAR',CN:'CNY'};
