@@ -416,7 +416,7 @@ async function manualNew(back){busy=true;state='manual';document.body.classList.
     me(p.hotel+', '+p.checkin+' – '+p.checkout);newManual=true;if(extInstalled)return afterBooking(p,false);pendingNew=p;installPrompt(INSTALL_LINE,'manual')};
   (m.querySelector('.b')||m).appendChild(f);
   // A way back for someone who chose "Enter hotel search details" by mistake (the user, 29-11-2026)
-  if(back){const cw=document.createElement('div');cw.className='chips';const c=document.createElement('button');c.className='chip';c.textContent=L('Search on another website');
+  if(back){const cw=document.createElement('div');cw.className='chips';cw.style.marginTop='48px';const c=document.createElement('button');c.className='chip';c.textContent=L('Search on another website');
     c.onclick=()=>{if(busy)return;cw.remove();f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';me(L('Search on another website'));if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')};
     cw.appendChild(c);(m.querySelector('.b')||m).appendChild(cw)}
   // Show the line and the top of the form, below the header, after the chat's own scroll to the bottom (the user, 28-11-2026)
