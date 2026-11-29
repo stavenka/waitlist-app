@@ -361,7 +361,7 @@ function dockBar(){if(document.body.classList.contains('inline')){document.body.
 let extInstalled=false,pendingNew=null;const INSTALL_LINE="For the **world's lowest prices**, you'll need to have me installed on your computer";
 async function newHotel(cont){state='start';pending=null;busy=true;document.body.classList.add('nofield');
   // From the find/recommend reply (the user, 29-11-2026): a new block, two lines, and "Enter hotel search details" first
-  if(cont){await say(typeof cont==='string'?cont:"Enter your hotel details — and I'll start checking from 195 countries now");await say("Search on any other website — and I'll appear after you choose your room",{logo:false});busy=false;
+  if(cont){await say(typeof cont==='string'?cont:"Enter your hotel details — and I'll start checking from 195 countries now");if(typeof cont==='string')await sleep(500);await say("Search on any other website — and I'll appear after you choose your room",{logo:false});busy=false;
     return chips([["Enter hotel search details",()=>manualNew()],["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
   await say("If you search on any other website — I wake up after you [u]choose your room[/u]");busy=false;
   chips([["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}],["Enter hotel search details",()=>manualNew()]])}
