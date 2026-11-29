@@ -49,9 +49,9 @@ body.started .ph,.ph.off{display:none}
 .bar textarea::placeholder{color:rgb(143,143,143)}
 .ib{flex:none;width:42px;height:42px;border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;background:transparent;color:var(--fg)}
 .ib:hover{background:var(--soft)}
-/* + shows only while the chat asks for a reservation (the user, 29-11-2026) */
+/* + shows on the home field (for the reservation the placeholder asks for) and while the chat asks for a reservation (the user, 29-11-2026) */
 #attach{display:none}
-body.askres #attach{display:flex}
+body:not(.started) #attach,body.askres #attach{display:flex}
 .bar{position:relative}#micHelp{position:absolute;right:0;bottom:calc(100% + 12px);width:min(380px,92vw);background:rgb(255,255,255);border:1px solid rgb(200,204,209);border-radius:12px;box-shadow:0 20px 60px -15px rgba(0,0,0,.25);padding:14px 36px 12px 16px;font:14px/1.5 Inter,sans-serif;color:rgb(32,33,34);z-index:41;animation:in .25s ease-out}
 #micHelp ol{margin:8px 0 0;padding-left:20px}#micHelp li{margin:3px 0}#micHelp p{margin:8px 0 0;color:rgb(84,84,92);font-size:13px}
 #micHelp .mhx{position:absolute;top:6px;right:8px;width:26px;height:26px;border:none;background:transparent;font-size:20px;line-height:1;cursor:pointer;color:rgb(110,110,118)}
