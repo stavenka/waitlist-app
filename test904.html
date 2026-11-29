@@ -411,12 +411,16 @@ async function manualNew(back){busy=true;state='manual';document.body.classList.
     if(!v('cur')){err.textContent="Please choose the currency you'd like to pay in";return}
     const day=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
     const c=v('cur'),sym=(CUR_TOP.find(x=>x[0]===c)||[0,0,c+' '])[2];
-    f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';{const cb=(m.querySelector('.b')||m).querySelector('.chips');if(cb)cb.remove()}
+    f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';(m.querySelector('.b')||m).querySelectorAll('.chips,.links').forEach(x=>x.remove());
     const p={hotel:v('hotel'),checkin:day(v('in')),checkout:day(v('out')),adults:+v('guests'),room:segv('roomtype')==='exact'?v('room'):'Lowest-priced room',breakfast:segv('breakfast'),total:0,cur:sym,ota:'a new search'};
     me(p.hotel+', '+p.checkin+' – '+p.checkout);newManual=true;if(extInstalled)return afterBooking(p,false);pendingNew=p;installPrompt(INSTALL_LINE,'manual')};
   (m.querySelector('.b')||m).appendChild(f);
   // A way back for someone who chose "Enter hotel search details" by mistake (the user, 29-11-2026)
-  if(back){const cw=document.createElement('div');cw.className='chips';cw.style.marginTop='48px';const c=document.createElement('button');c.className='chip';c.textContent=L('Search on another website');
+  // Opened from the Booking/Expedia links: the same links again under the form (the user, 29-11-2026)
+  if(back==='links'){const lw=document.createElement('div');lw.className='links';lw.style.marginTop='48px';const q=encodeURIComponent(searchCity);
+    [['Search your hotel on Booking',searchCity?'https://www.booking.com/searchresults.html?ss='+q:'https://www.booking.com/'],['Search your hotel on Expedia',searchCity?'https://www.expedia.com/Hotel-Search?destination='+q:'https://www.expedia.com/']].forEach(([t,u])=>{const a=document.createElement('a');a.className='btn light';a.href=u;a.target='_blank';a.rel='noopener';a.textContent=L(t);lw.appendChild(a)});
+    (m.querySelector('.b')||m).appendChild(lw)}
+  else if(back){const cw=document.createElement('div');cw.className='chips';cw.style.marginTop='48px';const c=document.createElement('button');c.className='chip';c.textContent=L('Search on another website');
     c.onclick=()=>{if(busy)return;cw.remove();f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';me(L('Search on another website'));if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')};
     cw.appendChild(c);(m.querySelector('.b')||m).appendChild(cw)}
   // Show the line and the top of the form, below the header, after the chat's own scroll to the bottom (the user, 28-11-2026)
@@ -427,7 +431,7 @@ async function searchLinks(){busy=true;
   const q=encodeURIComponent(searchCity);
   [['Search your hotel on Booking',searchCity?'https://www.booking.com/searchresults.html?ss='+q:'https://www.booking.com/'],['Search your hotel on Expedia',searchCity?'https://www.expedia.com/Hotel-Search?destination='+q:'https://www.expedia.com/'],].forEach(([t,u])=>{const a=document.createElement('a');a.className='btn light';a.href=u;a.target='_blank';a.rel='noopener';a.textContent=L(t);w.appendChild(a)});
   // Enter hotel search details (the user, 28-11-2026): the existing-reservation form, with "Your currency" instead of the price
-  const mb=document.createElement('button');mb.type='button';mb.className='btn light';mb.textContent=L('Enter hotel search details');mb.onclick=()=>{if(busy)return;w.querySelectorAll('a,button').forEach(x=>{x.style.pointerEvents='none';x.style.opacity='.55'});me(L('Enter hotel search details'));manualNew()};w.appendChild(mb);
+  const mb=document.createElement('button');mb.type='button';mb.className='btn light';mb.textContent=L('Enter hotel search details');mb.onclick=()=>{if(busy)return;w.querySelectorAll('a,button').forEach(x=>{x.style.pointerEvents='none';x.style.opacity='.55'});me(L('Enter hotel search details'));manualNew('links')};w.appendChild(mb);
   b.appendChild(w);document.body.classList.add('over');down()}
 // The title and greeting are centred in the area right of the sidebar, as on ChatGPT (the user, 27-11-2026), so no shift:
 // the earlier centring between the ARBITRICA logo and Log in (22-11-2026) is switched off.
