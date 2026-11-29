@@ -375,14 +375,14 @@ let extInstalled=false,pendingNew=null;const INSTALL_LINE="For the **world's low
 async function newHotel(cont){state='start';pending=null;busy=true;document.body.classList.add('nofield');
   // From the find/recommend reply (the user, 29-11-2026): a new block, two lines, and "Enter hotel search details" first
   if(cont){await say(typeof cont==='string'?cont:"Enter details for your hotel search — and I'll start checking from 195 countries");if(typeof cont==='string')await sleep(500);await say("Search on any other website — and I'll appear after you choose your room",{logo:false});await sleep(500);busy=false;
-    return chips([["Enter hotel search details",()=>manualNew()],["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
+    return chips([["Enter hotel search details",()=>manualNew(true)],["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
   await say("If you search on any other website — I wake up after you [u]choose your room[/u]");busy=false;
-  chips([["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}],["Enter hotel search details",()=>manualNew()]])}
+  chips([["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}],["Enter hotel search details",()=>manualNew(true)]])}
 let newManual=false;
 function myCurrency(){const l=(navigator.language||'en-US');const r=(l.split('-')[1]||'').toUpperCase();
   const by={GB:'GBP',US:'USD',CA:'CAD',CH:'CHF',AU:'AUD',NZ:'NZD',IN:'INR',JP:'JPY',BR:'BRL',MX:'MXN',SE:'SEK',NO:'NOK',DK:'DKK',PL:'PLN',CZ:'CZK',HU:'HUF',TR:'TRY',AE:'AED',SG:'SGD',HK:'HKD',ZA:'ZAR',IL:'ILS',KR:'KRW',TH:'THB',MY:'MYR',ID:'IDR',PH:'PHP',SA:'SAR',CN:'CNY'};
   if(by[r])return by[r];if(/^(fr|es|it|pt|de|nl|fi|el|sk|sl|et|lv|lt|ga|mt)/.test(l)&&r!=='BR')return 'EUR';return 'USD'}
-async function manualNew(){busy=true;state='manual';document.body.classList.add('nofield');
+async function manualNew(back){busy=true;state='manual';document.body.classList.add('nofield');
   const m=await say("Enter the details of your hotel search:");
   const opt=l=>l.map(([c,n,s])=>'<option value="'+c+'">'+c+' · '+n+(s?' ('+s.trim()+')':'')+'</option>').join('');
   const seg=k=>'<div class="seg" data-k="'+k+'"><button type="button" data-v="Included">Included</button><button type="button" data-v="Not included">Not included</button></div>';
@@ -411,10 +411,14 @@ async function manualNew(){busy=true;state='manual';document.body.classList.add(
     if(!v('cur')){err.textContent="Please choose the currency you'd like to pay in";return}
     const day=d=>new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
     const c=v('cur'),sym=(CUR_TOP.find(x=>x[0]===c)||[0,0,c+' '])[2];
-    f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';
+    f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';{const cb=(m.querySelector('.b')||m).querySelector('.chips');if(cb)cb.remove()}
     const p={hotel:v('hotel'),checkin:day(v('in')),checkout:day(v('out')),adults:+v('guests'),room:segv('roomtype')==='exact'?v('room'):'Lowest-priced room',breakfast:segv('breakfast'),total:0,cur:sym,ota:'a new search'};
     me(p.hotel+', '+p.checkin+' – '+p.checkout);newManual=true;if(extInstalled)return afterBooking(p,false);pendingNew=p;installPrompt(INSTALL_LINE,'manual')};
   (m.querySelector('.b')||m).appendChild(f);
+  // A way back for someone who chose "Enter hotel search details" by mistake (the user, 29-11-2026)
+  if(back){const cw=document.createElement('div');cw.className='chips';const c=document.createElement('button');c.className='chip';c.textContent=L('Search on another website');
+    c.onclick=()=>{if(busy)return;cw.remove();f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6';me(L('Search on another website'));if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')};
+    cw.appendChild(c);(m.querySelector('.b')||m).appendChild(cw)}
   // Show the line and the top of the form, below the header, after the chat's own scroll to the bottom (the user, 28-11-2026)
   const mm=(m.closest&&m.closest('.msg'))||m;mm.style.scrollMarginTop='90px';setTimeout(()=>mm.scrollIntoView({behavior:'smooth',block:'start'}),120);busy=false}
 async function searchLinks(){busy=true;
