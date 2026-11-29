@@ -284,17 +284,18 @@ async function askFind(city){busy=true;state='choose';await say(SORRY);await sle
   // No "Search a hotel in…" button: the choice follows straight away (the user, 28-11-2026)
   searchCity=city||'';return newHotel(true)}
 // After the non-hotel lines (the user, 29-11-2026): a new block asks about a reservation first; "Search a new hotel" leads to the choice
-document.getElementById('sgBeat').onclick=()=>{if(busy)return;const t=L('Beat your price for existing reservation');me(t);existing()};
+document.getElementById('sgBeat').onclick=()=>{if(busy)return;const t=L('Beat your price for existing reservation');me(t);existing(["Search a new hotel",()=>newHotel("Enter your hotel details — and I'll start checking the best price on Earth")])};
 document.getElementById('sgNew').onclick=()=>{if(busy)return;const t=L('Start a new hotel search');document.getElementById('sgNew').querySelector('.st').textContent=t;me(t);newHotel("Enter your hotel details — and I'll start checking the best price on Earth")};
 async function askReservation(line){busy=true;state='choose';document.body.classList.add('nofield');
   await say("Do you have an existing hotel reservation, so I can beat your paid price?");busy=false;
-  chips([["Existing reservation",()=>{document.body.classList.remove('nofield');existing()}],["Search a new hotel",()=>newHotel(line)]])}
+  chips([["Existing reservation",()=>{document.body.classList.remove('nofield');existing(["Search a new hotel",()=>newHotel(line)])}],["Search a new hotel",()=>newHotel(line)]])}
 // Non-hotel request (the user, 29-11-2026): the two lines, no chat field, then the same choice as the find reply
 async function saySorry(){document.body.classList.add('nofield');await say(SORRY);await sleep(500);await say(SORRY2,{logo:false});await sleep(500)}
 function looksLikeConfirmation(t){return /check.?in/i.test(t)&&/check.?out/i.test(t)}
 // A city in the message (the user, 27-11-2026) goes into the question and the new-search button; no city, no city words.
 async function ask(pre,city){busy=true;state='choose';if(pre)await say(pre);await say("Do you have an existing hotel reservation"+(city?" in **"+city+"**":"")+", so I can beat your paid price?",{logo:!pre});busy=false;
-  document.body.classList.add('nofield');chips([["Existing reservation",()=>{document.body.classList.remove('nofield');existing()}],[city?"Search a new hotel in "+city:"Search a new hotel",()=>{document.body.classList.remove('nofield');searchCity=city||'';newHotel()}]])}
+  document.body.classList.add('nofield');const nl=city?"Search a new hotel in "+city:"Search a new hotel",nf=()=>{document.body.classList.remove('nofield');searchCity=city||'';newHotel()};
+  chips([["Existing reservation",()=>{document.body.classList.remove('nofield');existing([nl,nf])}],[nl,nf]])}
 // Hotel names (the user, 24-11-2026): ~1.6M names from the user's database, split into /hotel-db/h00-h99.txt by a hash of the
 // whole name, with a Bloom filter (bloom.bin) over all of them so a message's word runs can be checked without loading the lists.
 const HDB='/hotel-db/',HGEN=new Set('hotel hotels motel inn hostel guest house guesthouse guests apartment apartments apartamento room rooms suite suites resort lodge villa villas the a and b bed breakfast bnb homestay home stay cabin cabins cottage chalet camping camp hut hôtel hôtels hoteles albergo alberghi habitación habitacion habitaciones chambre chambres camera camere quarto quartos pousada posada hostal alojamiento alloggio hospedagem auberge le la les el los las il lo gli de du des del della di do da dos das em en à dans no na nel отель отели отеле отелей гостиница гостиницы гостинице гостиниц хостел хостела хостелы апартаменты номер номера номере курорт вилла виллы'.split(' '));
@@ -338,7 +339,7 @@ async function askHotel(h,dated){busy=true;state='choose';
   // A hotel or brand by name (the user, 28-11-2026): the same wording as the other hotel replies, with MVP-195
   await say(L(dated?"To find you the **world's lowest price** for **{0}**, I'd need other details like [i]room, breakfast[/i] — otherwise I might find you [mvp]MVP-195[/mvp] price for the room you don't need":"To find you the **world's lowest price** for **{0}**, I'd need other details like [i]dates, room, breakfast[/i] — otherwise I might find you [mvp]MVP-195[/mvp] price for the room you don't need",h));
   await say("Do you have an existing reservation for **"+h+"**, so I can beat your paid price?",{logo:false});busy=false;
-  document.body.classList.add('nofield');chips([["Existing reservation",()=>{document.body.classList.remove('nofield');existing()}],[L("New search for {0}",h),()=>{document.body.classList.remove('nofield');newHotel()}]])}
+  document.body.classList.add('nofield');chips([["Existing reservation",()=>{document.body.classList.remove('nofield');existing([L("New search for {0}",h),()=>{document.body.classList.remove('nofield');newHotel()}])}],[L("New search for {0}",h),()=>{document.body.classList.remove('nofield');newHotel()}]])}
 // Hotel brands (the user, 25-11-2026): any of these in a message, even as one lowercase word, gets the hotel lines with the
 // brand's name, never the "only hotels" reply. A name from the hotel lists (e.g. "Hilton Paris Opera") wins over the brand;
 // among brands the longest match wins ("Holiday Inn Express" over "Holiday Inn").
@@ -360,10 +361,14 @@ async function onText(t){if(busy)return;dockBar();me(t);{const lg=detectLang(t);
   // About hotels but not about their price: say what the chat is for first (the user, 22-11-2026)
   const PRICE_RE=/\b(price|prices|pricing|priced|cheap|cheaper|cheapest|cost|costs|rate|rates|deal|deals|discount|discounts|save|saving|savings|lowest|afford|affordable|budget|expensive|overpaid|paid|pay|beat)\b|[$€£¥]/i;
   ask(PRICE_RE.test(t)||PRICE_X.test(t)?'':"To find you the **world's lowest price** for a hotel, I'd need other details like [i]dates, room, breakfast[/i] — otherwise I might find you [mvp]MVP-195[/mvp] price for the room you don't need",city)}
-async function existing(){if(pending){const p=pending;pending=null;return readConfirmation(p)}
+async function existing(back){if(pending){const p=pending;pending=null;return readConfirmation(p)}
   busy=true;state='await_conf';document.body.classList.add('askres');await say("Great, copypaste or screenshot your existing hotel reservation below");await say("Please make sure all details are included: [i]breakfast, free cancellation[/i] & so on",{logo:false});busy=false;
   const w=document.createElement('div');w.className='inl';log.appendChild(w);w.appendChild(bar);document.body.classList.add('inline');
-  const a=document.createElement('button');a.className='how';a.textContent=L('How to copypaste or screenshot hotel reservations (15 sec)');a.onclick=showVideo;w.appendChild(a);down();ta.focus()}
+  const a=document.createElement('button');a.className='how';a.textContent=L('How to copypaste or screenshot hotel reservations (15 sec)');a.onclick=showVideo;w.appendChild(a);
+  // A way back for someone who chose "Existing reservation" by mistake (the user, 29-11-2026)
+  if(back){const cw=document.createElement('div');cw.className='chips';const c=document.createElement('button');c.className='chip';c.textContent=L(back[0]);
+    c.onclick=()=>{if(busy)return;dockBar();document.body.classList.remove('askres');state='start';pending=null;me(L(back[0]));back[1]()};cw.appendChild(c);w.appendChild(cw)}
+  down();ta.focus()}
 function dockBar(){if(document.body.classList.contains('inline')){document.body.classList.remove('inline');document.getElementById('slotBottom').appendChild(bar);const w=log.querySelector('.inl');if(w)w.remove()}}
 // New search (the user, 28-11-2026): first the choice, then the install step only when the extension isn't added yet
 let extInstalled=false,pendingNew=null;const INSTALL_LINE="For the **world's lowest prices**, you'll need to have me installed on your computer";
