@@ -274,11 +274,11 @@ const FIND_RE=/\b(find|finding|search|searching|look(?:ing)?\s+for|recommend|sug
 const FIND_X=/(?<!\p{L})(trouve[rz]?|cherche[rz]?|recherche|recommande[rz]?|conseille[rz]?|busca[rs]?|busco|encuentra|encontrar|recomienda|cerca(?:re)?|cerco|trova(?:re)?|consiglia|procura[rs]?|procuro|encontre|recomenda|найди|найти|ищу|подбери|посоветуй|порекомендуй|нужен|нужна)(?!\p{L})/iu;
 const BOOKED_RE=/\b(booked|reservation|reserved|paid|already|my\s+booking|confirmation|beat|my\s+(?:hotel|room|stay|trip))\b|(?<!\p{L})(r[ée]serv[ée]e?s?|r[ée]servation|reservad[oa]|reserva|prenotat[oa]|prenotazione|забронировал\p{L}*|брон\p{L}*)(?!\p{L})/iu;
 let searchCity='';
-async function askFind(city){busy=true;state='choose';await say(SORRY);await say(FIND2,{logo:false});busy=false;
+async function askFind(city){busy=true;state='choose';await say(SORRY);await sleep(500);await say(FIND2,{logo:false});busy=false;
   // No "Search a hotel in…" button: the choice follows straight away (the user, 28-11-2026)
   searchCity=city||'';return newHotel(true)}
 // Non-hotel request (the user, 29-11-2026): the two lines, no chat field, then the same choice as the find reply
-async function saySorry(){document.body.classList.add('nofield');await say(SORRY);await say(SORRY2,{logo:false})}
+async function saySorry(){document.body.classList.add('nofield');await say(SORRY);await sleep(500);await say(SORRY2,{logo:false})}
 function looksLikeConfirmation(t){return /check.?in/i.test(t)&&/check.?out/i.test(t)}
 // A city in the message (the user, 27-11-2026) goes into the question and the new-search button; no city, no city words.
 async function ask(pre,city){busy=true;state='choose';if(pre)await say(pre);await say("Do you have an existing hotel reservation"+(city?" in **"+city+"**":"")+", so I can try to beat your paid price?",{logo:!pre});busy=false;
