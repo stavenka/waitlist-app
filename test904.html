@@ -274,7 +274,7 @@ const FIND_RE=/\b(find|finding|search|searching|look(?:ing)?\s+for|recommend|sug
 const FIND_X=/(?<!\p{L})(trouve[rz]?|cherche[rz]?|recherche|recommande[rz]?|conseille[rz]?|busca[rs]?|busco|encuentra|encontrar|recomienda|cerca(?:re)?|cerco|trova(?:re)?|consiglia|procura[rs]?|procuro|encontre|recomenda|найди|найти|ищу|подбери|посоветуй|порекомендуй|нужен|нужна)(?!\p{L})/iu;
 const BOOKED_RE=/\b(booked|reservation|reserved|paid|already|my\s+booking|confirmation|beat|my\s+(?:hotel|room|stay|trip))\b|(?<!\p{L})(r[ée]serv[ée]e?s?|r[ée]servation|reservad[oa]|reserva|prenotat[oa]|prenotazione|забронировал\p{L}*|брон\p{L}*)(?!\p{L})/iu;
 let searchCity='';
-async function askFind(city){busy=true;state='choose';await say(SORRY);await sleep(500);await say(FIND2,{logo:false});busy=false;
+async function askFind(city){busy=true;state='choose';await say(SORRY);await sleep(500);await say(FIND2,{logo:false});await sleep(700);busy=false;
   // No "Search a hotel in…" button: the choice follows straight away (the user, 28-11-2026)
   searchCity=city||'';return newHotel(true)}
 // After the non-hotel lines (the user, 29-11-2026): a new block asks about a reservation first; "Search a new hotel" leads to the choice
