@@ -351,8 +351,16 @@ const HBRANDS=[["Hilton","hilton","hilton hotels"],["Conrad","conrad hotel","con
 const bkey=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 const HBRAND_KEYS=HBRANDS.flatMap(([d,...a])=>a.map(x=>[' '+bkey(x)+' ',d])).sort((x,y)=>y[0].length-x[0].length);
 function findBrand(t){const k=' '+bkey(t)+' ';for(const [a,d] of HBRAND_KEYS)if(k.includes(a))return d;return null}
+const GREET_RE=/^\s*(hi|hii+|hello|hey|heya|hiya|howdy|greetings|good\s+(?:morning|afternoon|evening|day)|morning|evening|bonjour|salut|bonsoir|coucou|hola|buenos\s+d[ií]as|buenas\s+(?:tardes|noches)|buenas|ciao|salve|buongiorno|buonasera|ol[áa]|oi|bom\s+dia|boa\s+(?:tarde|noite)|привет|приветик|здравствуйте|здравствуй|здрасте|доброе\s+утро|добрый\s+(?:день|вечер))(?:\s+(?:there|everyone|all|again|agent|arbitrica|buddy|friend))?[\s!.,?)😊🙂👋]*$/iu;
+function greeting(t){const m=t.match(GREET_RE);if(!m)return null;const w=m[1].toLowerCase().replace(/\s+/g,' ');
+  const lg=/^(bonjour|salut|bonsoir|coucou)$/.test(w)?'fr':/^(hola|buenos d[ií]as|buenas.*)$/.test(w)?'es':/^(ciao|salve|buongiorno|buonasera)$/.test(w)?'it':/^(ol[áa]|oi|bom dia|boa .*)$/.test(w)?'pt':/[\u0400-\u04FF]/.test(w)?'ru':'en';LANG=lg;
+  let h=m[1].replace(/\s+/g,' ');h=h[0].toUpperCase()+h.slice(1).toLowerCase();if(lg==='en'&&/^(hii+|heya|hiya|howdy|greetings|morning|evening)$/i.test(w))h=/^(morning|evening)$/i.test(w)?'Good '+w:'Hello';
+  const rest={en:"How are you? What can I help you with today?",fr:"Comment allez-vous ? En quoi puis-je vous aider aujourd'hui ?",es:"¿Qué tal? ¿En qué puedo ayudarte hoy?",it:"Come stai? Come posso aiutarti oggi?",pt:"Tudo bem? Em que posso ajudar hoje?",ru:"Как дела? Чем могу помочь сегодня?"}[lg];
+  return (lg==='es'?'¡'+h+'!':lg==='fr'?h+' !':h+'!')+' '+rest}
 async function onText(t){if(busy)return;dockBar();me(t);{const lg=detectLang(t);if(lg)LANG=lg}
   if(state==='await_yes'&&/^\s*(yes|oui|s[ií]|sim|да)(?!\p{L})/iu.test(t))return yes();
+  // A greeting on its own (the user, 29-11-2026): greet back, ask how they are and what they need, as ChatGPT does
+  if(state!=='await_conf'){const g=greeting(t);if(g){busy=true;await say(g);busy=false;return}}
   const conf=looksLikeConfirmation(t);
   if(state==='await_conf'){if(conf)return readConfirmation({text:t});return failRead()}
   if(conf){pending={text:t};return ask()}
