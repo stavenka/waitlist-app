@@ -366,7 +366,7 @@ async function existing(back){if(pending){const p=pending;pending=null;return re
   const w=document.createElement('div');w.className='inl';log.appendChild(w);w.appendChild(bar);document.body.classList.add('inline');
   const a=document.createElement('button');a.className='how';a.textContent=L('How to copypaste or screenshot hotel reservations (15 sec)');a.onclick=showVideo;w.appendChild(a);
   // A way back for someone who chose "Existing reservation" by mistake (the user, 29-11-2026)
-  if(back){const cw=document.createElement('div');cw.className='chips';const c=document.createElement('button');c.className='chip';c.textContent=L(back[0]);
+  if(back){const cw=document.createElement('div');cw.className='chips';cw.style.marginTop='34px';const c=document.createElement('button');c.className='chip';c.textContent=L(back[0]);
     c.onclick=()=>{if(busy)return;dockBar();document.body.classList.remove('askres');state='start';pending=null;me(L(back[0]));back[1]()};cw.appendChild(c);w.appendChild(cw)}
   down();ta.focus()}
 function dockBar(){if(document.body.classList.contains('inline')){document.body.classList.remove('inline');document.getElementById('slotBottom').appendChild(bar);const w=log.querySelector('.inl');if(w)w.remove()}}
