@@ -282,7 +282,7 @@ async function askReservation(line){busy=true;state='choose';document.body.class
   await say("Do you have an existing hotel reservation, so I can beat your paid price?");busy=false;
   chips([["Existing reservation",()=>{document.body.classList.remove('nofield');existing()}],["Search a new hotel",()=>newHotel(line)]])}
 // Non-hotel request (the user, 29-11-2026): the two lines, no chat field, then the same choice as the find reply
-async function saySorry(){document.body.classList.add('nofield');await say(SORRY);await sleep(500);await say(SORRY2,{logo:false})}
+async function saySorry(){document.body.classList.add('nofield');await say(SORRY);await sleep(500);await say(SORRY2,{logo:false});await sleep(500)}
 function looksLikeConfirmation(t){return /check.?in/i.test(t)&&/check.?out/i.test(t)}
 // A city in the message (the user, 27-11-2026) goes into the question and the new-search button; no city, no city words.
 async function ask(pre,city){busy=true;state='choose';if(pre)await say(pre);await say("Do you have an existing hotel reservation"+(city?" in **"+city+"**":"")+", so I can beat your paid price?",{logo:!pre});busy=false;
