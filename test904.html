@@ -39,6 +39,9 @@ body.started .ph,.ph.off{display:none}
 .bar textarea::placeholder{color:rgb(143,143,143)}
 .ib{flex:none;width:42px;height:42px;border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;background:transparent;color:var(--fg)}
 .ib:hover{background:var(--soft)}
+/* + shows only while the chat asks for a reservation (the user, 29-11-2026) */
+#attach{display:none}
+body.askres #attach{display:flex}
 .bar{position:relative}#micHelp{position:absolute;right:0;bottom:calc(100% + 12px);width:min(380px,92vw);background:rgb(255,255,255);border:1px solid rgb(200,204,209);border-radius:12px;box-shadow:0 20px 60px -15px rgba(0,0,0,.25);padding:14px 36px 12px 16px;font:14px/1.5 Inter,sans-serif;color:rgb(32,33,34);z-index:41;animation:in .25s ease-out}
 #micHelp ol{margin:8px 0 0;padding-left:20px}#micHelp li{margin:3px 0}#micHelp p{margin:8px 0 0;color:rgb(84,84,92);font-size:13px}
 #micHelp .mhx{position:absolute;top:6px;right:8px;width:26px;height:26px;border:none;background:transparent;font-size:20px;line-height:1;cursor:pointer;color:rgb(110,110,118)}
@@ -345,7 +348,7 @@ async function onText(t){if(busy)return;dockBar();me(t);{const lg=detectLang(t);
   const PRICE_RE=/\b(price|prices|pricing|priced|cheap|cheaper|cheapest|cost|costs|rate|rates|deal|deals|discount|discounts|save|saving|savings|lowest|afford|affordable|budget|expensive|overpaid|paid|pay|beat)\b|[$€£¥]/i;
   ask(PRICE_RE.test(t)||PRICE_X.test(t)?'':"To find you the **world's lowest price** for a hotel, I'd need other details like [i]dates, room, breakfast[/i] — otherwise I might find you [mvp]MVP-195[/mvp] price for the room you don't need",city)}
 async function existing(){if(pending){const p=pending;pending=null;return readConfirmation(p)}
-  busy=true;state='await_conf';await say("Great, copypaste or screenshot your existing hotel reservation below");await say("Please make sure all details are included: breakfast, free cancellation & so on",{logo:false});busy=false;
+  busy=true;state='await_conf';document.body.classList.add('askres');await say("Great, copypaste or screenshot your existing hotel reservation below");await say("Please make sure all details are included: breakfast, free cancellation & so on",{logo:false});busy=false;
   const w=document.createElement('div');w.className='inl';log.appendChild(w);w.appendChild(bar);document.body.classList.add('inline');
   const a=document.createElement('button');a.className='how';a.textContent=L('How to copypaste or screenshot hotel reservations (15 sec)');a.onclick=showVideo;w.appendChild(a);down();ta.focus()}
 function dockBar(){if(document.body.classList.contains('inline')){document.body.classList.remove('inline');document.getElementById('slotBottom').appendChild(bar);const w=log.querySelector('.inl');if(w)w.remove()}}
@@ -477,7 +480,7 @@ async function ocr(src){const img=new Image();img.src=src;await img.decode();con
 let readFails=0;
 const CUR_TOP=[['USD','US dollar','$'],['EUR','Euro','€'],['GBP','British pound','£'],['CAD','Canadian dollar','C$'],['CHF','Swiss franc','CHF '],['AUD','Australian dollar','A$']];
 const CUR_REST=[['AED','UAE dirham'],['BRL','Brazilian real'],['CNY','Chinese yuan'],['CZK','Czech koruna'],['DKK','Danish krone'],['HKD','Hong Kong dollar'],['HUF','Hungarian forint'],['IDR','Indonesian rupiah'],['ILS','Israeli shekel'],['INR','Indian rupee'],['JPY','Japanese yen'],['KRW','South Korean won'],['MXN','Mexican peso'],['MYR','Malaysian ringgit'],['NOK','Norwegian krone'],['NZD','New Zealand dollar'],['PHP','Philippine peso'],['PLN','Polish złoty'],['SAR','Saudi riyal'],['SEK','Swedish krona'],['SGD','Singapore dollar'],['THB','Thai baht'],['TRY','Turkish lira'],['ZAR','South African rand']];
-async function failRead(){readFails++;busy=true;state='await_conf';
+async function failRead(){readFails++;busy=true;state='await_conf';document.body.classList.add('askres');
   if(readFails===1){await say("Hmm, I can't detect a hotel reservation in that. Could you try again?");busy=false;
     const w=document.createElement('div');w.className='inl';log.appendChild(w);w.appendChild(bar);document.body.classList.add('inline');
     const a=document.createElement('button');a.className='how';a.textContent=L('How to copypaste or screenshot hotel reservations (15 sec)');a.onclick=showVideo;w.appendChild(a);down();ta.focus();return}
@@ -511,7 +514,7 @@ async function failRead(){readFails++;busy=true;state='await_conf';
   // The line stays on its own for 2.5 s, then the form comes in and the chat scrolls to the line, not to the form's end (the user, 25-11-2026).
   await sleep(2500);f.style.animation='in .5s ease-out';(m.querySelector('.b')||m).appendChild(f);
   const mm=(m.closest&&m.closest('.msg'))||m;mm.style.scrollMarginTop='90px';setTimeout(()=>mm.scrollIntoView({behavior:'smooth',block:'start'}),60);busy=false}
-async function readConfirmation({text,img}){busy=true;state='reading';
+async function readConfirmation({text,img}){busy=true;state='reading';document.body.classList.remove('askres');
   const m=document.createElement('div');m.className='msg';m.innerHTML='<span class="lg">'+MARK+'</span><div class="b">Reading your reservation<span class="dots"></span></div>';log.appendChild(m);down();
   let t=text||'';try{if(img)t=await ocr(img)}catch(e){t=''}
   const p=parse(t);p.ota=/booking\.com/i.test(t)?'Booking':/expedia/i.test(t)?'Expedia':/agoda/i.test(t)?'Agoda':/hotels\.com/i.test(t)?'Hotels.com':'your booking';booking=p;m.remove();
