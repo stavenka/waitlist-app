@@ -218,7 +218,8 @@ app.get(/^\/(?:.*\.html|.*\/)?$/i, (req, res, next) => {
   fs.readFile(file, 'utf8', (err, html) => {
     if (err) return next();
     let out = html;
-    const colour = colourTest.themeFor(req);
+    // Test pages (the user, 30-11-2026): the white test904 pages stay white; their -dark copies get the site's colour test.
+    const colour = /^\/test904(?![^/]*-dark\.html$)[^/]*\.html$/i.test(req.path) ? '' : colourTest.themeFor(req);
     // Footer links to the business page (7 Nov 2026) and the city and booking-site hubs (1 Nov 2026), so search engines can reach every page by a link.
     // Not on the homepage, amazon.html or events.html (left as they are).
     const hubLinks = !/^\/(index\.html|amazon\.html|events\.html)?$/i.test(req.path) && out.includes('<a href="/faq.html">FAQ</a>\n      </div>');
