@@ -81,6 +81,8 @@ Booking on Priceline? See the [Priceline alternative that finds the lowest hotel
 
 Searching on trivago first? See the [Trivago alternative for the lowest hotel price in the world](https://arbitrica.com/blog/trivago-alternative.html).
 
+Weighing Booking against Hotels.com? See [is Hotels.com cheaper than Booking? What the data shows](https://arbitrica.com/blog/is-hotels-com-cheaper-than-booking.html).
+
 ## Frequently asked questions
 
 ### What is the best alternative to Booking.com for the lowest hotel price?

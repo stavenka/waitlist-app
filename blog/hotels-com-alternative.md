@@ -72,6 +72,8 @@ Booking, Expedia, Agoda, Hotels.com, Trip.com and Priceline each show their own 
 - [Priceline alternative](https://arbitrica.com/blog/priceline-alternative.html)
 - [Hotel geo-pricing report 2026](https://arbitrica.com/research/geo-pricing-report-2026/): how often the same hotel is cheaper from another country
 
+Deciding between Hotels.com and Booking? See [is Hotels.com cheaper than Booking? What the data shows](https://arbitrica.com/blog/is-hotels-com-cheaper-than-booking.html).
+
 ## Frequently asked questions
 
 ### What is a good alternative to Hotels.com?
