@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /research/files/
 Sitemap: https://arbitrica.com/sitemap.xml
+Sitemap: https://arbitrica.com/sitemap-hotels.xml
