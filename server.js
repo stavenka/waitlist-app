@@ -292,14 +292,20 @@ async function ensureExtraHeaders(sheets, sheetName) {
   if (extraHeadersChecked) return;
   extraHeadersChecked = true;
   try {
-    const got = await sheets.spreadsheets.values.get({ spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!I1:N1` });
+    const got = await sheets.spreadsheets.values.get({ spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!I1:M1` });
     const cells = (got.data.values && got.data.values[0]) || [];
-    if (!cells[0] || !cells[1] || !cells[2] || !cells[3] || !cells[4] || !cells[5]) {
+    if (!cells[0] || !cells[1] || !cells[2] || !cells[3] || !cells[4]) {
       await sheets.spreadsheets.values.update({
-        spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!I1:N1`, valueInputOption: 'RAW',
+        spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!I1:M1`, valueInputOption: 'RAW',
         requestBody: { values: [[cells[0] || 'Country', cells[1] || 'Booking hotel within a month', cells[2] || 'Colour version',
-                                 cells[3] || 'First referrer', cells[4] || 'Landing page', cells[5] || 'Trips with a hotel stay a year']] },
+                                 cells[3] || 'First referrer', cells[4] || 'Landing page']] },
       });
+    }
+    // Column N holds "Queue number" (kept in the sheet itself); the trips answer goes in O (the user, 01-12-2026).
+    const o1 = await sheets.spreadsheets.values.get({ spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!O1` });
+    if (!(o1.data.values && o1.data.values[0] && o1.data.values[0][0])) {
+      await sheets.spreadsheets.values.update({ spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!O1`, valueInputOption: 'RAW',
+        requestBody: { values: [['Trips with a hotel stay a year']] } });
     }
   } catch (e) {
     console.error('Waitlist headers not set:', e.message);
@@ -308,7 +314,7 @@ async function ensureExtraHeaders(sheets, sheetName) {
 
 // "Are you planning to book a hotel within one month?" (the user, 28-10-2026): asked after the sign-up, before
 // "You're in!". The answer goes in column J of the sign-up's own row, only when that row holds the same email.
-// "How often do you travel? Trips with a hotel stay" (the user, 01-12-2026): asked next; its answer goes in column N.
+// "How often do you travel? Trips with a hotel stay" (the user, 01-12-2026): asked next; its answer goes in column O.
 const TRIPS_ANSWERS = ['1–2 times a year', '3–4 times a year', '5 or more times a year'];
 app.post('/api/waitlist/answer', async (req, res) => {
   const email = req.body && req.body.email != null ? String(req.body.email).trim() : '';
@@ -330,7 +336,7 @@ app.post('/api/waitlist/answer', async (req, res) => {
     if (!onRow || onRow.toLowerCase() !== email.toLowerCase()) return res.status(409).json({ ok: false });
     if (trips) await ensureExtraHeaders(sheets, sheetName);
     await sheets.spreadsheets.values.update({
-      spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!${trips ? 'N' : 'J'}${row}`, valueInputOption: 'RAW', requestBody: { values: [[answer]] },
+      spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!${trips ? 'O' : 'J'}${row}`, valueInputOption: 'RAW', requestBody: { values: [[answer]] },
     });
     return res.json({ ok: true });
   } catch (err) {
