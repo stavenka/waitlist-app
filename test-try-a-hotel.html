@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TEST – try a hotel</title>
+<style>html,body{background:hsl(222 24% 9%);margin:0}</style></head>
+<body>
+<script>
+/* TEMPORARY TEST PAGE (1 Dec 2026), to be deleted within 2 hours.
+   Loads the live homepage and swaps only the "See it in action for hotels" video card for the try-a-hotel widget. */
+(function(){
+var CSS='<style id="tw-css">'
++'.tw{width:100%;max-width:536px;background:hsl(222 22% 13%);border:1px solid hsl(222 14% 25%);border-radius:20px;padding:18px 20px;box-shadow:0 10px 40px rgba(0,0,0,.35);font-family:Inter,system-ui,sans-serif;color:hsl(38 24% 92%);text-align:left;box-sizing:border-box}'
++'.tw-top{display:flex;align-items:center;justify-content:space-between;gap:10px}'
++'.tw-chip{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:hsl(32 36% 76%)}'
++'.tw-demo{font:inherit;font-size:12.5px;color:hsl(220 10% 72%);display:flex;align-items:center;gap:6px;background:none;border:0;cursor:pointer;padding:0}'
++'.tw-demo:hover{color:hsl(38 24% 92%)}'
++'.tw-demo i{display:inline-flex;width:18px;height:18px;border-radius:50%;background:linear-gradient(135deg,#E2CFA9,#C4A777);align-items:center;justify-content:center;font-style:normal;color:#11151C;font-size:8px}'
++'.tw-sel{margin-top:10px;width:100%;-webkit-appearance:none;appearance:none;border:1px solid hsl(40 30% 45%);border-radius:12px;padding:10px 34px 10px 12px;font:inherit;font-size:14.5px;background:hsl(222 24% 10%);color:hsl(38 24% 92%);cursor:pointer}'
++'.tw-selw{position:relative}.tw-selw:after{content:"";position:absolute;right:14px;top:50%;margin-top:1px;border:5px solid transparent;border-top-color:hsl(220 10% 62%)}'
++'.tw-pop{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}'
++'.tw-pop button{font:inherit;border:1px solid hsl(222 14% 25%);background:none;border-radius:99px;padding:3px 9px;font-size:11.5px;color:hsl(220 10% 78%);cursor:pointer}'
++'.tw-pop button:hover,.tw-pop button.on{border-color:hsl(40 40% 55%);color:#F1E3C2}'
++'.tw-pr{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}'
++'.tw-b{border:1px solid hsl(222 14% 25%);border-radius:12px;padding:9px 12px}'
++'.tw-b .l{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:10.5px;letter-spacing:.07em;text-transform:uppercase;color:hsl(220 10% 68%)}'
++'.tw-b .v{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:26px;line-height:1.15;margin-top:2px}'
++'.tw-b .c{font-size:12px;color:hsl(220 10% 68%)}'
++'.tw-b.o .v{color:hsl(220 10% 60%);text-decoration:line-through;text-decoration-thickness:2px}'
++'.tw-b.g{border-color:hsl(40 40% 55%);background:linear-gradient(160deg,hsl(40 30% 16%),hsl(222 22% 13%))}'
++'.tw-b.g .v{color:#F1E3C2}'
++'.tw-earn{margin-top:10px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(to right,#E2CFA9,#C4A777);color:#11151C;border-radius:10px;padding:8px 12px;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:14.5px}'
++'.tw-pct{background:#11151C;color:#F1E3C2;border-radius:99px;padding:2px 9px;font-size:12px}'
++'.tw-foot{margin-top:9px;display:flex;justify-content:space-between;gap:8px;font-size:11.5px;color:hsl(220 10% 62%)}'
++'.tw-note{margin-top:8px;font-size:10.5px;color:hsl(220 10% 50%)}'
++'.tw-pr,.tw-earn,.tw-foot{transition:opacity .2s}.tw.fade .tw-pr,.tw.fade .tw-earn,.tw.fade .tw-foot{opacity:.2}'
++'.tw-back{display:none;margin-top:10px;font:inherit;font-size:13px;color:hsl(32 36% 76%);background:none;border:0;cursor:pointer;text-decoration:underline;padding:0}'
++'@media (max-width:768px){.tw{margin:0 auto}.tw-b .v{font-size:22px}.tw-foot{flex-direction:column}}'
++'</style>';
+var W='<div class="tw" id="tw">'
++'<div class="tw-top"><span class="tw-chip">Try it on a real hotel</span><button type="button" class="tw-demo" id="twDemo"><i>&#9654;</i>See it in action</button></div>'
++'<div class="tw-selw"><select class="tw-sel" id="twSel" aria-label="Choose a hotel"></select></div>'
++'<div class="tw-pop" id="twPop"></div>'
++'<div class="tw-pr"><div class="tw-b o"><div class="l">From your country</div><div class="v" id="twOld"></div><div class="c">United Kingdom</div></div>'
++'<div class="tw-b g"><div class="l">World’s lowest price</div><div class="v" id="twNew"></div><div class="c" id="twFrom"></div></div></div>'
++'<div class="tw-earn"><span id="twEarn"></span><span class="tw-pct" id="twPct"></span></div>'
++'<div class="tw-foot"><span>Same hotel, same dates, taxes and fees included</span><span id="twCount"></span></div>'
++'<div class="tw-note">Temporary test page. Only the Deux Girafes result is a real Arbitrica booking; the other hotels are sample data.</div>'
++'</div>';
+function wire(){
+ var H=[
+  {n:'Hôtel Les Deux Girafes',m:'Paris · 4 nights',o:1527,p:1180,f:'Indonesia',c:152},
+  {n:'Pullman Paris Tour Eiffel',m:'Paris · 3 nights',o:1260,p:1004,f:'Chile',c:141},
+  {n:'Bellagio',m:'Las Vegas · 2 nights',o:690,p:552,f:'Mexico',c:128},
+  {n:'Hotel Artemide',m:'Rome · 3 nights',o:840,p:638,f:'Morocco',c:160},
+  {n:'Park Plaza Westminster Bridge',m:'London · 2 nights',o:610,p:503,f:'Malaysia',c:117}];
+ var sel=document.getElementById('twSel'),pop=document.getElementById('twPop'),tw=document.getElementById('tw');
+ if(!sel) return;
+ function fmt(x){return '$'+x.toLocaleString('en-US');}
+ function $(id){return document.getElementById(id);}
+ H.forEach(function(h,i){var o=document.createElement('option');o.value=i;o.textContent=h.n+'  ·  '+h.m;sel.appendChild(o);
+  if(i>0&&i<4){var b=document.createElement('button');b.type='button';b.textContent=h.n;b.setAttribute('data-i',i);b.onclick=function(){sel.value=i;show(i);};pop.appendChild(b);}});
+ function show(i){var h=H[i];tw.classList.add('fade');setTimeout(function(){
+  $('twOld').textContent=fmt(h.o);$('twNew').textContent=fmt(h.p);$('twFrom').textContent='Searched from '+h.f;
+  $('twEarn').textContent='Arbitrica would earn you '+fmt(h.o-h.p);
+  $('twPct').textContent=Math.round((h.o-h.p)/h.o*100)+'% less';
+  $('twCount').textContent='Lower in '+h.c+' of 195 countries';
+  for(var k=0;k<pop.children.length;k++){pop.children[k].classList.toggle('on',+pop.children[k].getAttribute('data-i')===+i);}
+  tw.classList.remove('fade');},160);}
+ sel.onchange=function(){show(+sel.value);};show(0);
+ var vc=document.querySelector('.hero-right .video-card');
+ var back=document.createElement('button');back.type='button';back.className='tw-back';back.textContent='← Back to hotel prices';
+ vc.parentNode.appendChild(back);
+ $('twDemo').onclick=function(){tw.style.display='none';vc.style.display='';back.style.display='inline-block';var p=$('heroVideoPlayBtn');if(p)p.click();};
+ back.onclick=function(){var v=$('heroVideo');if(v)v.pause();vc.style.display='none';back.style.display='none';tw.style.display='';};
+}
+fetch('/index.html',{cache:'no-store'}).then(function(r){return r.text();}).then(function(t){
+ t=t.split('<div class="hero-right">').join('<div class="hero-right">'+W);
+ t=t.split('<div class="video-card video-card-16x9">').join('<div class="video-card video-card-16x9" style="display:none">');
+ t=t.replace(/<link rel="canonical"[^>]*>/,function(){return '';});
+ t=t.replace(/<meta name="robots"[^>]*>/,function(){return '<meta name="robots" content="noindex, nofollow" />';});
+ t=t.replace('</head>',function(){return CSS+'</head>';});
+ t=t.replace(/<title>/,function(){return '<title>TEST – ';});
+ document.open();document.write(t);document.close();
+ var tries=0;(function w(){if(document.getElementById('twSel')&&document.querySelector('.hero-right .video-card')){wire();}else if(tries++<100){setTimeout(w,50);}})();
+});
+})();
+</script>
+</body></html>
