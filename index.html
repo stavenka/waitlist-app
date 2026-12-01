@@ -711,11 +711,18 @@
     .intent-q { font-family: var(--font-display); font-size: 1.45rem; font-weight: 700; line-height: 1.25; color: var(--fg); margin: 0 0 1.5rem; }
     .intent-btns { display: flex; gap: 0.75rem; }
     .intent-btns button { flex: 1; height: 48px; border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 1rem; font-weight: 600; cursor: pointer; transition: opacity .18s; }
-    .intent-yes { background: var(--fg); color: #fff; border: none; }
+    /* Yes and No look the same, so neither reads as the expected answer (the user, 01-12-2026). */
+    .intent-yes { background: #fff; color: var(--fg); border: 1.5px solid var(--fg); }
     .intent-no { background: #fff; color: var(--fg); border: 1.5px solid var(--fg); }
     .intent-btns button:hover { opacity: 0.82; }
     .intent-x { position: absolute; top: 12px; right: 12px; width: 32px; height: 32px; border: none; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; display: flex; align-items: center; justify-content: center; }
     .intent-x:hover { background: #f2f0f5; }
+    .intent-dots { display: flex; justify-content: center; gap: 6px; margin: 0 0 14px; }
+    .intent-dots span { width: 6px; height: 6px; border-radius: 999px; background: currentColor; opacity: .3; transition: width .2s, opacity .2s; }
+    .intent-dots span.on { width: 18px; opacity: .9; }
+    .intent-sub { margin: -1.1rem 0 1.4rem; font-size: .95rem; opacity: .6; text-align: center; }
+    .intent-trips { flex-direction: column; gap: 10px; }
+    .intent-trips button { flex: none; }
 
     /* ── RESPONSIVE ──────────────────────────────────────────────────────── */
     @media (max-width: 940px) {
@@ -1077,10 +1084,18 @@
   <div class="queue-modal intent-modal">
     <button type="button" class="intent-x" id="intentClose" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
     <div class="intent-ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="intentGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5b4ef0"/><stop offset="1" stop-color="#b83fd6"/></linearGradient></defs><path d="M3 19V8M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6" stroke="url(#intentGrad)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="11.5" r="2" stroke="url(#intentGrad)" stroke-width="1.6"/></svg></div>
+    <div class="intent-dots" aria-hidden="true"><span class="on"></span><span></span></div>
     <p class="intent-q" id="intentQuestion">Are you planning to book a hotel within one month?</p>
-    <div class="intent-btns">
+    <p class="intent-sub" id="intentSub" hidden>Trips with a hotel stay</p>
+    <div class="intent-btns" id="intentBtns1">
       <button type="button" class="intent-yes" data-answer="Yes">Yes</button>
       <button type="button" class="intent-no" data-answer="No">No</button>
+    </div>
+    <!-- The second question (the user, 01-12-2026) -->
+    <div class="intent-btns intent-trips" id="intentBtns2" hidden style="display:none">
+      <button type="button" class="intent-no" data-trips="1–2 times a year">1–2 times a year</button>
+      <button type="button" class="intent-no" data-trips="3–4 times a year">3–4 times a year</button>
+      <button type="button" class="intent-no" data-trips="5 or more times a year">5 or more times a year</button>
     </div>
   </div>
 </div>
@@ -1148,27 +1163,54 @@
     var ov = document.getElementById('queueModalOverlay');
     if (ov) { ov.classList.remove('open'); document.body.style.overflow = ''; }
   }
-  // The booking question, then "You're in!". The answer is saved on the sign-up's own row (server: /api/waitlist/answer);
-  // closing the question without an answer goes straight on to "You're in!".
+  // The booking question, then "How often do you travel?", then "You're in!" (the user, 01-12-2026). Each answer is saved
+  // on the sign-up's own row (server: /api/waitlist/answer); closing a question without an answer goes straight on to
+  // "You're in!".
   var arbIntent = null;
   function arbitricaAskIntent(num, email, row) {
     var ov = document.getElementById('intentOverlay');
     if (!ov) { arbitricaShowModal(num); return; }
-    arbIntent = { num: num, email: email, row: row };
+    arbIntent = { num: num, email: email, row: row, step: 1 };
     ov.classList.add('open'); document.body.style.overflow = 'hidden';
   }
-  function arbitricaIntentDone(answer) {
+  function arbitricaSaveAnswer(it, question, answer) {
+    if (!answer || !it.row) return;
+    try {
+      fetch('/api/waitlist/answer', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: it.email, row: it.row, question: question, answer: answer }) }).catch(function () {});
+    } catch (e) {}
+  }
+  function arbitricaTripsStep() {
+    var q = document.getElementById('intentQuestion'), sub = document.getElementById('intentSub');
+    var b1 = document.getElementById('intentBtns1'), b2 = document.getElementById('intentBtns2');
+    var dots = document.querySelectorAll('#intentOverlay .intent-dots span');
+    if (q) q.textContent = 'How often do you travel?';
+    if (sub) sub.hidden = false;
+    if (b1) b1.style.display = 'none';
+    if (b2) { b2.hidden = false; b2.style.display = 'flex'; }
+    if (dots.length === 2) { dots[0].classList.remove('on'); dots[1].classList.add('on'); }
+  }
+  function arbitricaTripsDone(answer) {
     var ov = document.getElementById('intentOverlay');
     if (!arbIntent || !ov) return;
     var it = arbIntent; arbIntent = null;
     ov.classList.remove('open');
-    if (answer && it.row) {
-      try {
-        fetch('/api/waitlist/answer', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ email: it.email, row: it.row, answer: answer }) }).catch(function () {});
-      } catch (e) {}
+    arbitricaSaveAnswer(it, 'trips', answer);
+    if (answer) { try { if (window.posthog && typeof posthog.capture === 'function') posthog.capture('waitlist_trips_a_year', { answer: answer }); } catch (e) {} }
+    arbitricaShowModal(it.num);
+  }
+  function arbitricaIntentDone(answer) {
+    var ov = document.getElementById('intentOverlay');
+    if (!arbIntent || !ov) return;
+    if (arbIntent.step === 2) { arbitricaTripsDone(''); return; }
+    var it = arbIntent;
+    if (answer) {
+      arbitricaSaveAnswer(it, 'intent', answer);
       try { if (window.posthog && typeof posthog.capture === 'function') posthog.capture('waitlist_booking_intent', { answer: answer }); } catch (e) {}
+      it.step = 2; arbitricaTripsStep(); return;
     }
+    arbIntent = null;
+    ov.classList.remove('open');
     arbitricaShowModal(it.num);
   }
   function arbitricaClaim() {
@@ -1289,8 +1331,10 @@
       if (e.target && (e.target.id === 'queueModalClose' || e.target.id === 'queueModalOverlay')) arbitricaCloseModal();
     });
     document.addEventListener('click', function(e) {
-      var t = e.target && e.target.closest ? e.target.closest('#intentOverlay [data-answer], #intentClose') : null;
-      if (t) arbitricaIntentDone(t.getAttribute('data-answer') || '');
+      var t = e.target && e.target.closest ? e.target.closest('#intentOverlay [data-answer], #intentOverlay [data-trips], #intentClose') : null;
+      if (!t) return;
+      if (t.hasAttribute('data-trips')) arbitricaTripsDone(t.getAttribute('data-trips'));
+      else arbitricaIntentDone(t.getAttribute('data-answer') || '');
     });
     document.addEventListener('keydown', function(e) {
       if (e.key !== 'Escape') return;
