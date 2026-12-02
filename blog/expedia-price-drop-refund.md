@@ -3,7 +3,7 @@
 Expedia's Hotel Price Guarantee has ended and its Price Drop Protection covers selected flights only. Here is how to still pay less for the same hotel.
 
 Source: https://arbitrica.com/blog/expedia-price-drop-refund.html  
-Updated: 2026-11-04  
+Updated: 2026-12-02  
 Topic: Save money
 
 ## Key takeaways
@@ -12,7 +12,8 @@ Topic: Save money
 - Expedia's Price Drop Protection covers selected flights only, and only counts lower prices on Expedia itself.
 - With a refundable hotel rate you can rebook the identical hotel at a lower price and cancel the original before the deadline.
 - Always confirm the new booking before you cancel the original, and compare totals with all taxes and fees.
-- Arbitrica searches the same hotel from 195 countries at checkout and prepares everything at the lowest price on Earth.
+- Expedia's price guarantee claim page is still online, but it now says the guarantee ended on July 28, 2026 and only bookings made before that date still qualify, paid in OneKeyCash.
+- Arbitrica searches the same hotel from 195 countries once you choose your hotel room and prepares everything at the lowest price on Earth.
 
 If the price of your Expedia hotel drops after you book, Expedia will not refund the difference. Its Hotel Price Guarantee, the program that once paid members when they found a lower rate after booking, ended on July 28, 2026. What still works is simpler and more reliable: book a refundable rate, keep checking, rebook the identical hotel at the lower price before free cancellation ends, and search the same hotel from other countries before you pay.
 
@@ -27,6 +28,21 @@ Not anymore. Expedia and Hotels.com used to offer a Hotel Price Guarantee to One
 This was the second time Expedia stepped back from price matching. Skift reported that in October 2017 Expedia-branded sites dropped their long-standing promise to match a lower price found on other public sites within 24 hours of booking, which also came with a $50 travel coupon in the US. Old guides and forum posts still describe these programs, so if you read that "Expedia will match the price", check the date first.
 
 TipOld Expedia help pages about the Best Price Guarantee can still be found online. The terms that apply are the ones in force when you book, so do not rely on a guarantee page you cannot find linked from your current booking.
+
+## Expedia's price guarantee claim page is still online: what it says now
+
+Expedia's claim form for the Hotel Price Guarantee is still online at expedia.com/price-guarantee-claim, which is why some answers still describe the guarantee as if it were running. The same page now carries Expedia's own notice: "Hotel Price Guarantee will end on July 28, 2026 as part of updates to One Key. Eligible bookings made before this date will still qualify." (checked on December 2, 2026). So the form only helps if you booked before July 28, 2026. For a booking made on or after that date, Expedia does not pay the difference when the price drops.
+
+For an eligible booking made before July 28, 2026, the claim page lists these rules (checked on December 2, 2026):
+
+- Submit the claim before 12am, local hotel time, on the day of check-in.
+- The lower price was found online, and you can send a screenshot and the URL of the page.
+- The lower price is below your Expedia booking as shown in Expedia's search results, with tax included in the screenshot.
+- Everything matches: the property, room type, rate plan, change and refund policy, hotel extras such as Wi-Fi, and the exact dates.
+- Not accepted: membership or rewards rates, corporate or group rates, coupons, packages such as flight + hotel, deals where the hotel is revealed only after you pay, and a price that is no longer offered when you submit the form.
+- The difference is paid in OneKeyCash, which can only be used on Expedia, Hotels.com and Vrbo, not as cash.
+
+For any booking made today, the money comes from rebooking: keep a refundable rate, book the identical hotel at the lower total, and cancel the original before free cancellation ends. Arbitrica, a personal AI agent, uses an approach that repeats the search for the same hotel from 195 countries after you book and rebooks it at the lower price before free cancellation ends, confirming the new booking before the original is cancelled.
 
 ## What Expedia's Price Drop Protection covers (and what it does not)
 
@@ -123,6 +139,14 @@ Related: [How to get hotels cheaper: 15 ways that work in 2026](https://arbitric
 Looking for a different place to book than Expedia? See the [Expedia alternative now the Hotel Price Guarantee has ended](https://arbitrica.com/blog/expedia-alternative.html).
 
 ## Frequently asked questions
+
+### Can I still use Expedia's price guarantee claim form?
+
+Only for a booking made before July 28, 2026. The form at expedia.com/price-guarantee-claim is still online, but it now says: "Hotel Price Guarantee will end on July 28, 2026 as part of updates to One Key. Eligible bookings made before this date will still qualify." A claim must reach Expedia before 12am local hotel time on the day of check-in, with a screenshot and the URL of the lower price for the identical room, rate plan and dates (checked on December 2, 2026).
+
+### Does Expedia pay the price difference in cash?
+
+No. For eligible bookings made before July 28, 2026, Expedia issues the difference in OneKeyCash, which can only be used on Expedia, Hotels.com and Vrbo. Price Drop Protection on selected flights also pays back the difference or awards OneKeyCash, and it does not cover hotels (checked on December 2, 2026).
 
 ### Is there a tool that gets me the difference when my Expedia or Booking price drops?
 
