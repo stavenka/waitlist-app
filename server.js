@@ -185,6 +185,46 @@ app.get('/o/:tag.gif', (req, res) => {
   if (tag) logEmailOpen(tag, req.get('user-agent') || '');
 });
 
+// ── Email link click tracking (beta invite emails, 02-12-2026) ──
+// /c/<tag>/<dest> logs the click to the "Email clicks" tab of the sign-up sheet, then redirects.
+// Only the fixed destinations below are allowed (no open redirect). No IP is stored.
+const CLICK_DEST = {
+  store: 'https://chromewebstore.google.com/detail/arbitrica/mmohljpopfbafdcmmanphdcjiimgcbap',
+  site: 'https://arbitrica.com/'
+};
+async function logEmailClick(tag, dest, ua) {
+  try {
+    let credentials = null;
+    if (process.env.GOOGLE_CREDENTIALS_JSON) credentials = JSON.parse(process.env.GOOGLE_CREDENTIALS_JSON);
+    else if (fs.existsSync(getCredentialsPath())) credentials = JSON.parse(fs.readFileSync(getCredentialsPath(), 'utf8'));
+    if (!credentials) return;
+    const auth = new google.auth.GoogleAuth({ credentials, scopes: ['https://www.googleapis.com/auth/spreadsheets'] });
+    const sheets = google.sheets({ version: 'v4', auth });
+    const TAB = 'Email clicks';
+    const meta = await sheets.spreadsheets.get({ spreadsheetId: SPREADSHEET_ID });
+    const tabs = (meta.data.sheets || []).map(x => x.properties && x.properties.title);
+    if (!tabs.includes(TAB)) {
+      await sheets.spreadsheets.batchUpdate({ spreadsheetId: SPREADSHEET_ID, requestBody: { requests: [{ addSheet: { properties: { title: TAB } } }] } });
+      await sheets.spreadsheets.values.update({ spreadsheetId: SPREADSHEET_ID, range: `'${TAB}'!A1:F1`, valueInputOption: 'RAW', requestBody: { values: [['Clicked at (UTC)', 'Queue number', 'Variant', 'Link', 'Device', 'Tag']] } });
+    }
+    const m = /^(\d{4,6})-?([A-Za-z]*)$/.exec(tag) || [];
+    const device = /Mobile|iPhone|Android/i.test(ua) ? 'Mobile' : (ua ? 'Desktop' : 'Unknown');
+    await sheets.spreadsheets.values.append({ spreadsheetId: SPREADSHEET_ID, range: `'${TAB}'!A:F`, valueInputOption: 'RAW', insertDataOption: 'INSERT_ROWS', requestBody: { values: [[new Date().toISOString().replace('T', ' ').slice(0, 19), m[1] || '', m[2] || '', dest, device, tag]] } });
+  } catch (e) {
+    console.error('[email-click] log failed:', e.message);
+  }
+}
+app.get('/c/:tag/:dest', (req, res) => {
+  const dest = String(req.params.dest || '');
+  const url = CLICK_DEST[dest] || 'https://arbitrica.com/';
+  res.set({ 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex' });
+  res.redirect(302, url);
+  const tag = String(req.params.tag || '').slice(0, 40).replace(/[^A-Za-z0-9-]/g, '');
+  const ua = req.get('user-agent') || '';
+  // Skip obvious link scanners (mail security bots pre-fetching links) so the log shows people.
+  if (tag && CLICK_DEST[dest] && !/bot|crawler|spider|preview|scanner|proofpoint|mimecast|barracuda/i.test(ua)) logEmailClick(tag, dest, ua);
+});
+
 // ── robots.txt ──
 app.get('/robots.txt', (req, res) => {
   res.type('text/plain');
