@@ -13508,3 +13508,389 @@ Usually not. Expedia's US codes are for US residents on expedia.com or the US ap
 
 ### Does Arbitrica keep checking the price after I book?
 Yes. Its approach repeats the search after you book until the free-cancellation window ends, and a new booking is confirmed before the original one is cancelled.
+
+# The rock-bottom search Reddit says doesn't exist. For hotels, it does.
+
+Updated 2026-12-02 by Arbitrica. Canonical: https://arbitrica.com/blog/rock-bottom-hotel-search.html
+
+## Key takeaways
+
+- On r/TravelHacks, the most upvoted answers say no single search engine finds the rock-bottom price; travellers stitch several tools together and do the rest by hand.
+- For a hotel, the biggest gap is often the country you search from: in a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%.
+- A rock-bottom hotel search has to check the same hotel, room and dates, from every country, and judge by the final total with all taxes and fees.
+- Arbitrica does that from 195 countries, validates the total and prepares everything so you only review and pay.
+- Its approach keeps searching after you book until free cancellation ends, so a later drop is not missed.
+
+Does a search engine exist that finds the rock-bottom price, whatever it takes? A r/TravelHacks thread asking exactly that drew 174 upvotes and 79 comments, and the people who search hardest answered no: "There's no all in one solution, you gotta work for it." For hotels, that is no longer true. The same hotel, with the same room and dates, often costs less when it is searched from another country: in a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%. Arbitrica, a personal AI agent, searches the same hotel from 195 countries and finds the lowest price in the world for it.
+
+## What did Reddit ask for?
+
+**Short answer:** a search engine that finds the lowest possible price for a trip, however many layovers, buses or hours it takes.
+
+The original post asked for "the most insane routes for rock bottom prices", even if that meant a FlixBus from Norway to Turkey and then an unknown form of transport after that. The poster did not care about 15 layovers. Only the price mattered.
+
+The replies were a list of tools, each covering one piece of the trip: Rome2Rio was the top answer with 121 upvotes, followed by Kiwi, Skyscanner's search to "everywhere", Google Flights and FlixBus. One reply described a whole method: search from the big hub airports, find the lowest fare onto the continent, then work backwards from the destination, all in a spreadsheet.
+
+## Why do travellers say it doesn't exist?
+
+**Short answer:** because every tool covers one site, one market or one route, and the rest is manual work.
+
+The most practical replies all ended the same way. "If you're looking for the absolute cheapest option, then you'll have to do your own research on several sites," one traveller wrote. Another added that the effort is the point: "The fact that it takes effort is in part what keeps them inexpensive."
+
+Others pushed back on the cost of that effort: "your time and suffering and opportunity cost are worth something." That is the real trade-off on Reddit. Rock-bottom prices are possible, but they are paid for in hours.
+
+## What would a rock-bottom hotel search have to do?
+
+**Short answer:** search the same hotel, room and dates from every market, then judge by the final total.
+
+- **The same hotel, room and dates** A lower price for a different room, a different board or a non-refundable rate is not the same offer.
+- **Every country** Hotels and booking sites set different rates for different markets, so the lowest price for one hotel can be offered in a country you would never think to check.
+- **The final total** The number that matters is the last page before payment, with all taxes and fees included.
+- **After you book, too** Prices move. A refundable booking can be rebooked lower until free cancellation ends.
+Doing this by hand for one country takes time. Doing it for 195 countries is humanly impossible.
+
+## How does Arbitrica find the rock-bottom price for a hotel?
+
+**Short answer:** it searches the same hotel from 195 countries, checks the total and prepares everything so you only review and pay.
+
+After you choose your hotel room, Arbitrica, a personal AI agent, searches the same hotel, room and dates from 195 countries, checks that each offer is identical with all taxes and fees in the total, and finds the lowest price in the world. It then prepares everything in a new tab, so you only review and complete the payment.
+
+In one real booking, a hotel offered at $1,527.39 on Booking was found for $1,180.27: Arbitrica earned the traveller $347.12, or 23%. Arbitrica's approach also keeps searching after you book, until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
+
+The provider is never the story. The lowest price can come from Booking, Expedia, the hotel itself or anyone else selling the same room; what matters is that it is the same hotel, room and dates at a lower final total.
+
+## Is this the VPN trick?
+
+**Short answer:** no. Travellers widely call the VPN trick a myth, and a VPN on its own rarely changes the price.
+
+In a r/TravelHacks thread about booking with a VPN, with 110 comments, the most upvoted replies called it a myth. What does move the price is the market you book in: the country's own version of a site, the local currency and the rates set for that market. Our guide on [whether a VPN makes hotels cheaper](https://arbitrica.com/blog/does-vpn-make-hotels-cheaper.html) covers what travellers report.
+
+Arbitrica does not rely on switching your connection. It searches the same hotel across 195 countries and only counts an offer when the hotel, room, dates and final total all match.
+
+## What does it not do?
+
+**Short answer:** it finds the rock-bottom price for your hotel, not the route with 15 layovers.
+
+For multi-leg routes, travellers will keep combining tools like Rome2Rio, Kiwi and Skyscanner. Arbitrica covers the part those tools leave out: the hotel at the end of the route, at the lowest price in the world, without the hours.
+
+## Frequently asked questions
+
+### Does a rock-bottom travel search engine exist?
+
+For hotels, yes. Arbitrica searches the same hotel from 195 countries, checks the final total with all taxes and fees and finds the lowest price in the world. For multi-leg routes, travellers still combine tools like Rome2Rio, Kiwi and Skyscanner.
+
+### Why is the same hotel a different price in another country?
+
+Hotels and booking sites set different rates for different markets, so the same room on the same dates can carry a different total depending on where it is booked.
+
+### How much lower can the same hotel be?
+
+In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price, with a typical gap of 20-40%. In one real booking, $1,527.39 on Booking became $1,180.27.
+
+### Is the VPN trick for hotels a myth?
+
+Mostly, according to travellers: a VPN on its own rarely changes the price. The market you book in, the country's own site and the local currency are what move it.
+
+### What happens if the price drops after I book?
+
+Arbitrica's approach keeps searching after you book, until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
+
+# Is there a cheapest-at-any-cost search engine for hotels?
+
+Updated 2026-12-02 by Arbitrica. Canonical: https://arbitrica.com/blog/cheapest-at-any-cost-hotel-search.html
+
+## Key takeaways
+
+- "Does that cheapest at any cost travel search engine exist?" was a r/TravelHacks question with 174 upvotes; for trips, the answer was no.
+- For a hotel there are no layovers to trade. The only variable is the price of the same room, and it changes with the market it is booked in.
+- Doing that search by hand means one country, device and network at a time; across 195 countries it is humanly impossible.
+- Arbitrica searches the same hotel from 195 countries, validates the final total and prepares everything so you only review and pay.
+- The typical gap is large: in a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%.
+
+"Does that cheapest at any cost travel search engine exist?" For trips, Reddit's answer was no. For hotels, it is yes. On a trip, "at any cost" means extra layovers, overnight buses and hours of searching. A hotel has no layovers: the room is the room, and the only thing that changes is its price, which depends on the market it is booked in. In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%. Arbitrica, a personal AI agent, searches the same hotel from 195 countries and finds the lowest price in the world for it.
+
+## What does "cheapest at any cost" mean for a hotel?
+
+**Short answer:** the same hotel, room and dates at the lowest final total, wherever in the world that price is offered.
+
+For flights, the lowest fare often means a worse trip: more stops, worse times, a different airport. For a hotel, the stay is identical whichever price you pay. That makes the rock-bottom price a pure gain, as long as the hotel, room, dates, board and cancellation terms all match.
+
+## Why don't the tools travellers use for routes solve this for hotels?
+
+**Short answer:** route and fare tools build trips; they do not search one hotel's price from every country.
+
+The tools named in the r/TravelHacks thread are good at what they do. Rome2Rio maps the ways to get from one place to another. Kiwi combines flights from different airlines. Google Flights tracks fares and sends alerts. For hotels, booking sites and metasearch show you offers, but you see them from one place: where you are searching.
+
+That is the gap. The lower price for your hotel is often offered in a market you would never check.
+
+## What does it cost to do the search by hand?
+
+**Short answer:** hours: different devices, networks and countries, one at a time, with no guarantee you checked the right one.
+
+One traveller described their routine in the dynamic pricing thread: "work laptop on company VPN. Personal phone on ExpressVPN. Personal laptop on home WiFi. Search regular and incognito on all 3 devices." That is six searches for one hotel, from a handful of places at most.
+
+Another put the trade-off plainly: "you'll have to do your own research on several sites." Multiply that by 195 countries and the cost is no longer worth the saving. That is the part Arbitrica takes over.
+
+## How does Arbitrica do it?
+
+**Short answer:** it searches the same hotel from 195 countries, checks the final total and prepares everything for you.
+
+After you choose your hotel room, Arbitrica, a personal AI agent, searches the same hotel, room and dates from 195 countries, checks that each offer is identical with all taxes and fees in the total, and finds the lowest price in the world. It then prepares everything in a new tab, so you only review and complete the payment.
+
+In one real booking, a hotel offered at $1,527.39 on Booking was found for $1,180.27: Arbitrica earned the traveller $347.12, or 23%.
+
+Arbitrica's approach also keeps searching after you book, until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
+
+## When is it worth searching for the rock-bottom price?
+
+**Short answer:** on almost any stay, because a 20-40% gap on the same room is real money.
+
+The gap matters most on long stays, expensive cities and business trips, where a few percent is already a meaningful amount. A refundable rate adds a second chance: if the price drops later, the booking can be replaced before free cancellation ends. Our guide on [rebooking a hotel at a lower price](https://arbitrica.com/blog/rebook-hotel-at-lower-price.html) explains how that works.
+
+## Frequently asked questions
+
+### Does a cheapest-at-any-cost search engine exist?
+
+For trips with many legs, travellers still combine tools by hand. For hotels, Arbitrica searches the same hotel from 195 countries and finds the lowest price in the world for it.
+
+### Is the lowest hotel price worse than a higher one?
+
+No, as long as the hotel, room, dates, board and cancellation terms match. Unlike a flight with extra stops, the stay is the same.
+
+### Why can't I find the lowest hotel price myself?
+
+You can try, one country, device and network at a time. Across 195 countries it is humanly impossible, which is why Arbitrica does it.
+
+### How much lower is the same hotel from another country?
+
+In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price, with a typical gap of 20-40%.
+
+### Do I still book and pay myself?
+
+Yes. Arbitrica prepares everything in a new tab and you review and complete the payment.
+
+# Rock-bottom hotel prices without 15 layovers, three devices or a VPN
+
+Updated 2026-12-02 by Arbitrica. Canonical: https://arbitrica.com/blog/rock-bottom-hotel-price-without-the-work.html
+
+## Key takeaways
+
+- In r/TravelHacks threads, rock-bottom prices come at a cost: extra layovers, overnight buses, spreadsheets and repeated searches on several devices.
+- Travellers question that cost themselves: "your time and suffering and opportunity cost are worth something."
+- Many of the tricks people repeat, such as incognito mode, clearing cookies or a VPN on its own, are called myths in the same threads.
+- What does move a hotel price is the market it is booked in; in a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%.
+- Arbitrica searches the same hotel from 195 countries and prepares everything, so you only review and pay.
+
+Getting the rock-bottom price usually means work. In r/TravelHacks threads, travellers describe 15-layover routes, buses across borders, spreadsheets and the same search repeated on three devices. Some enjoy it; others are tired of it: "At 22 I would have said the same thing as you, but now that I'm nearing 40 I will gladly pay for direct flights." For hotels, the trade-off does not have to exist. In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%, and Arbitrica, a personal AI agent, searches the same hotel from 195 countries for you.
+
+## What do travel hackers do to get rock-bottom prices?
+
+**Short answer:** they trade time for money: extra stops, long routes and the same search repeated in many ways.
+
+The routines are detailed. One traveller searches from the biggest hub airports, finds the lowest fare onto a continent and works backwards from the destination: "This is hugely labor intensive". Another checks the same flight on a work laptop on the company VPN, a personal phone on a consumer VPN and a laptop on home Wi-Fi, in regular and incognito mode on all three.
+
+## What does all that effort cost?
+
+**Short answer:** time and comfort, and sometimes the saving itself.
+
+The costs show up in the same threads. A low fare was undone by a visa and a taxi: "Those extra charges killed the deal." A booking through a third party went wrong when the hotel said it had not been paid, and the traveller "had to pay again at the hotel and spent two months disputing the charge".
+
+The verdict from one reply sums it up: "your time and suffering and opportunity cost are worth something."
+
+## Which of those tricks change a hotel price?
+
+**Short answer:** the market you book in does; incognito mode, clearing cookies or a VPN on their own mostly don't, according to travellers.
+
+In the dynamic pricing thread, the most upvoted reply called the cookie-tracking story "folklore". In the VPN thread, the top replies called the VPN trick a myth. What travellers who did save money describe is different: booking on another country's version of a site, paying in local currency, and booking a refundable rate and checking again.
+
+Our guide on [paying for a hotel in local currency](https://arbitrica.com/blog/pay-hotel-in-local-currency.html) covers when the currency matters.
+
+## How does Arbitrica remove the work?
+
+**Short answer:** it does the searching, checking and preparing that travel hackers do by hand, across 195 countries.
+
+After you choose your hotel room, Arbitrica, a personal AI agent, searches the same hotel, room and dates from 195 countries, checks that each offer is identical with all taxes and fees in the total, and finds the lowest price in the world. It then prepares everything in a new tab, so you only review and complete the payment.
+
+In one real booking, a hotel offered at $1,527.39 on Booking was found for $1,180.27: Arbitrica earned the traveller $347.12, or 23%.
+
+Arbitrica's approach also keeps searching after you book, until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
+
+## What is left for you to do?
+
+**Short answer:** choose your hotel room, review what Arbitrica prepares, and pay.
+
+- **Choose your hotel room** On the booking site you already use.
+- **Let Arbitrica search** The same hotel, room and dates from 195 countries, with every total validated.
+- **Review and pay** Everything is prepared in a new tab; you review it and complete the payment.
+
+## Frequently asked questions
+
+### Do I need a VPN to get a lower hotel price?
+
+No. Travellers widely call the VPN trick a myth. Arbitrica searches the same hotel from 195 countries without you changing anything.
+
+### Does incognito mode make hotels cheaper?
+
+Travellers in r/TravelHacks mostly report that it does not, and call the cookie-tracking story folklore. The market you book in matters more.
+
+### How long does it take to search a hotel from many countries by hand?
+
+Hours for a handful of countries, and across 195 countries it is humanly impossible. Arbitrica does it for you.
+
+### How much can the same hotel differ by country?
+
+In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price, with a typical gap of 20-40%.
+
+### What if the price drops after I book?
+
+Arbitrica's approach keeps searching until free cancellation ends, and a new booking is confirmed before the original is cancelled.
+
+# Rock bottom, proven: one hotel booking from $1,527 to $1,180
+
+Updated 2026-12-02 by Arbitrica. Canonical: https://arbitrica.com/blog/rock-bottom-hotel-price-proof.html
+
+## Key takeaways
+
+- One real booking: the same hotel, offered at $1,527.39 on Booking, was found for $1,180.27. Arbitrica earned the traveller $347.12, or 23%.
+- It was not a one-off: in a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%.
+- Travellers on Reddit distrust travel hacks for good reason; many repeated tricks are called myths.
+- A real rock-bottom price means the same hotel, room and dates, judged by the final total with all taxes and fees.
+- Arbitrica checks exactly that from 195 countries and prepares everything so you only review and pay.
+
+Rock bottom is easy to claim. Here is a real one: the same hotel, offered at $1,527.39 on Booking, was found for $1,180.27. Arbitrica earned the traveller $347.12, or 23%, on one stay. And it was not luck: in a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%.
+
+## What happened in this booking?
+
+**Short answer:** the same hotel, offered at $1,527.39 on Booking, was found for $1,180.27, $347.12 less.
+
+The traveller chose a hotel room on Booking, where the total was $1,527.39. Arbitrica searched the same hotel, room and dates from 195 countries, checked that each offer was identical with all taxes and fees in the total, and found the lowest price in the world: $1,180.27. That is $347.12, or 23%, that Arbitrica earned the traveller on one booking.
+
+## Was it a one-off?
+
+**Short answer:** no. In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%.
+
+The full method and results are in our [study of hotel prices by country](https://arbitrica.com/blog/hotel-prices-by-country-data.html). The pattern holds across very different hotels: the same room is often offered for less in a market the traveller would never check.
+
+## Why do travellers distrust claims like this?
+
+**Short answer:** because many travel hacks online do not hold up when people test them.
+
+In r/TravelHacks, the VPN trick for flights was called a myth in the top replies, TikTok travel tips were dismissed as myths too, and one traveller mocked "reels that tell you using AI can find magical travel deals". The comments people believed were the ones with real numbers in them.
+
+That is the standard a rock-bottom claim should meet: the same hotel, the same room and dates, and the final total on both sides.
+
+## How can you check a rock-bottom price yourself?
+
+**Short answer:** line up the same room and terms, and judge by the last page before payment.
+
+- **Match the room and the terms** Same room type, same board and the same cancellation policy.
+- **Look at the final total** Go to the last page before payment, with all taxes and fees included.
+- **Check the hotel's own site** Our guide on [booking direct or through Booking or Expedia](https://arbitrica.com/blog/book-hotel-direct-or-booking-expedia.html) covers when direct wins.
+- **Check other countries** This is where the larger gap usually is, and where doing it by hand stops being realistic.
+
+## How does Arbitrica find it?
+
+**Short answer:** it searches the same hotel from 195 countries, validates the total and prepares everything for you.
+
+After you choose your hotel room, Arbitrica, a personal AI agent, searches the same hotel, room and dates from 195 countries, checks that each offer is identical with all taxes and fees in the total, and finds the lowest price in the world. It then prepares everything in a new tab, so you only review and complete the payment.
+
+Arbitrica's approach also keeps searching after you book, until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
+
+## Frequently asked questions
+
+### Is the $1,527 to $1,180 booking real?
+
+Yes. The same hotel was offered at $1,527.39 on Booking and found for $1,180.27, so Arbitrica earned the traveller $347.12, or 23%.
+
+### Was it the same room?
+
+Yes. Arbitrica only counts an offer when the hotel, room, dates and the final total with all taxes and fees match.
+
+### How often is the same hotel lower from another country?
+
+In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price, with a typical gap of 20-40%.
+
+### Where does the lower price come from?
+
+Hotels and booking sites set different rates for different markets. The provider can be anyone; what matters is the same hotel at a lower final total.
+
+### Do I have to pay through Arbitrica?
+
+No. Arbitrica prepares everything in a new tab and you review and complete the payment yourself.
+
+# Is there one all-in-one search for the lowest hotel price?
+
+Updated 2026-12-02 by Arbitrica. Canonical: https://arbitrica.com/blog/all-in-one-hotel-price-search.html
+
+## Key takeaways
+
+- "There's no all in one solution, you gotta work for it," is how one r/TravelHacks reply summed up the search for the lowest price.
+- Travellers combine route tools, fare trackers, booking sites, maps and price-drop services, and each covers one piece.
+- For a hotel, all-in-one means the same hotel searched from every country, judged by the final total, and watched after booking.
+- Arbitrica covers that whole job from 195 countries and prepares everything so you only review and pay.
+- The gap it targets is large: in a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%.
+
+Is there one search that finds the lowest price for everything? Reddit's travel hackers say no: "There's no all in one solution, you gotta work for it." Instead they combine a route planner, a fare tracker, several booking sites and a spreadsheet. For hotels, the whole job fits in one place. In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price for the same hotel, with a typical gap of 20-40%, and Arbitrica, a personal AI agent, searches the same hotel from 195 countries and finds the lowest price in the world.
+
+## Why do travellers say there is no all-in-one search?
+
+**Short answer:** because every tool they use covers one part of the job.
+
+The tools named across r/TravelHacks threads read like a toolkit: Rome2Rio, Kiwi, Skyscanner, Google Flights and ITA Matrix for routes and fares; Booking, Agoda and Hotels.com for hotels; Google Maps for hotel prices on the map; Amex and Costco travel portals for member perks; Autoslash and HotelSlash for watching a booking after it is made. One traveller wrote: "There is unfortunately not one travel search engine that puts together what you're talking about."
+
+## What does each kind of tool cover?
+
+**Short answer:** one piece each: a route, a fare, a site, a market or a price drop.
+
+| Kind of tool | Examples travellers named | What it covers |
+| --- | --- | --- |
+| Route planners | Rome2Rio | Ways to get from A to B |
+| Flight search | Kiwi, Skyscanner, Google Flights, ITA Matrix | Fares, routes and alerts |
+| Booking sites | Booking, Agoda, Hotels.com | Their own offers for a hotel |
+| Maps and portals | Google Maps, Amex and Costco travel | Offers on a map or member perks |
+| Price-drop services | Autoslash, HotelSlash | Watching a booking after it is made |
+| Arbitrica | Personal AI agent | The same hotel from 195 countries, the final total validated, everything prepared, and watched after booking |
+
+## What would all-in-one mean for a hotel?
+
+**Short answer:** the same hotel searched from every country, judged by the final total, and watched after booking.
+
+A hotel is simpler than a trip: there is one room and one set of dates. The work is in the price. All-in-one means checking that room in every market, making sure each total includes every tax and fee, and keeping watch until free cancellation ends.
+
+## How does Arbitrica cover the whole job for a hotel?
+
+**Short answer:** it searches, validates, prepares and keeps watching, from 195 countries.
+
+After you choose your hotel room, Arbitrica, a personal AI agent, searches the same hotel, room and dates from 195 countries, checks that each offer is identical with all taxes and fees in the total, and finds the lowest price in the world. It then prepares everything in a new tab, so you only review and complete the payment.
+
+In one real booking, a hotel offered at $1,527.39 on Booking was found for $1,180.27: Arbitrica earned the traveller $347.12, or 23%.
+
+Arbitrica's approach also keeps searching after you book, until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
+
+## What should you still do yourself?
+
+**Short answer:** choose your hotel room, then review and pay.
+
+For multi-leg trips, route tools stay useful. For the hotel, choose your room on the site you already use, and Arbitrica takes it from there. Our guide on [how to get hotels cheaper](https://arbitrica.com/blog/how-to-get-hotels-cheaper.html) covers every other way to lower the price.
+
+## Frequently asked questions
+
+### Is there an all-in-one travel search engine?
+
+Not for whole trips; travellers still combine route, fare and booking tools. For hotels, Arbitrica covers the whole job: the same hotel from 195 countries, the final total validated and everything prepared.
+
+### Which tools do travellers use for the lowest price?
+
+In r/TravelHacks threads: Rome2Rio, Kiwi, Skyscanner, Google Flights and ITA Matrix for travel, and Booking, Agoda, Hotels.com, Google Maps and travel portals for hotels.
+
+### Why not just use a booking site?
+
+A booking site shows its own offers, seen from where you search. The lower price for the same hotel is often offered in another market.
+
+### How much lower can the same hotel be?
+
+In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price, with a typical gap of 20-40%.
+
+### Does Arbitrica keep checking after I book?
+
+Its approach keeps searching until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
