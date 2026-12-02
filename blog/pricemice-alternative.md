@@ -84,6 +84,8 @@ Trackers such as HotelMonitor and Rate Ranger watch the price you already have; 
 
 Want a tool that checks one hotel link on other sites? See the [Tripdify alternative that searches the same hotel from 195 countries](https://arbitrica.com/blog/tripdify-alternative.html) and the [Borderbasket alternative that finds the lowest hotel price in the world](https://arbitrica.com/blog/borderbasket-alternative.html).
 
+Using Honey on hotel sites? See [Honey for hotels: the AI that finds the lowest hotel price on Earth](https://arbitrica.com/blog/honey-for-hotels.html).
+
 ## Frequently asked questions
 
 ### Is there a tool that checks hotel prices from other countries on Expedia and Agoda, like PriceMice does on Booking?

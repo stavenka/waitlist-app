@@ -138,6 +138,8 @@ Related: [How to get hotels cheaper: 15 ways that work in 2026](https://arbitric
 
 Looking for a different place to book than Expedia? See the [Expedia alternative now the Hotel Price Guarantee has ended](https://arbitrica.com/blog/expedia-alternative.html).
 
+Trying a coupon code on Expedia? See [Expedia coupon codes vs the same hotel searched from 195 countries](https://arbitrica.com/blog/expedia-coupon-codes.html).
+
 ## Frequently asked questions
 
 ### Can I still use Expedia's price guarantee claim form?

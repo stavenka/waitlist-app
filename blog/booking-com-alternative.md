@@ -83,6 +83,8 @@ Searching on trivago first? See the [Trivago alternative for the lowest hotel pr
 
 Weighing Booking against Hotels.com? See [is Hotels.com cheaper than Booking? What the data shows](https://arbitrica.com/blog/is-hotels-com-cheaper-than-booking.html).
 
+Looking for a Booking discount code? See [Booking.com discount code? Try the same hotel from 195 countries instead](https://arbitrica.com/blog/booking-com-discount-code.html).
+
 ## Frequently asked questions
 
 ### What is the best alternative to Booking.com for the lowest hotel price?

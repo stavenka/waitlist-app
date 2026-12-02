@@ -126,6 +126,8 @@ Weighing RatePunk against PriceMice? See [PriceMice vs RatePunk: which one finds
 
 Wondering whether RatePunk itself can be trusted? See [Is RatePunk legit? RatePunk review: does it work?](https://arbitrica.com/blog/is-ratepunk-legit.html)
 
+Looking for a coupon tool for hotels? See [Honey for hotels: the AI that finds the lowest hotel price on Earth](https://arbitrica.com/blog/honey-for-hotels.html).
+
 ## Frequently asked questions
 
 ### What is the best RatePunk alternative?

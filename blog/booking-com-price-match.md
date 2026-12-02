@@ -130,6 +130,8 @@ The same approach works beyond hotels: flights, car rentals, event tickets, pre-
 
 - **You booked a non-refundable rate:** the price match is your only route, and only against an offer with the same non-refundable conditions.
 
+Trying a coupon code on Booking first? See [Booking.com discount code? Try the same hotel from 195 countries instead](https://arbitrica.com/blog/booking-com-discount-code.html).
+
 ## Frequently asked questions
 
 ### What is the Booking.com price match guarantee claim process?

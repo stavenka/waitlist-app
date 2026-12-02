@@ -79,6 +79,8 @@ Booking, Expedia and Agoda each show their own rates for your search. Arbitrica 
 
 Booking on Hotels.com? See the [Hotels.com alternative for the lowest hotel price in the world](https://arbitrica.com/blog/hotels-com-alternative.html).
 
+Have an Expedia coupon code? See [Expedia coupon codes vs the same hotel searched from 195 countries](https://arbitrica.com/blog/expedia-coupon-codes.html).
+
 ## Frequently asked questions
 
 ### What is the best Expedia alternative for hotels?
