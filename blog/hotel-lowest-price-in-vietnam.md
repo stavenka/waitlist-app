@@ -1,0 +1,40 @@
+# Lowest hotel prices in Vietnam: 38 popular hotels
+
+- [Sofitel Legend Metropole Hanoi](https://arbitrica.com/blog/sofitel-legend-metropole-hanoi-lowest-price.html), Hanoi: around $400 a night, 27% less from Papua New Guinea
+- [Lotte Hotel Hanoi](https://arbitrica.com/blog/lotte-hotel-hanoi-lowest-price.html), Hanoi: around $180 a night, 27% less from Pakistan
+- [JW Marriott Hotel Hanoi](https://arbitrica.com/blog/jw-marriott-hotel-hanoi-lowest-price.html), Hanoi: around $200 a night, 20% less from Serbia
+- [Capella Hanoi](https://arbitrica.com/blog/capella-hanoi-lowest-price.html), Hanoi: around $700 a night, 25% less from Romania
+- [Hilton Hanoi Opera](https://arbitrica.com/blog/hilton-hanoi-opera-lowest-price.html), Hanoi: around $150 a night, 25% less from Fiji
+- [Pan Pacific Hanoi](https://arbitrica.com/blog/pan-pacific-hanoi-lowest-price.html), Hanoi: around $150 a night, 19% less from Ecuador
+- [Park Hyatt Saigon](https://arbitrica.com/blog/park-hyatt-saigon-lowest-price.html), Ho Chi Minh City: around $400 a night, 23% less from Ecuador
+- [The Reverie Saigon](https://arbitrica.com/blog/the-reverie-saigon-lowest-price.html), Ho Chi Minh City: around $330 a night, 27% less from Dominican Republic
+- [Caravelle Saigon](https://arbitrica.com/blog/caravelle-saigon-lowest-price.html), Ho Chi Minh City: around $180 a night, 22% less from Colombia
+- [Sheraton Saigon Grand Opera Hotel](https://arbitrica.com/blog/sheraton-saigon-grand-opera-hotel-lowest-price.html), Ho Chi Minh City: around $200 a night, 23% less from Poland
+- [InterContinental Danang Sun Peninsula Resort](https://arbitrica.com/blog/intercontinental-danang-sun-peninsula-resort-lowest-price.html), Da Nang: around $700 a night, 16% less from Thailand
+- [Pullman Danang Beach Resort](https://arbitrica.com/blog/pullman-danang-beach-resort-lowest-price.html), Da Nang: around $180 a night, 25% less from Bolivia
+- [Hyatt Regency Danang Resort and Spa](https://arbitrica.com/blog/hyatt-regency-danang-resort-and-spa-lowest-price.html), Da Nang: around $220 a night, 27% less from Pakistan
+- [Four Seasons Resort The Nam Hai, Hoi An](https://arbitrica.com/blog/four-seasons-resort-the-nam-hai-hoi-an-lowest-price.html), Hoi An: around $900 a night, 26% less from Guatemala
+- [Anantara Hoi An Resort](https://arbitrica.com/blog/anantara-hoi-an-resort-lowest-price.html), Hoi An: around $220 a night, 24% less from Bolivia
+- [Six Senses Ninh Van Bay](https://arbitrica.com/blog/six-senses-ninh-van-bay-lowest-price.html), Nha Trang: around $900 a night, 17% less from Serbia
+- [Sheraton Nha Trang Hotel & Spa](https://arbitrica.com/blog/sheraton-nha-trang-hotel-and-spa-lowest-price.html), Nha Trang: around $130 a night, 23% less from Panama
+- [JW Marriott Phu Quoc Emerald Bay Resort & Spa](https://arbitrica.com/blog/jw-marriott-phu-quoc-emerald-bay-resort-and-spa-lowest-price.html), Phu Quoc: around $450 a night, 26% less from Mexico
+- [Vinpearl Resort & Spa Phu Quoc](https://arbitrica.com/blog/vinpearl-resort-and-spa-phu-quoc-lowest-price.html), Phu Quoc: around $150 a night, 22% less from Pakistan
+- [Hotel de la Coupole - MGallery](https://arbitrica.com/blog/hotel-de-la-coupole-mgallery-lowest-price.html), Sapa: around $150 a night, 27% less from Honduras
+- [La Siesta Premium Hang Be](https://arbitrica.com/blog/la-siesta-premium-hang-be-lowest-price.html), Hanoi: around $120 a night, 27% less from Bangladesh
+- [InterContinental Hanoi Westlake](https://arbitrica.com/blog/intercontinental-hanoi-westlake-lowest-price.html), Hanoi: around $200 a night, 26% less from Thailand
+- [Sofitel Saigon Plaza](https://arbitrica.com/blog/sofitel-saigon-plaza-lowest-price.html), Ho Chi Minh City: around $150 a night, 24% less from New Zealand
+- [Hotel Majestic Saigon](https://arbitrica.com/blog/hotel-majestic-saigon-lowest-price.html), Ho Chi Minh City: around $130 a night, 21% less from Portugal
+- [Liberty Central Saigon Riverside Hotel](https://arbitrica.com/blog/liberty-central-saigon-riverside-hotel-lowest-price.html), Ho Chi Minh City: around $100 a night, 27% less from Peru
+- [Fusion Maia Da Nang](https://arbitrica.com/blog/fusion-maia-da-nang-lowest-price.html), Da Nang: around $350 a night, 26% less from New Zealand
+- [Banyan Tree Lang Co](https://arbitrica.com/blog/banyan-tree-lang-co-lowest-price.html), Lang Co: around $500 a night, 24% less from Papua New Guinea
+- [La Siesta Hoi An Resort & Spa](https://arbitrica.com/blog/la-siesta-hoi-an-resort-and-spa-lowest-price.html), Hoi An: around $150 a night, 27% less from Tanzania
+- [Topas Ecolodge](https://arbitrica.com/blog/topas-ecolodge-lowest-price.html), Sapa: around $200 a night, 21% less from Egypt
+- [Vinpearl Resort & Spa Ha Long](https://arbitrica.com/blog/vinpearl-resort-and-spa-ha-long-lowest-price.html), Ha Long: around $150 a night, 20% less from Kenya
+- [Hằng Nga guesthouse](https://arbitrica.com/blog/hang-nga-guesthouse-lowest-price.html), Đà Lạt: around $100 a night, 23% less from Serbia
+- [Hotel Continental Saigon](https://arbitrica.com/blog/hotel-continental-saigon-lowest-price.html), Ho Chi Minh: around $70 a night, 25% less from Dominican Republic
+- [Dalat Palace Hotel](https://arbitrica.com/blog/dalat-palace-hotel-lowest-price.html), Đà Lạt: around $220 a night, 23% less from Panama
+- [Rex Hotel](https://arbitrica.com/blog/rex-hotel-lowest-price.html), Ho Chi Minh: around $70 a night, 19% less from Bulgaria
+- [Grand Hotel Saigon](https://arbitrica.com/blog/grand-hotel-saigon-lowest-price.html), Ho Chi Minh: around $100 a night, 27% less from Australia
+- [InterContinental Hanoi Landmark 72](https://arbitrica.com/blog/intercontinental-hanoi-landmark-72-lowest-price.html), Mỹ Đình: around $100 a night, 22% less from Canada
+- [Amanoi](https://arbitrica.com/blog/amanoi-lowest-price.html): around $220 a night, 27% less from Honduras
+- [Saigon Morin Hotel](https://arbitrica.com/blog/saigon-morin-hotel-lowest-price.html), Phú Hội: around $70 a night, 27% less from Serbia

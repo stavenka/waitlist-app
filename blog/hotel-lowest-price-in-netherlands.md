@@ -1,0 +1,58 @@
+# Lowest hotel prices in Netherlands: 56 popular hotels
+
+- [Waldorf Astoria Amsterdam](https://arbitrica.com/blog/waldorf-astoria-amsterdam-lowest-price.html), Amsterdam: around $1,100 a night, 26% less from Ecuador
+- [Hotel Okura Amsterdam](https://arbitrica.com/blog/hotel-okura-amsterdam-lowest-price.html), Amsterdam: around $450 a night, 26% less from Australia
+- [Pulitzer Amsterdam](https://arbitrica.com/blog/pulitzer-amsterdam-lowest-price.html), Amsterdam: around $500 a night, 24% less from Honduras
+- [NH Collection Amsterdam Grand Hotel Krasnapolsky](https://arbitrica.com/blog/nh-collection-amsterdam-grand-hotel-krasnapolsky-lowest-price.html), Amsterdam: around $330 a night, 15% less from Ghana
+- [Mövenpick Hotel Amsterdam City Centre](https://arbitrica.com/blog/movenpick-hotel-amsterdam-city-centre-lowest-price.html), Amsterdam: around $260 a night, 27% less from Ecuador
+- [Hilton Amsterdam](https://arbitrica.com/blog/hilton-amsterdam-lowest-price.html), Amsterdam: around $330 a night, 27% less from Serbia
+- [Sofitel Legend The Grand Amsterdam](https://arbitrica.com/blog/sofitel-legend-the-grand-amsterdam-lowest-price.html), Amsterdam: around $650 a night, 27% less from Papua New Guinea
+- [Conservatorium Hotel](https://arbitrica.com/blog/conservatorium-hotel-lowest-price.html), Amsterdam: around $800 a night, 24% less from South Africa
+- [Hotel Estheréa](https://arbitrica.com/blog/hotel-estherea-lowest-price.html), Amsterdam: around $330 a night, 26% less from New Zealand
+- [DoubleTree by Hilton Amsterdam Centraal Station](https://arbitrica.com/blog/doubletree-by-hilton-amsterdam-centraal-station-lowest-price.html), Amsterdam: around $280 a night, 25% less from Fiji
+- [Motel One Amsterdam](https://arbitrica.com/blog/motel-one-amsterdam-lowest-price.html), Amsterdam: around $170 a night, 22% less from Papua New Guinea
+- [INK Hotel Amsterdam - MGallery](https://arbitrica.com/blog/ink-hotel-amsterdam-mgallery-lowest-price.html), Amsterdam: around $300 a night, 27% less from Bulgaria
+- [Park Plaza Victoria Amsterdam](https://arbitrica.com/blog/park-plaza-victoria-amsterdam-lowest-price.html), Amsterdam: around $260 a night, 23% less from Peru
+- [Novotel Amsterdam City](https://arbitrica.com/blog/novotel-amsterdam-city-lowest-price.html), Amsterdam: around $180 a night, 20% less from Egypt
+- [Sir Albert Hotel](https://arbitrica.com/blog/sir-albert-hotel-lowest-price.html), Amsterdam: around $300 a night, 24% less from Costa Rica
+- [Hotel Des Indes The Hague](https://arbitrica.com/blog/hotel-des-indes-the-hague-lowest-price.html), The Hague: around $350 a night, 26% less from Papua New Guinea
+- [Grand Hotel Amrâth Kurhaus The Hague Scheveningen](https://arbitrica.com/blog/grand-hotel-amrath-kurhaus-the-hague-scheveningen-lowest-price.html), The Hague: around $250 a night, 21% less from Hungary
+- [Hotel New York](https://arbitrica.com/blog/hotel-new-york-lowest-price.html), Rotterdam: around $200 a night, 27% less from Honduras
+- [nhow Rotterdam](https://arbitrica.com/blog/nhow-rotterdam-lowest-price.html), Rotterdam: around $170 a night, 21% less from Pakistan
+- [Grand Hotel Karel V](https://arbitrica.com/blog/grand-hotel-karel-v-lowest-price.html), Utrecht: around $250 a night, 26% less from Vietnam
+- [Hotel De L'Europe Amsterdam](https://arbitrica.com/blog/hotel-de-leurope-amsterdam-lowest-price.html), Amsterdam: around $700 a night, 26% less from Hungary
+- [Andaz Amsterdam Prinsengracht](https://arbitrica.com/blog/andaz-amsterdam-prinsengracht-lowest-price.html), Amsterdam: around $450 a night, 27% less from Guatemala
+- [The Dylan Amsterdam](https://arbitrica.com/blog/the-dylan-amsterdam-lowest-price.html), Amsterdam: around $700 a night, 20% less from New Zealand
+- [W Amsterdam](https://arbitrica.com/blog/w-amsterdam-lowest-price.html), Amsterdam: around $500 a night, 24% less from Dominican Republic
+- [Hotel V Nesplein](https://arbitrica.com/blog/hotel-v-nesplein-lowest-price.html), Amsterdam: around $220 a night, 25% less from Pakistan
+- [Kimpton De Witt Amsterdam](https://arbitrica.com/blog/kimpton-de-witt-amsterdam-lowest-price.html), Amsterdam: around $330 a night, 15% less from Ecuador
+- [Room Mate Aitana](https://arbitrica.com/blog/room-mate-aitana-lowest-price.html), Amsterdam: around $250 a night, 15% less from Brazil
+- [Hotel Jakarta Amsterdam](https://arbitrica.com/blog/hotel-jakarta-amsterdam-lowest-price.html), Amsterdam: around $220 a night, 26% less from Hungary
+- [Fletcher Hotel Amsterdam](https://arbitrica.com/blog/fletcher-hotel-amsterdam-lowest-price.html), Amsterdam: around $150 a night, 27% less from Canada
+- [Hilton Rotterdam](https://arbitrica.com/blog/hilton-rotterdam-lowest-price.html), Rotterdam: around $180 a night, 27% less from Thailand
+- [InterContinental Amstel Amsterdam](https://arbitrica.com/blog/intercontinental-amstel-amsterdam-lowest-price.html), Amsterdam: around $270 a night, 21% less from Brazil
+- [Hard Rock Hotel Amsterdam](https://arbitrica.com/blog/hard-rock-hotel-amsterdam-lowest-price.html), Amsterdam: around $270 a night, 27% less from Morocco
+- [Hotel Pulitzer](https://arbitrica.com/blog/hotel-pulitzer-lowest-price.html), Amsterdam: around $180 a night, 26% less from Tanzania
+- [Hotel de Wereld](https://arbitrica.com/blog/hotel-de-wereld-lowest-price.html), Wageningen: around $270 a night, 21% less from Nigeria
+- [Hotel de Draak](https://arbitrica.com/blog/hotel-de-draak-lowest-price.html), Bergen op Zoom: around $270 a night, 27% less from Tanzania
+- [De Zalm](https://arbitrica.com/blog/de-zalm-lowest-price.html), Gouda: around $180 a night, 15% less from Argentina
+- [Faralda Crane Hotel](https://arbitrica.com/blog/faralda-crane-hotel-lowest-price.html), Amsterdam: around $180 a night, 23% less from India
+- [Apollo Hotel Amsterdam](https://arbitrica.com/blog/apollo-hotel-amsterdam-lowest-price.html), Amsterdam: around $180 a night, 17% less from Colombia
+- [Nhow Amsterdam RAI](https://arbitrica.com/blog/nhow-amsterdam-rai-lowest-price.html), Amsterdam: around $180 a night, 27% less from Indonesia
+- [Van der Valk Hotel Breukelen](https://arbitrica.com/blog/van-der-valk-hotel-breukelen-lowest-price.html), Stichtse Vecht: around $180 a night, 27% less from Bangladesh
+- [Crowne Plaza Maastricht](https://arbitrica.com/blog/crowne-plaza-maastricht-lowest-price.html), Maastricht: around $270 a night, 21% less from Lithuania
+- [Efteling Hotel](https://arbitrica.com/blog/efteling-hotel-lowest-price.html), Loon op Zand: around $180 a night, 22% less from Papua New Guinea
+- [Plaza Resort Bonaire](https://arbitrica.com/blog/plaza-resort-bonaire-lowest-price.html): around $270 a night, 22% less from Portugal
+- [Marriott Hotel, Amsterdam](https://arbitrica.com/blog/marriott-hotel-amsterdam-lowest-price.html), Amsterdam: around $270 a night, 18% less from Ukraine
+- [Hilton The Hague](https://arbitrica.com/blog/hilton-the-hague-lowest-price.html), The Hague: around $270 a night, 24% less from Costa Rica
+- [Hotel Amsterdam De Roode Leeuw](https://arbitrica.com/blog/hotel-amsterdam-de-roode-leeuw-lowest-price.html), Amsterdam: around $180 a night, 19% less from Hungary
+- [Hotel Boschhuis](https://arbitrica.com/blog/hotel-boschhuis-lowest-price.html), Vlagtwedde: around $180 a night, 27% less from Croatia
+- [Volkshotel](https://arbitrica.com/blog/volkshotel-lowest-price.html), Amsterdam: around $180 a night, 15% less from Indonesia
+- [De Zoete Inval](https://arbitrica.com/blog/de-zoete-inval-lowest-price.html), Haarlemmermeer: around $180 a night, 26% less from Indonesia
+- [Swissôtel Amsterdam](https://arbitrica.com/blog/swissotel-amsterdam-lowest-price.html), Amsterdam: around $180 a night, 25% less from Australia
+- [Efteling Loonsche Land](https://arbitrica.com/blog/efteling-loonsche-land-lowest-price.html), Loon op Zand: around $180 a night, 19% less from Bolivia
+- [De Reehorst](https://arbitrica.com/blog/de-reehorst-lowest-price.html), Ede: around $180 a night, 24% less from New Zealand
+- [Dikker & Thijs](https://arbitrica.com/blog/dikker-thijs-lowest-price.html), Amsterdam: around $180 a night, 25% less from Czechia
+- [NH Collection Amsterdam Barbizon Palace](https://arbitrica.com/blog/nh-collection-amsterdam-barbizon-palace-lowest-price.html), Amsterdam: around $580 a night, 20% less from Nigeria
+- [NH Groningen Hotel de Ville](https://arbitrica.com/blog/nh-groningen-hotel-de-ville-lowest-price.html), Groningen: around $270 a night, 26% less from Papua New Guinea
+- [Aruba Marriott Resort & Stellaris Casino](https://arbitrica.com/blog/aruba-marriott-resort-stellaris-casino-lowest-price.html): around $270 a night, 24% less from Canada

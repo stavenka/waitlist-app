@@ -1,0 +1,33 @@
+# Lowest hotel prices in Ireland: 31 popular hotels
+
+- [The Shelbourne, Autograph Collection](https://arbitrica.com/blog/the-shelbourne-autograph-collection-lowest-price.html), Dublin: around $500 a night, 21% less from Czechia
+- [The Merrion Hotel](https://arbitrica.com/blog/the-merrion-hotel-lowest-price.html), Dublin: around $600 a night, 25% less from Ghana
+- [The Westbury](https://arbitrica.com/blog/the-westbury-lowest-price.html), Dublin: around $500 a night, 19% less from Philippines
+- [The Dean Dublin](https://arbitrica.com/blog/the-dean-dublin-lowest-price.html), Dublin: around $250 a night, 26% less from Nigeria
+- [The Marker Hotel](https://arbitrica.com/blog/the-marker-hotel-lowest-price.html), Dublin: around $330 a night, 27% less from Pakistan
+- [Clayton Hotel Burlington Road](https://arbitrica.com/blog/clayton-hotel-burlington-road-lowest-price.html), Dublin: around $220 a night, 24% less from Ukraine
+- [The Gresham Hotel](https://arbitrica.com/blog/the-gresham-hotel-lowest-price.html), Dublin: around $220 a night, 23% less from Thailand
+- [Hilton Dublin Kilmainham](https://arbitrica.com/blog/hilton-dublin-kilmainham-lowest-price.html), Dublin: around $200 a night, 26% less from Kenya
+- [Ashford Castle](https://arbitrica.com/blog/ashford-castle-lowest-price.html), Cong: around $1,200 a night, 19% less from Australia
+- [Adare Manor](https://arbitrica.com/blog/adare-manor-lowest-price.html), Adare: around $1,500 a night, 24% less from Chile
+- [The Europe Hotel & Resort](https://arbitrica.com/blog/the-europe-hotel-and-resort-lowest-price.html), Killarney: around $450 a night, 24% less from Kazakhstan
+- [The Killarney Park](https://arbitrica.com/blog/the-killarney-park-lowest-price.html), Killarney: around $400 a night, 26% less from Argentina
+- [The g Hotel & Spa](https://arbitrica.com/blog/the-g-hotel-and-spa-lowest-price.html), Galway: around $250 a night, 25% less from India
+- [The Hardiman](https://arbitrica.com/blog/the-hardiman-lowest-price.html), Galway: around $220 a night, 26% less from Romania
+- [The K Club](https://arbitrica.com/blog/the-k-club-lowest-price.html), Straffan: around $400 a night, 23% less from Costa Rica
+- [Powerscourt Hotel](https://arbitrica.com/blog/powerscourt-hotel-lowest-price.html), Enniskerry: around $350 a night, 25% less from Paraguay
+- [Dromoland Castle Hotel](https://arbitrica.com/blog/dromoland-castle-hotel-lowest-price.html), Newmarket-on-Fergus: around $600 a night, 24% less from New Zealand
+- [The Imperial Hotel Cork](https://arbitrica.com/blog/the-imperial-hotel-cork-lowest-price.html), Cork: around $200 a night, 22% less from Tunisia
+- [Hayfield Manor](https://arbitrica.com/blog/hayfield-manor-lowest-price.html), Cork: around $350 a night, 23% less from Thailand
+- [Sheen Falls Lodge](https://arbitrica.com/blog/sheen-falls-lodge-lowest-price.html), Kenmare: around $600 a night, 23% less from Vietnam
+- [Shelbourne Hotel](https://arbitrica.com/blog/shelbourne-hotel-lowest-price.html), Dublin: around $280 a night, 27% less from Vietnam
+- [Kilkea Castle](https://arbitrica.com/blog/kilkea-castle-lowest-price.html), Kilkea: around $280 a night, 23% less from New Zealand
+- [Clayton Hotel Limerick](https://arbitrica.com/blog/clayton-hotel-limerick-lowest-price.html), Limerick: around $190 a night, 25% less from Paraguay
+- [Clontarf Castle](https://arbitrica.com/blog/clontarf-castle-lowest-price.html), Dublin: around $190 a night, 21% less from Costa Rica
+- [Clarence Hotel](https://arbitrica.com/blog/clarence-hotel-lowest-price.html), Dublin: around $190 a night, 19% less from Peru
+- [Hotel Riu Plaza The Gresham Dublin](https://arbitrica.com/blog/hotel-riu-plaza-the-gresham-dublin-lowest-price.html), Dublin: around $190 a night, 27% less from Australia
+- [The Butler Arms Hotel](https://arbitrica.com/blog/the-butler-arms-hotel-lowest-price.html): around $190 a night, 27% less from Papua New Guinea
+- [The Montenotte Hotel](https://arbitrica.com/blog/the-montenotte-hotel-lowest-price.html): around $190 a night, 25% less from Pakistan
+- [Cliff House Hotel](https://arbitrica.com/blog/cliff-house-hotel-lowest-price.html): around $190 a night, 24% less from Tanzania
+- [McSweeney Arms Hotel](https://arbitrica.com/blog/mcsweeney-arms-hotel-lowest-price.html), County Kerry: around $190 a night, 27% less from Poland
+- [Aran Islands Hotel](https://arbitrica.com/blog/aran-islands-hotel-lowest-price.html): around $190 a night, 17% less from Kenya

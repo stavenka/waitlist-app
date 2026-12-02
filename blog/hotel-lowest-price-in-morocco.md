@@ -1,0 +1,32 @@
+# Lowest hotel prices in Morocco: 30 popular hotels
+
+- [La Mamounia](https://arbitrica.com/blog/la-mamounia-lowest-price.html), Marrakech: around $900 a night, 17% less from Indonesia
+- [Royal Mansour Marrakech](https://arbitrica.com/blog/royal-mansour-marrakech-lowest-price.html), Marrakech: around $2,000 a night, 23% less from Malaysia
+- [Four Seasons Resort Marrakech](https://arbitrica.com/blog/four-seasons-resort-marrakech-lowest-price.html), Marrakech: around $700 a night, 23% less from Australia
+- [Mandarin Oriental, Marrakech](https://arbitrica.com/blog/mandarin-oriental-marrakech-lowest-price.html), Marrakech: around $900 a night, 20% less from Croatia
+- [Fairmont Royal Palm Marrakech](https://arbitrica.com/blog/fairmont-royal-palm-marrakech-lowest-price.html), Marrakech: around $450 a night, 26% less from Portugal
+- [Sofitel Marrakech Lounge and Spa](https://arbitrica.com/blog/sofitel-marrakech-lounge-and-spa-lowest-price.html), Marrakech: around $250 a night, 23% less from Pakistan
+- [Riad Kniza](https://arbitrica.com/blog/riad-kniza-lowest-price.html), Marrakech: around $300 a night, 27% less from Romania
+- [El Fenn](https://arbitrica.com/blog/el-fenn-lowest-price.html), Marrakech: around $500 a night, 27% less from Guatemala
+- [Mövenpick Hotel Mansour Eddahbi Marrakech](https://arbitrica.com/blog/movenpick-hotel-mansour-eddahbi-marrakech-lowest-price.html), Marrakech: around $200 a night, 25% less from Indonesia
+- [Radisson Blu Hotel, Marrakech Carré Eden](https://arbitrica.com/blog/radisson-blu-hotel-marrakech-carre-eden-lowest-price.html), Marrakech: around $150 a night, 22% less from Serbia
+- [Kasbah Tamadot](https://arbitrica.com/blog/kasbah-tamadot-lowest-price.html), Atlas Mountains: around $900 a night, 19% less from Tanzania
+- [Four Seasons Hotel Casablanca](https://arbitrica.com/blog/four-seasons-hotel-casablanca-lowest-price.html), Casablanca: around $400 a night, 26% less from New Zealand
+- [Hyatt Regency Casablanca](https://arbitrica.com/blog/hyatt-regency-casablanca-lowest-price.html), Casablanca: around $180 a night, 25% less from Dominican Republic
+- [Sofitel Rabat Jardin des Roses](https://arbitrica.com/blog/sofitel-rabat-jardin-des-roses-lowest-price.html), Rabat: around $250 a night, 21% less from Australia
+- [Riad Fès - Relais & Châteaux](https://arbitrica.com/blog/riad-fes-relais-and-chateaux-lowest-price.html), Fes: around $300 a night, 17% less from Indonesia
+- [Palais Faraj Suites & Spa](https://arbitrica.com/blog/palais-faraj-suites-and-spa-lowest-price.html), Fes: around $250 a night, 26% less from Guatemala
+- [Sofitel Agadir Thalassa Sea & Spa](https://arbitrica.com/blog/sofitel-agadir-thalassa-sea-and-spa-lowest-price.html), Agadir: around $200 a night, 26% less from Canada
+- [Hyatt Place Taghazout Bay](https://arbitrica.com/blog/hyatt-place-taghazout-bay-lowest-price.html), Taghazout: around $150 a night, 22% less from New Zealand
+- [Fairmont Taghazout Bay](https://arbitrica.com/blog/fairmont-taghazout-bay-lowest-price.html), Taghazout: around $350 a night, 24% less from Croatia
+- [Mazagan Beach & Golf Resort](https://arbitrica.com/blog/mazagan-beach-and-golf-resort-lowest-price.html), El Jadida: around $220 a night, 27% less from Papua New Guinea
+- [Amanjena](https://arbitrica.com/blog/amanjena-lowest-price.html), Marrakech: around $1,300 a night, 23% less from Romania
+- [Selman Marrakech](https://arbitrica.com/blog/selman-marrakech-lowest-price.html), Marrakech: around $600 a night, 23% less from Bolivia
+- [Riad Yasmine](https://arbitrica.com/blog/riad-yasmine-lowest-price.html), Marrakech: around $200 a night, 27% less from Costa Rica
+- [Les Jardins de la Koutoubia](https://arbitrica.com/blog/les-jardins-de-la-koutoubia-lowest-price.html), Marrakech: around $250 a night, 27% less from Ukraine
+- [Kenzi Menara Palace & Resort](https://arbitrica.com/blog/kenzi-menara-palace-and-resort-lowest-price.html), Marrakech: around $200 a night, 26% less from Egypt
+- [Sofitel Casablanca Tour Blanche](https://arbitrica.com/blog/sofitel-casablanca-tour-blanche-lowest-price.html), Casablanca: around $200 a night, 27% less from Paraguay
+- [Hotel Sahrai](https://arbitrica.com/blog/hotel-sahrai-lowest-price.html), Fes: around $300 a night, 26% less from Australia
+- [Dar Ahlam](https://arbitrica.com/blog/dar-ahlam-lowest-price.html), Skoura: around $1,500 a night, 25% less from Thailand
+- [Dar Echchaouen](https://arbitrica.com/blog/dar-echchaouen-lowest-price.html), Chefchaouen: around $100 a night, 23% less from Ukraine
+- [Paradis Plage Resort](https://arbitrica.com/blog/paradis-plage-resort-lowest-price.html), Agadir: around $200 a night, 20% less from New Zealand

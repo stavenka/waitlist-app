@@ -1,0 +1,75 @@
+# Lowest hotel prices in Switzerland: 73 popular hotels
+
+- [Baur au Lac](https://arbitrica.com/blog/baur-au-lac-lowest-price.html), Zurich: around $1,100 a night, 26% less from Bulgaria
+- [The Dolder Grand](https://arbitrica.com/blog/the-dolder-grand-lowest-price.html), Zurich: around $1,000 a night, 24% less from Guatemala
+- [Park Hyatt Zurich](https://arbitrica.com/blog/park-hyatt-zurich-lowest-price.html), Zurich: around $600 a night, 26% less from Poland
+- [Hotel Schweizerhof Zürich](https://arbitrica.com/blog/hotel-schweizerhof-zurich-lowest-price.html), Zurich: around $450 a night, 27% less from Chile
+- [25hours Hotel Zürich West](https://arbitrica.com/blog/25hours-hotel-zurich-west-lowest-price.html), Zurich: around $250 a night, 26% less from Tunisia
+- [Hotel Beau-Rivage Genève](https://arbitrica.com/blog/hotel-beau-rivage-geneve-lowest-price.html), Geneva: around $650 a night, 27% less from Serbia
+- [Four Seasons Hotel des Bergues Geneva](https://arbitrica.com/blog/four-seasons-hotel-des-bergues-geneva-lowest-price.html), Geneva: around $1,000 a night, 20% less from Hungary
+- [Mandarin Oriental, Geneva](https://arbitrica.com/blog/mandarin-oriental-geneva-lowest-price.html), Geneva: around $700 a night, 23% less from Ghana
+- [Badrutt's Palace Hotel](https://arbitrica.com/blog/badrutts-palace-hotel-lowest-price.html), St. Moritz: around $1,500 a night, 25% less from Portugal
+- [Kulm Hotel St. Moritz](https://arbitrica.com/blog/kulm-hotel-st-moritz-lowest-price.html), St. Moritz: around $1,000 a night, 26% less from Guatemala
+- [The Chedi Andermatt](https://arbitrica.com/blog/the-chedi-andermatt-lowest-price.html), Andermatt: around $1,000 a night, 22% less from Panama
+- [Bürgenstock Hotel](https://arbitrica.com/blog/burgenstock-hotel-lowest-price.html), Bürgenstock: around $900 a night, 25% less from Ukraine
+- [Hotel Schweizerhof Luzern](https://arbitrica.com/blog/hotel-schweizerhof-luzern-lowest-price.html), Lucerne: around $450 a night, 18% less from Dominican Republic
+- [Mandarin Oriental Palace, Luzern](https://arbitrica.com/blog/mandarin-oriental-palace-luzern-lowest-price.html), Lucerne: around $700 a night, 27% less from Bangladesh
+- [Victoria-Jungfrau Grand Hotel & Spa](https://arbitrica.com/blog/victoria-jungfrau-grand-hotel-and-spa-lowest-price.html), Interlaken: around $600 a night, 23% less from Dominican Republic
+- [Grand Hotel Zermatterhof](https://arbitrica.com/blog/grand-hotel-zermatterhof-lowest-price.html), Zermatt: around $700 a night, 26% less from Lithuania
+- [The Omnia](https://arbitrica.com/blog/the-omnia-lowest-price.html), Zermatt: around $800 a night, 27% less from Fiji
+- [Bellevue Palace Bern](https://arbitrica.com/blog/bellevue-palace-bern-lowest-price.html), Bern: around $450 a night, 24% less from Guatemala
+- [Beau-Rivage Palace](https://arbitrica.com/blog/beau-rivage-palace-lowest-price.html), Lausanne: around $600 a night, 26% less from Papua New Guinea
+- [Fairmont Le Montreux Palace](https://arbitrica.com/blog/fairmont-le-montreux-palace-lowest-price.html), Montreux: around $450 a night, 26% less from Thailand
+- [Widder Hotel](https://arbitrica.com/blog/widder-hotel-lowest-price.html), Zurich: around $700 a night, 24% less from Bulgaria
+- [Storchen Zürich](https://arbitrica.com/blog/storchen-zurich-lowest-price.html), Zurich: around $500 a night, 27% less from Fiji
+- [Hotel Les Trois Rois](https://arbitrica.com/blog/hotel-les-trois-rois-lowest-price.html), Basel: around $600 a night, 25% less from Brazil
+- [Gstaad Palace](https://arbitrica.com/blog/gstaad-palace-lowest-price.html), Gstaad: around $1,500 a night, 25% less from Mexico
+- [The Alpina Gstaad](https://arbitrica.com/blog/the-alpina-gstaad-lowest-price.html), Gstaad: around $1,500 a night, 27% less from Panama
+- [Grand Hotel Kronenhof](https://arbitrica.com/blog/grand-hotel-kronenhof-lowest-price.html), Pontresina: around $700 a night, 25% less from Fiji
+- [Hotel Splendide Royal](https://arbitrica.com/blog/hotel-splendide-royal-lowest-price.html), Lugano: around $400 a night, 26% less from Sri Lanka
+- [Le Mirador Resort & Spa](https://arbitrica.com/blog/le-mirador-resort-and-spa-lowest-price.html), Mont-Pèlerin: around $600 a night, 26% less from Panama
+- [Hotel Bellevue des Alpes](https://arbitrica.com/blog/hotel-bellevue-des-alpes-lowest-price.html), Kleine Scheidegg: around $400 a night, 24% less from Thailand
+- [Six Senses Crans-Montana](https://arbitrica.com/blog/six-senses-crans-montana-lowest-price.html), Crans-Montana: around $1,200 a night, 26% less from Malaysia
+- [Château d'Ouchy](https://arbitrica.com/blog/chateau-d-ouchy-lowest-price.html), Lausanne: around $390 a night, 24% less from Lithuania
+- [Maloja Palace](https://arbitrica.com/blog/maloja-palace-lowest-price.html), Bregaglia: around $830 a night, 27% less from Guatemala
+- [Beau-Rivage Geneva](https://arbitrica.com/blog/beau-rivage-geneva-lowest-price.html), Geneva: around $260 a night, 25% less from Philippines
+- [hôtel Cornavin](https://arbitrica.com/blog/hotel-cornavin-lowest-price.html), Geneva: around $260 a night, 17% less from Canada
+- [Swissôtel Zürich](https://arbitrica.com/blog/swissotel-zurich-lowest-price.html), Zurich: around $260 a night, 27% less from Egypt
+- [Bürgenstock Resort Lake Lucerne](https://arbitrica.com/blog/burgenstock-resort-lake-lucerne-lowest-price.html), Stansstad: around $390 a night, 22% less from Chile
+- [Kulm Hotel](https://arbitrica.com/blog/kulm-hotel-lowest-price.html), St. Moritz: around $260 a night, 18% less from Papua New Guinea
+- [Gornergrat Kulm Hotel](https://arbitrica.com/blog/gornergrat-kulm-hotel-lowest-price.html), Zermatt: around $260 a night, 17% less from Australia
+- [Le Richemond](https://arbitrica.com/blog/le-richemond-lowest-price.html), Geneva: around $260 a night, 22% less from Hungary
+- [Hotel Krone](https://arbitrica.com/blog/hotel-krone-lowest-price.html), Solothurn: around $260 a night, 27% less from Bolivia
+- [Hotel Waldhaus](https://arbitrica.com/blog/hotel-waldhaus-lowest-price.html), Sils im Engadin/Segl: around $260 a night, 23% less from New Zealand
+- [Hotel des Trois Couronnes](https://arbitrica.com/blog/hotel-des-trois-couronnes-lowest-price.html), Vevey: around $390 a night, 25% less from Chile
+- [Waldhaus Parkhotel](https://arbitrica.com/blog/waldhaus-parkhotel-lowest-price.html), Flims: around $260 a night, 24% less from Lithuania
+- [Monte Rosa Hotel](https://arbitrica.com/blog/monte-rosa-hotel-lowest-price.html), Zermatt: around $260 a night, 22% less from Portugal
+- [Suvretta House](https://arbitrica.com/blog/suvretta-house-lowest-price.html), St. Moritz: around $260 a night, 23% less from Dominican Republic
+- [Grand Hotel Suisse Majestic, Autograph Collection](https://arbitrica.com/blog/grand-hotel-suisse-majestic-autograph-collection-lowest-price.html), Montreux: around $390 a night, 19% less from Indonesia
+- [Sporthotel Pontresina](https://arbitrica.com/blog/sporthotel-pontresina-lowest-price.html), Canton of the Grisons: around $260 a night, 25% less from Dominican Republic
+- [Kurhaus Bergün](https://arbitrica.com/blog/kurhaus-bergun-lowest-price.html), Bergün Filisur: around $260 a night, 23% less from Paraguay
+- [Baur en Ville](https://arbitrica.com/blog/baur-en-ville-lowest-price.html), Zurich: around $260 a night, 25% less from Sri Lanka
+- [Gütsch castle](https://arbitrica.com/blog/gutsch-castle-lowest-price.html), Lucerne: around $260 a night, 27% less from Tunisia
+- [Hotel Schweizerhof Berne](https://arbitrica.com/blog/hotel-schweizerhof-berne-lowest-price.html), Bern: around $260 a night, 26% less from Nigeria
+- [Hotel Einstein St. Gallen](https://arbitrica.com/blog/hotel-einstein-st-gallen-lowest-price.html), Canton of St. Gallen: around $260 a night, 22% less from Bangladesh
+- [Tschuggen Grand Hotel](https://arbitrica.com/blog/tschuggen-grand-hotel-lowest-price.html), Arosa: around $390 a night, 23% less from South Africa
+- [Hotel Beatus](https://arbitrica.com/blog/hotel-beatus-lowest-price.html), Sigriswil: around $260 a night, 22% less from Tanzania
+- [Former Spa Hotel Limmathof](https://arbitrica.com/blog/former-spa-hotel-limmathof-lowest-price.html), Zurich: around $390 a night, 25% less from Dominican Republic
+- [Oberwaid Hotel St. Gallen](https://arbitrica.com/blog/oberwaid-hotel-st-gallen-lowest-price.html), St. Gallen: around $260 a night, 26% less from Argentina
+- [The Ritz-Carlton Hôtel de la Paix, Geneva](https://arbitrica.com/blog/the-ritz-carlton-hotel-de-la-paix-geneva-lowest-price.html), Geneva: around $830 a night, 18% less from New Zealand
+- [Grand Hôtel du Lac](https://arbitrica.com/blog/grand-hotel-du-lac-lowest-price.html), Vevey: around $390 a night, 27% less from Dominican Republic
+- [Bristol Hotel Geneva](https://arbitrica.com/blog/bristol-hotel-geneva-lowest-price.html), Geneva: around $260 a night, 27% less from Indonesia
+- [Hotel Bregaglia](https://arbitrica.com/blog/hotel-bregaglia-lowest-price.html), Bregaglia: around $260 a night, 21% less from Costa Rica
+- [Hotel Schweizerhof](https://arbitrica.com/blog/hotel-schweizerhof-lowest-price.html), Lucerne: around $260 a night, 25% less from Nigeria
+- [Hotel Weisshorn](https://arbitrica.com/blog/hotel-weisshorn-lowest-price.html), Anniviers: around $260 a night, 24% less from India
+- [Hotel Beaurivage](https://arbitrica.com/blog/hotel-beaurivage-lowest-price.html), Interlaken: around $260 a night, 23% less from Tanzania
+- [Hotel Sonne, Küsnacht](https://arbitrica.com/blog/hotel-sonne-kusnacht-lowest-price.html), Zurich: around $260 a night, 27% less from Paraguay
+- [Teufelhof Basel](https://arbitrica.com/blog/teufelhof-basel-lowest-price.html), Basel: around $260 a night, 25% less from Tanzania
+- [Lenkerhof](https://arbitrica.com/blog/lenkerhof-lowest-price.html), Lenk: around $260 a night, 22% less from Tanzania
+- [Hotel am Spisentor](https://arbitrica.com/blog/hotel-am-spisentor-lowest-price.html), St. Gallen: around $260 a night, 25% less from Sri Lanka
+- [Hotel Weisses Kreuz](https://arbitrica.com/blog/hotel-weisses-kreuz-lowest-price.html), St. Gallen: around $260 a night, 25% less from Fiji
+- [Hotel Gallo](https://arbitrica.com/blog/hotel-gallo-lowest-price.html), St. Gallen: around $260 a night, 26% less from Kazakhstan
+- [Radisson Blu Hotel, St. Gallen](https://arbitrica.com/blog/radisson-blu-hotel-st-gallen-lowest-price.html), St. Gallen: around $390 a night, 26% less from Australia
+- [Rosenlaui Hotel](https://arbitrica.com/blog/rosenlaui-hotel-lowest-price.html), Schattenhalb: around $260 a night, 26% less from Tanzania
+- [Hotel Metropol](https://arbitrica.com/blog/hotel-metropol-lowest-price.html), St. Gallen: around $260 a night, 27% less from Nigeria
+- [Hotel Oberländerhof](https://arbitrica.com/blog/hotel-oberlanderhof-lowest-price.html), Bönigen: around $260 a night, 25% less from Papua New Guinea

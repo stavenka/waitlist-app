@@ -1,0 +1,48 @@
+# Lowest hotel prices in United Arab Emirates: 46 popular hotels
+
+- [Atlantis The Palm](https://arbitrica.com/blog/atlantis-the-palm-lowest-price.html), Dubai: around $650 a night, 27% less from Bulgaria
+- [Burj Al Arab Jumeirah](https://arbitrica.com/blog/burj-al-arab-jumeirah-lowest-price.html), Dubai: around $1,800 a night, 23% less from Dominican Republic
+- [Jumeirah Beach Hotel](https://arbitrica.com/blog/jumeirah-beach-hotel-lowest-price.html), Dubai: around $550 a night, 20% less from Egypt
+- [Atlantis The Royal](https://arbitrica.com/blog/atlantis-the-royal-lowest-price.html), Dubai: around $1,200 a night, 27% less from Sri Lanka
+- [Armani Hotel Dubai](https://arbitrica.com/blog/armani-hotel-dubai-lowest-price.html), Dubai: around $700 a night, 21% less from Australia
+- [Address Downtown](https://arbitrica.com/blog/address-downtown-lowest-price.html), Dubai: around $450 a night, 25% less from Bulgaria
+- [Rove Downtown](https://arbitrica.com/blog/rove-downtown-lowest-price.html), Dubai: around $110 a night, 20% less from Panama
+- [JW Marriott Marquis Hotel Dubai](https://arbitrica.com/blog/jw-marriott-marquis-hotel-dubai-lowest-price.html), Dubai: around $260 a night, 24% less from Ghana
+- [Five Palm Jumeirah Dubai](https://arbitrica.com/blog/five-palm-jumeirah-dubai-lowest-price.html), Dubai: around $420 a night, 25% less from Paraguay
+- [One&Only The Palm](https://arbitrica.com/blog/one-and-only-the-palm-lowest-price.html), Dubai: around $1,300 a night, 26% less from Australia
+- [Jumeirah Al Naseem](https://arbitrica.com/blog/jumeirah-al-naseem-lowest-price.html), Dubai: around $700 a night, 26% less from Kenya
+- [Sofitel Dubai The Palm](https://arbitrica.com/blog/sofitel-dubai-the-palm-lowest-price.html), Dubai: around $350 a night, 26% less from Egypt
+- [Hilton Dubai Jumeirah](https://arbitrica.com/blog/hilton-dubai-jumeirah-lowest-price.html), Dubai: around $280 a night, 31% less from Morocco
+- [Emirates Palace Mandarin Oriental, Abu Dhabi](https://arbitrica.com/blog/emirates-palace-mandarin-oriental-abu-dhabi-lowest-price.html), Abu Dhabi: around $700 a night, 26% less from Romania
+- [W Abu Dhabi - Yas Island](https://arbitrica.com/blog/w-abu-dhabi-yas-island-lowest-price.html), Abu Dhabi: around $300 a night, 26% less from Ukraine
+- [Hilton Abu Dhabi Yas Island](https://arbitrica.com/blog/hilton-abu-dhabi-yas-island-lowest-price.html), Abu Dhabi: around $180 a night, 25% less from Portugal
+- [Shangri-La Qaryat Al Beri, Abu Dhabi](https://arbitrica.com/blog/shangri-la-qaryat-al-beri-abu-dhabi-lowest-price.html), Abu Dhabi: around $250 a night, 29% less from Australia
+- [Saadiyat Rotana Resort & Villas](https://arbitrica.com/blog/saadiyat-rotana-resort-and-villas-lowest-price.html), Abu Dhabi: around $300 a night, 19% less from Canada
+- [Waldorf Astoria Ras Al Khaimah](https://arbitrica.com/blog/waldorf-astoria-ras-al-khaimah-lowest-price.html), Ras Al Khaimah: around $400 a night, 24% less from New Zealand
+- [Rixos Bab Al Bahr](https://arbitrica.com/blog/rixos-bab-al-bahr-lowest-price.html), Ras Al Khaimah: around $350 a night, 22% less from Colombia
+- [Raffles The Palm Dubai](https://arbitrica.com/blog/raffles-the-palm-dubai-lowest-price.html), Dubai: around $600 a night, 17% less from Papua New Guinea
+- [Jumeirah Al Qasr](https://arbitrica.com/blog/jumeirah-al-qasr-lowest-price.html), Dubai: around $600 a night, 23% less from Egypt
+- [Bulgari Resort Dubai](https://arbitrica.com/blog/bulgari-resort-dubai-lowest-price.html), Dubai: around $1,300 a night, 26% less from Mexico
+- [Four Seasons Resort Dubai at Jumeirah Beach](https://arbitrica.com/blog/four-seasons-resort-dubai-at-jumeirah-beach-lowest-price.html), Dubai: around $800 a night, 21% less from Canada
+- [The Ritz-Carlton, Dubai](https://arbitrica.com/blog/the-ritz-carlton-dubai-lowest-price.html), Dubai: around $450 a night, 22% less from Tanzania
+- [Hilton Dubai Palm Jumeirah](https://arbitrica.com/blog/hilton-dubai-palm-jumeirah-lowest-price.html), Dubai: around $300 a night, 22% less from Nigeria
+- [Premier Inn Dubai Ibn Battuta Mall](https://arbitrica.com/blog/premier-inn-dubai-ibn-battuta-mall-lowest-price.html), Dubai: around $80 a night, 24% less from Nigeria
+- [Address Sky View](https://arbitrica.com/blog/address-sky-view-lowest-price.html), Dubai: around $450 a night, 25% less from Honduras
+- [Qasr Al Sarab Desert Resort by Anantara](https://arbitrica.com/blog/qasr-al-sarab-desert-resort-by-anantara-lowest-price.html), Abu Dhabi: around $500 a night, 24% less from Bolivia
+- [Conrad Abu Dhabi Etihad Towers](https://arbitrica.com/blog/conrad-abu-dhabi-etihad-towers-lowest-price.html), Abu Dhabi: around $250 a night, 25% less from Australia
+- [Gevora Hotel](https://arbitrica.com/blog/gevora-hotel-lowest-price.html), Dubai: around $300 a night, 23% less from Australia
+- [Conrad Dubai](https://arbitrica.com/blog/conrad-dubai-lowest-price.html), Dubai: around $640 a night, 24% less from Malaysia
+- [Grand Hyatt Dubai](https://arbitrica.com/blog/grand-hyatt-dubai-lowest-price.html), Dubai: around $300 a night, 26% less from Guatemala
+- [Four Points by Sheraton Sheikh Zayed Road Dubai](https://arbitrica.com/blog/four-points-by-sheraton-sheikh-zayed-road-dubai-lowest-price.html), Dubai: around $300 a night, 22% less from Costa Rica
+- [Waldorf Astoria Dubai Palm Jumeirah](https://arbitrica.com/blog/waldorf-astoria-dubai-palm-jumeirah-lowest-price.html), Dubai: around $640 a night, 26% less from Australia
+- [InterContinental Dubai Festival City](https://arbitrica.com/blog/intercontinental-dubai-festival-city-lowest-price.html), Dubai: around $300 a night, 26% less from Lithuania
+- [Fairmont The Palm](https://arbitrica.com/blog/fairmont-the-palm-lowest-price.html), Dubai: around $640 a night, 22% less from Peru
+- [Kempinski Hotel Ajman](https://arbitrica.com/blog/kempinski-hotel-ajman-lowest-price.html), Emirate of Ajman: around $640 a night, 27% less from New Zealand
+- [Hatta Fort Hotel](https://arbitrica.com/blog/hatta-fort-hotel-lowest-price.html), Hatta: around $200 a night, 26% less from Guatemala
+- [Palazzo Versace Dubai](https://arbitrica.com/blog/palazzo-versace-dubai-lowest-price.html), Dubai: around $200 a night, 18% less from Dominican Republic
+- [Jumeirah Zabeel Saray](https://arbitrica.com/blog/jumeirah-zabeel-saray-lowest-price.html), Dubai: around $640 a night, 23% less from Egypt
+- [Hyatt Regency Dubai](https://arbitrica.com/blog/hyatt-regency-dubai-lowest-price.html), Dubai: around $300 a night, 25% less from Thailand
+- [The WB Abu Dhabi, Curio Collection by Hilton](https://arbitrica.com/blog/the-wb-abu-dhabi-curio-collection-by-hilton-lowest-price.html), Abu Dhabi: around $300 a night, 23% less from Australia
+- [Rosewood Abu Dhabi](https://arbitrica.com/blog/rosewood-abu-dhabi-lowest-price.html), Abu Dhabi: around $640 a night, 23% less from Thailand
+- [Hilton Garden Inn Ras Al Khaimah](https://arbitrica.com/blog/hilton-garden-inn-ras-al-khaimah-lowest-price.html), Ras Al Khaimah: around $300 a night, 22% less from Argentina
+- [Emerald Palace Kempinski Dubai](https://arbitrica.com/blog/emerald-palace-kempinski-dubai-lowest-price.html): around $640 a night, 24% less from Bolivia

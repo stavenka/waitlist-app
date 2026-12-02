@@ -1,0 +1,81 @@
+# Lowest hotel prices in Egypt: 79 popular hotels
+
+- [Four Seasons Hotel Cairo at Nile Plaza](https://arbitrica.com/blog/four-seasons-hotel-cairo-at-nile-plaza-lowest-price.html), Cairo: around $330 a night, 26% less from Guatemala
+- [The Nile Ritz-Carlton, Cairo](https://arbitrica.com/blog/the-nile-ritz-carlton-cairo-lowest-price.html), Cairo: around $250 a night, 22% less from Panama
+- [Marriott Mena House, Cairo](https://arbitrica.com/blog/marriott-mena-house-cairo-lowest-price.html), Giza: around $200 a night, 26% less from New Zealand
+- [Kempinski Nile Hotel Cairo](https://arbitrica.com/blog/kempinski-nile-hotel-cairo-lowest-price.html), Cairo: around $200 a night, 22% less from Romania
+- [Fairmont Nile City](https://arbitrica.com/blog/fairmont-nile-city-lowest-price.html), Cairo: around $180 a night, 19% less from Vietnam
+- [Steigenberger Hotel El Tahrir Cairo](https://arbitrica.com/blog/steigenberger-hotel-el-tahrir-cairo-lowest-price.html), Cairo: around $120 a night, 26% less from Brazil
+- [Cairo Marriott Hotel & Omar Khayyam Casino](https://arbitrica.com/blog/cairo-marriott-hotel-and-omar-khayyam-casino-lowest-price.html), Cairo: around $170 a night, 23% less from Ecuador
+- [Four Seasons Hotel Alexandria at San Stefano](https://arbitrica.com/blog/four-seasons-hotel-alexandria-at-san-stefano-lowest-price.html), Alexandria: around $300 a night, 23% less from Paraguay
+- [Sofitel Legend Old Cataract Aswan](https://arbitrica.com/blog/sofitel-legend-old-cataract-aswan-lowest-price.html), Aswan: around $500 a night, 26% less from Sri Lanka
+- [Hilton Luxor Resort & Spa](https://arbitrica.com/blog/hilton-luxor-resort-and-spa-lowest-price.html), Luxor: around $150 a night, 18% less from Tanzania
+- [Sofitel Winter Palace Luxor](https://arbitrica.com/blog/sofitel-winter-palace-luxor-lowest-price.html), Luxor: around $250 a night, 23% less from Costa Rica
+- [Rixos Premium Seagate](https://arbitrica.com/blog/rixos-premium-seagate-lowest-price.html), Sharm El Sheikh: around $250 a night, 23% less from Guatemala
+- [Four Seasons Resort Sharm El Sheikh](https://arbitrica.com/blog/four-seasons-resort-sharm-el-sheikh-lowest-price.html), Sharm El Sheikh: around $450 a night, 18% less from Philippines
+- [Savoy Sharm El Sheikh](https://arbitrica.com/blog/savoy-sharm-el-sheikh-lowest-price.html), Sharm El Sheikh: around $180 a night, 22% less from Dominican Republic
+- [Steigenberger Alcazar](https://arbitrica.com/blog/steigenberger-alcazar-lowest-price.html), Sharm El Sheikh: around $150 a night, 23% less from New Zealand
+- [Baron Palace Sahl Hasheesh](https://arbitrica.com/blog/baron-palace-sahl-hasheesh-lowest-price.html), Hurghada: around $200 a night, 22% less from Pakistan
+- [Rixos Premium Magawish Suites and Villas](https://arbitrica.com/blog/rixos-premium-magawish-suites-and-villas-lowest-price.html), Hurghada: around $250 a night, 25% less from Ukraine
+- [Steigenberger Al Dau Beach Hotel](https://arbitrica.com/blog/steigenberger-al-dau-beach-hotel-lowest-price.html), Hurghada: around $150 a night, 19% less from Argentina
+- [Jaz Aquamarine Resort](https://arbitrica.com/blog/jaz-aquamarine-resort-lowest-price.html), Hurghada: around $130 a night, 21% less from Bulgaria
+- [Kempinski Hotel Soma Bay](https://arbitrica.com/blog/kempinski-hotel-soma-bay-lowest-price.html), Soma Bay: around $220 a night, 26% less from Fiji
+- [Le Méridien Pyramids Hotel & Spa](https://arbitrica.com/blog/le-meridien-pyramids-hotel-and-spa-lowest-price.html), Giza: around $150 a night, 23% less from Dominican Republic
+- [Steigenberger Pyramids Cairo](https://arbitrica.com/blog/steigenberger-pyramids-cairo-lowest-price.html), Giza: around $120 a night, 25% less from Bulgaria
+- [Sofitel Cairo Nile El Gezirah](https://arbitrica.com/blog/sofitel-cairo-nile-el-gezirah-lowest-price.html), Cairo: around $220 a night, 27% less from Pakistan
+- [Kempinski Royal Maxim Palace Cairo](https://arbitrica.com/blog/kempinski-royal-maxim-palace-cairo-lowest-price.html), Cairo: around $180 a night, 24% less from Ghana
+- [Steigenberger Nile Palace Luxor](https://arbitrica.com/blog/steigenberger-nile-palace-luxor-lowest-price.html), Luxor: around $150 a night, 24% less from Tunisia
+- [Mövenpick Resort Aswan](https://arbitrica.com/blog/movenpick-resort-aswan-lowest-price.html), Aswan: around $150 a night, 26% less from Dominican Republic
+- [Hilton Marsa Alam Nubian Resort](https://arbitrica.com/blog/hilton-marsa-alam-nubian-resort-lowest-price.html), Marsa Alam: around $150 a night, 27% less from Mexico
+- [The Oberoi Beach Resort, Sahl Hasheesh](https://arbitrica.com/blog/the-oberoi-beach-resort-sahl-hasheesh-lowest-price.html), Hurghada: around $300 a night, 19% less from Argentina
+- [Sunrise Arabian Beach Resort](https://arbitrica.com/blog/sunrise-arabian-beach-resort-lowest-price.html), Sharm El Sheikh: around $130 a night, 23% less from Romania
+- [Cleopatra Luxury Resort Sharm El Sheikh](https://arbitrica.com/blog/cleopatra-luxury-resort-sharm-el-sheikh-lowest-price.html), Sharm El Sheikh: around $150 a night, 27% less from Kazakhstan
+- [San Stefano Grand Plaza](https://arbitrica.com/blog/san-stefano-grand-plaza-lowest-price.html), Alexandria Governorate: around $140 a night, 20% less from South Africa
+- [Mandarin Oriental Old Cataract](https://arbitrica.com/blog/mandarin-oriental-old-cataract-lowest-price.html), Aswan: around $290 a night, 27% less from Vietnam
+- [Cecil Hotel](https://arbitrica.com/blog/cecil-hotel-lowest-price.html), Alexandria: around $90 a night, 19% less from Thailand
+- [Mandarin Oriental Winter Palace](https://arbitrica.com/blog/mandarin-oriental-winter-palace-lowest-price.html), Luxor: around $290 a night, 27% less from Fiji
+- [Windsor Hotel](https://arbitrica.com/blog/windsor-hotel-lowest-price.html), Cairo: around $90 a night, 27% less from Serbia
+- [Steigenberger Taba Resort & Nelson Village](https://arbitrica.com/blog/steigenberger-taba-resort-nelson-village-lowest-price.html), Taba: around $140 a night, 22% less from Ukraine
+- [InterContinental Cairo Semiramis](https://arbitrica.com/blog/intercontinental-cairo-semiramis-lowest-price.html), Cairo: around $140 a night, 27% less from Bolivia
+- [Ramses Hilton](https://arbitrica.com/blog/ramses-hilton-lowest-price.html), Cairo: around $140 a night, 22% less from Sri Lanka
+- [Ghazala Gardens hotel](https://arbitrica.com/blog/ghazala-gardens-hotel-lowest-price.html), Sharm El Sheikh: around $90 a night, 25% less from Romania
+- [Hilton Cairo Heliopolis](https://arbitrica.com/blog/hilton-cairo-heliopolis-lowest-price.html), Cairo: around $140 a night, 23% less from Romania
+- [Maritim Jolie Ville Resort](https://arbitrica.com/blog/maritim-jolie-ville-resort-lowest-price.html), Sharm El Sheikh: around $140 a night, 26% less from Tanzania
+- [Windsor Palace Hotel](https://arbitrica.com/blog/windsor-palace-hotel-lowest-price.html), Alexandria: around $290 a night, 25% less from Guatemala
+- [Hurghada Marriott Beach Resort](https://arbitrica.com/blog/hurghada-marriott-beach-resort-lowest-price.html), Hurghada: around $140 a night, 16% less from Bulgaria
+- [Palestine Montaza](https://arbitrica.com/blog/palestine-montaza-lowest-price.html), Alexandria: around $90 a night, 22% less from Brazil
+- [Ali Baba Palace Hotel](https://arbitrica.com/blog/ali-baba-palace-hotel-lowest-price.html), Hurghada: around $290 a night, 25% less from Lithuania
+- [SUNRISE Royal Makadi Resort](https://arbitrica.com/blog/sunrise-royal-makadi-resort-lowest-price.html), Makadi Bay: around $140 a night, 27% less from Australia
+- [Siva Grand Beach](https://arbitrica.com/blog/siva-grand-beach-lowest-price.html), Hurghada: around $140 a night, 27% less from Brazil
+- [Adrère Amellal Eco-Lodge](https://arbitrica.com/blog/adrere-amellal-eco-lodge-lowest-price.html), Matruh Governorate: around $90 a night, 19% less from Papua New Guinea
+- [El Wekala Aqua Park Resort](https://arbitrica.com/blog/el-wekala-aqua-park-resort-lowest-price.html), South Sinai Governorate: around $140 a night, 25% less from Brazil
+- [Pickalbatros Palace Resort](https://arbitrica.com/blog/pickalbatros-palace-resort-lowest-price.html), Hurghada: around $290 a night, 23% less from Ecuador
+- [Qasr El Bagawat Hotel](https://arbitrica.com/blog/qasr-el-bagawat-hotel-lowest-price.html), New Valley Governorate: around $90 a night, 25% less from Indonesia
+- [Beach Albatros Resort](https://arbitrica.com/blog/beach-albatros-resort-lowest-price.html), Hurghada: around $140 a night, 18% less from Ecuador
+- [Pickalbatros Citadel Resort Sahl Hasheesh](https://arbitrica.com/blog/pickalbatros-citadel-resort-sahl-hasheesh-lowest-price.html), Hurghada: around $140 a night, 25% less from Dominican Republic
+- [The Grand Resort Hurghada](https://arbitrica.com/blog/the-grand-resort-hurghada-lowest-price.html), Hurghada: around $140 a night, 25% less from Colombia
+- [Pickalbatros Dana Beach Resort](https://arbitrica.com/blog/pickalbatros-dana-beach-resort-lowest-price.html), Hurghada: around $140 a night, 24% less from Papua New Guinea
+- [Rezeiky Hotel Luxor](https://arbitrica.com/blog/rezeiky-hotel-luxor-lowest-price.html), Luxor Governorate: around $90 a night, 22% less from Honduras
+- [Grand Makadi - Couples and Families Only](https://arbitrica.com/blog/grand-makadi-couples-and-families-only-lowest-price.html), Makadi Bay: around $140 a night, 22% less from Ukraine
+- [Hilton Hurghada Plaza](https://arbitrica.com/blog/hilton-hurghada-plaza-lowest-price.html), Hurghada: around $140 a night, 26% less from Panama
+- [Baron Resort Sharm El Sheikh](https://arbitrica.com/blog/baron-resort-sharm-el-sheikh-lowest-price.html), Sharm El Sheikh: around $140 a night, 26% less from Croatia
+- [Gafy Resort](https://arbitrica.com/blog/gafy-resort-lowest-price.html), Sharm El Sheikh: around $140 a night, 26% less from Ukraine
+- [Royal Star Empire Beach Resort](https://arbitrica.com/blog/royal-star-empire-beach-resort-lowest-price.html), Hurghada: around $140 a night, 25% less from Philippines
+- [Sonesta St. George Hotel](https://arbitrica.com/blog/sonesta-st-george-hotel-lowest-price.html), Luxor Governorate: around $90 a night, 25% less from Croatia
+- [V Hotel Sharm El Sheikh](https://arbitrica.com/blog/v-hotel-sharm-el-sheikh-lowest-price.html), Sharm El Sheikh: around $90 a night, 27% less from Lithuania
+- [Alpenblick Hotel](https://arbitrica.com/blog/alpenblick-hotel-lowest-price.html), Giza Governorate: around $90 a night, 24% less from New Zealand
+- [Western Desert Hotel and safari](https://arbitrica.com/blog/western-desert-hotel-and-safari-lowest-price.html), Giza Governorate: around $90 a night, 26% less from Brazil
+- [Arabella Azur Resort](https://arbitrica.com/blog/arabella-azur-resort-lowest-price.html), Hurghada: around $140 a night, 24% less from Czechia
+- [SUNRISE Garden Beach Resort](https://arbitrica.com/blog/sunrise-garden-beach-resort-lowest-price.html), Hurghada: around $140 a night, 27% less from Ecuador
+- [Pickalbatros Jungle Aqua Park Resort](https://arbitrica.com/blog/pickalbatros-jungle-aqua-park-resort-lowest-price.html), Hurghada: around $140 a night, 22% less from Kenya
+- [Palm Royale Resort Soma Bay](https://arbitrica.com/blog/palm-royale-resort-soma-bay-lowest-price.html), Red Sea Governorate: around $140 a night, 26% less from Australia
+- [The Bayview Resort Taba Heights](https://arbitrica.com/blog/the-bayview-resort-taba-heights-lowest-price.html), South Sinai Governorate: around $140 a night, 27% less from Indonesia
+- [Three Corners Sunny Beach Resort](https://arbitrica.com/blog/three-corners-sunny-beach-resort-lowest-price.html), Hurghada: around $140 a night, 26% less from New Zealand
+- [Pickalbatros Palace Sharm & Aqua Park](https://arbitrica.com/blog/pickalbatros-palace-sharm-aqua-park-lowest-price.html), Sharm El Sheikh: around $290 a night, 22% less from Ghana
+- [Mövenpick Resort Taba](https://arbitrica.com/blog/movenpick-resort-taba-lowest-price.html), South Sinai Governorate: around $140 a night, 25% less from Honduras
+- [Sharm Bride Resort Aqua & Spa](https://arbitrica.com/blog/sharm-bride-resort-aqua-spa-lowest-price.html), Sharm El Sheikh: around $140 a night, 17% less from Portugal
+- [Long Beach Resort Hurghada](https://arbitrica.com/blog/long-beach-resort-hurghada-lowest-price.html), Hurghada: around $140 a night, 21% less from Panama
+- [Parrotel Beach Resort](https://arbitrica.com/blog/parrotel-beach-resort-lowest-price.html), Sharm El Sheikh: around $140 a night, 27% less from Croatia
+- [Pickalbatros Aqua Blu Resort](https://arbitrica.com/blog/pickalbatros-aqua-blu-resort-lowest-price.html), Hurghada: around $140 a night, 20% less from Poland
+- [Dawar El Omda Boutique Hotel](https://arbitrica.com/blog/dawar-el-omda-boutique-hotel-lowest-price.html), Hurghada: around $90 a night, 24% less from Lithuania
+- [Sheraton Miramar Resort El Gouna](https://arbitrica.com/blog/sheraton-miramar-resort-el-gouna-lowest-price.html), Hurghada: around $140 a night, 27% less from Papua New Guinea

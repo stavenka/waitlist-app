@@ -1,0 +1,22 @@
+# Lowest hotel prices in Qatar: 20 popular hotels
+
+- [Mandarin Oriental, Doha](https://arbitrica.com/blog/mandarin-oriental-doha-lowest-price.html), Doha: around $400 a night, 27% less from Mexico
+- [The St. Regis Doha](https://arbitrica.com/blog/the-st-regis-doha-lowest-price.html), Doha: around $300 a night, 17% less from Morocco
+- [Four Seasons Hotel Doha](https://arbitrica.com/blog/four-seasons-hotel-doha-lowest-price.html), Doha: around $350 a night, 26% less from Australia
+- [Raffles Doha](https://arbitrica.com/blog/raffles-doha-lowest-price.html), Doha: around $500 a night, 24% less from Mexico
+- [Fairmont Doha](https://arbitrica.com/blog/fairmont-doha-lowest-price.html), Doha: around $300 a night, 25% less from Bolivia
+- [Waldorf Astoria Lusail, Doha](https://arbitrica.com/blog/waldorf-astoria-lusail-doha-lowest-price.html), Doha: around $300 a night, 22% less from Vietnam
+- [Banyan Tree Doha](https://arbitrica.com/blog/banyan-tree-doha-lowest-price.html), Doha: around $250 a night, 21% less from Tanzania
+- [Marsa Malaz Kempinski, The Pearl - Doha](https://arbitrica.com/blog/marsa-malaz-kempinski-the-pearl-doha-lowest-price.html), Doha: around $300 a night, 25% less from Chile
+- [W Doha](https://arbitrica.com/blog/w-doha-lowest-price.html), Doha: around $250 a night, 26% less from Paraguay
+- [Sheraton Grand Doha Resort & Convention Hotel](https://arbitrica.com/blog/sheraton-grand-doha-resort-and-convention-hotel-lowest-price.html), Doha: around $200 a night, 25% less from Fiji
+- [InterContinental Doha](https://arbitrica.com/blog/intercontinental-doha-lowest-price.html), Doha: around $200 a night, 23% less from Costa Rica
+- [Hilton Doha](https://arbitrica.com/blog/hilton-doha-lowest-price.html), Doha: around $180 a night, 23% less from Kazakhstan
+- [Al Najada Doha Hotel by Tivoli](https://arbitrica.com/blog/al-najada-doha-hotel-by-tivoli-lowest-price.html), Doha: around $150 a night, 27% less from Dominican Republic
+- [Souq Waqif Boutique Hotels by Tivoli](https://arbitrica.com/blog/souq-waqif-boutique-hotels-by-tivoli-lowest-price.html), Doha: around $250 a night, 26% less from Mexico
+- [Shangri-La Doha](https://arbitrica.com/blog/shangri-la-doha-lowest-price.html), Doha: around $200 a night, 26% less from Ghana
+- [Park Hyatt Doha](https://arbitrica.com/blog/park-hyatt-doha-lowest-price.html), Doha: around $300 a night, 27% less from Lithuania
+- [The Ritz-Carlton, Doha](https://arbitrica.com/blog/the-ritz-carlton-doha-lowest-price.html), Doha: around $300 a night, 26% less from Costa Rica
+- [Banana Island Resort Doha by Anantara](https://arbitrica.com/blog/banana-island-resort-doha-by-anantara-lowest-price.html), Doha: around $400 a night, 24% less from Paraguay
+- [Zulal Wellness Resort by Chiva-Som](https://arbitrica.com/blog/zulal-wellness-resort-by-chiva-som-lowest-price.html), Al Ruwais: around $600 a night, 23% less from Malaysia
+- [Rixos Gulf Hotel Doha](https://arbitrica.com/blog/rixos-gulf-hotel-doha-lowest-price.html), Doha: around $200 a night, 24% less from Morocco

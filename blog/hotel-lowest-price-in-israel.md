@@ -1,0 +1,29 @@
+# Lowest hotel prices in Israel: 27 popular hotels
+
+- [Dan Hotel, Tel Aviv](https://arbitrica.com/blog/dan-hotel-tel-aviv-lowest-price.html), Tel Aviv: around $220 a night, 25% less from Brazil
+- [Hilton Tel Aviv](https://arbitrica.com/blog/hilton-tel-aviv-lowest-price.html), Tel Aviv: around $330 a night, 25% less from Canada
+- [American Colony Hotel](https://arbitrica.com/blog/american-colony-hotel-lowest-price.html), Jerusalem: around $220 a night, 27% less from Fiji
+- [Carlton Tel Aviv](https://arbitrica.com/blog/carlton-tel-aviv-lowest-price.html), Tel Aviv: around $220 a night, 22% less from Morocco
+- [Leonardo Plaza Hotel Jerusalem](https://arbitrica.com/blog/leonardo-plaza-hotel-jerusalem-lowest-price.html), Jerusalem: around $220 a night, 27% less from Ukraine
+- [Jerusalem Hotel](https://arbitrica.com/blog/jerusalem-hotel-lowest-price.html), Tel Aviv: around $220 a night, 23% less from Australia
+- [Inbal Jerusalem Hotel](https://arbitrica.com/blog/inbal-jerusalem-hotel-lowest-price.html), Jerusalem: around $220 a night, 27% less from New Zealand
+- [Dan Panorama Hotel, Tel Aviv](https://arbitrica.com/blog/dan-panorama-hotel-tel-aviv-lowest-price.html), Tel Aviv: around $220 a night, 25% less from Brazil
+- [Vered Hagalil](https://arbitrica.com/blog/vered-hagalil-lowest-price.html): around $220 a night, 27% less from Brazil
+- [Beresheet hotel](https://arbitrica.com/blog/beresheet-hotel-lowest-price.html), Mitzpe Ramon: around $220 a night, 27% less from Pakistan
+- [Kedma Hotel](https://arbitrica.com/blog/kedma-hotel-lowest-price.html), Sde Boker: around $220 a night, 26% less from Indonesia
+- [Dan Accadia Hotel](https://arbitrica.com/blog/dan-accadia-hotel-lowest-price.html), Tel Aviv: around $220 a night, 24% less from Egypt
+- [The Jaffa Hotel](https://arbitrica.com/blog/the-jaffa-hotel-lowest-price.html), Tel Aviv: around $220 a night, 23% less from Paraguay
+- [London Hotel](https://arbitrica.com/blog/london-hotel-lowest-price.html), Tel Aviv: around $220 a night, 22% less from Fiji
+- [Sharon Hotel](https://arbitrica.com/blog/sharon-hotel-lowest-price.html), Tel Aviv: around $220 a night, 24% less from Tanzania
+- [Crowne Plaza Eilat](https://arbitrica.com/blog/crowne-plaza-eilat-lowest-price.html), Eilat: around $330 a night, 24% less from India
+- [Olive Tree Hotel, Jerusalem](https://arbitrica.com/blog/olive-tree-hotel-jerusalem-lowest-price.html), Jerusalem: around $220 a night, 26% less from Panama
+- [Mount Zion Hotel](https://arbitrica.com/blog/mount-zion-hotel-lowest-price.html), Jerusalem: around $220 a night, 27% less from Guatemala
+- [The Desert Iris hotel](https://arbitrica.com/blog/the-desert-iris-hotel-lowest-price.html), Yeruham: around $220 a night, 25% less from Kazakhstan
+- [Galei Kineret](https://arbitrica.com/blog/galei-kineret-lowest-price.html), Tiberias: around $220 a night, 25% less from Colombia
+- [Waldorf Astoria Jerusalem](https://arbitrica.com/blog/waldorf-astoria-jerusalem-lowest-price.html), Jerusalem: around $700 a night, 24% less from Honduras
+- [Vert Jerusalem](https://arbitrica.com/blog/vert-jerusalem-lowest-price.html), Jerusalem: around $220 a night, 22% less from Vietnam
+- [Jerusalem Gate Hotel](https://arbitrica.com/blog/jerusalem-gate-hotel-lowest-price.html), Jerusalem: around $220 a night, 27% less from Colombia
+- [Park Plaza Orchid](https://arbitrica.com/blog/park-plaza-orchid-lowest-price.html), Tel Aviv: around $220 a night, 24% less from Philippines
+- [Kinar Galil Hotel](https://arbitrica.com/blog/kinar-galil-hotel-lowest-price.html), Golan Heights: around $220 a night, 27% less from Ecuador
+- [Neptune Hotel Eilat](https://arbitrica.com/blog/neptune-hotel-eilat-lowest-price.html), Eilat: around $220 a night, 26% less from Nigeria
+- [Vital hotel](https://arbitrica.com/blog/vital-hotel-lowest-price.html), Tel Aviv: around $220 a night, 23% less from Paraguay

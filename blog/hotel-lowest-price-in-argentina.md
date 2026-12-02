@@ -1,0 +1,28 @@
+# Lowest hotel prices in Argentina: 26 popular hotels
+
+- [Alvear Palace Hotel](https://arbitrica.com/blog/alvear-palace-hotel-lowest-price.html), Buenos Aires: around $500 a night, 27% less from Ghana
+- [Four Seasons Hotel Buenos Aires](https://arbitrica.com/blog/four-seasons-hotel-buenos-aires-lowest-price.html), Buenos Aires: around $500 a night, 25% less from Romania
+- [Palacio Duhau - Park Hyatt Buenos Aires](https://arbitrica.com/blog/palacio-duhau-park-hyatt-buenos-aires-lowest-price.html), Buenos Aires: around $450 a night, 27% less from Ghana
+- [Faena Hotel Buenos Aires](https://arbitrica.com/blog/faena-hotel-buenos-aires-lowest-price.html), Buenos Aires: around $450 a night, 25% less from Tunisia
+- [Hilton Buenos Aires](https://arbitrica.com/blog/hilton-buenos-aires-lowest-price.html), Buenos Aires: around $180 a night, 25% less from Ghana
+- [Sheraton Buenos Aires Hotel & Convention Center](https://arbitrica.com/blog/sheraton-buenos-aires-hotel-and-convention-center-lowest-price.html), Buenos Aires: around $150 a night, 27% less from Guatemala
+- [Alvear Art Hotel](https://arbitrica.com/blog/alvear-art-hotel-lowest-price.html), Buenos Aires: around $250 a night, 23% less from Nigeria
+- [Hotel Madero](https://arbitrica.com/blog/hotel-madero-lowest-price.html), Buenos Aires: around $180 a night, 27% less from South Africa
+- [Mio Buenos Aires](https://arbitrica.com/blog/mio-buenos-aires-lowest-price.html), Buenos Aires: around $200 a night, 22% less from Kazakhstan
+- [Llao Llao Resort, Golf-Spa](https://arbitrica.com/blog/llao-llao-resort-golf-spa-lowest-price.html), Bariloche: around $500 a night, 26% less from Mexico
+- [Arelauquen Lodge](https://arbitrica.com/blog/arelauquen-lodge-lowest-price.html), Bariloche: around $300 a night, 24% less from Philippines
+- [Eolo Patagonia's Spirit](https://arbitrica.com/blog/eolo-patagonias-spirit-lowest-price.html), El Calafate: around $700 a night, 23% less from Dominican Republic
+- [Xelena Hotel & Suites](https://arbitrica.com/blog/xelena-hotel-and-suites-lowest-price.html), El Calafate: around $250 a night, 21% less from Colombia
+- [Cavas Wine Lodge](https://arbitrica.com/blog/cavas-wine-lodge-lowest-price.html), Mendoza: around $600 a night, 26% less from Chile
+- [Park Hyatt Mendoza](https://arbitrica.com/blog/park-hyatt-mendoza-lowest-price.html), Mendoza: around $250 a night, 26% less from Malaysia
+- [Loi Suites Iguazú Hotel](https://arbitrica.com/blog/loi-suites-iguazu-hotel-lowest-price.html), Puerto Iguazú: around $250 a night, 22% less from Bulgaria
+- [Gran Meliá Iguazú](https://arbitrica.com/blog/gran-melia-iguazu-lowest-price.html), Puerto Iguazú: around $450 a night, 26% less from Papua New Guinea
+- [Los Cauquenes Resort & Spa](https://arbitrica.com/blog/los-cauquenes-resort-and-spa-lowest-price.html), Ushuaia: around $300 a night, 27% less from Honduras
+- [Hotel Arakur Ushuaia Resort & Spa](https://arbitrica.com/blog/hotel-arakur-ushuaia-resort-and-spa-lowest-price.html), Ushuaia: around $350 a night, 20% less from Mexico
+- [House of Jasmines](https://arbitrica.com/blog/house-of-jasmines-lowest-price.html), Salta: around $300 a night, 25% less from Nigeria
+- [Llao Llao Hotel](https://arbitrica.com/blog/llao-llao-hotel-lowest-price.html), Bariloche: around $120 a night, 26% less from Tanzania
+- [NH Gran Hotel Provincial](https://arbitrica.com/blog/nh-gran-hotel-provincial-lowest-price.html), Mar del Plata: around $120 a night, 25% less from Honduras
+- [Abasto Hotel](https://arbitrica.com/blog/abasto-hotel-lowest-price.html), Balvanera: around $120 a night, 25% less from Nigeria
+- [Patios de Cafayate](https://arbitrica.com/blog/patios-de-cafayate-lowest-price.html), Cafayate: around $120 a night, 20% less from Costa Rica
+- [City Center Rosario](https://arbitrica.com/blog/city-center-rosario-lowest-price.html), Rosario: around $120 a night, 27% less from Fiji
+- [Hotel Club Francés Buenos Aires](https://arbitrica.com/blog/hotel-club-frances-buenos-aires-lowest-price.html), Buenos Aires: around $120 a night, 19% less from Nigeria

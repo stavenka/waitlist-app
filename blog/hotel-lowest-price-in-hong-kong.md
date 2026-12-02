@@ -1,0 +1,38 @@
+# Lowest hotel prices in Hong Kong: 36 popular hotels
+
+- [The Peninsula Hong Kong](https://arbitrica.com/blog/the-peninsula-hong-kong-lowest-price.html), Hong Kong: around $650 a night, 24% less from Kenya
+- [Four Seasons Hotel Hong Kong](https://arbitrica.com/blog/four-seasons-hotel-hong-kong-lowest-price.html), Hong Kong: around $700 a night, 26% less from Czechia
+- [Mandarin Oriental, Hong Kong](https://arbitrica.com/blog/mandarin-oriental-hong-kong-lowest-price.html), Hong Kong: around $650 a night, 25% less from Bolivia
+- [The Ritz-Carlton, Hong Kong](https://arbitrica.com/blog/the-ritz-carlton-hong-kong-lowest-price.html), Hong Kong: around $650 a night, 27% less from New Zealand
+- [Rosewood Hong Kong](https://arbitrica.com/blog/rosewood-hong-kong-lowest-price.html), Hong Kong: around $750 a night, 26% less from Panama
+- [Island Shangri-La, Hong Kong](https://arbitrica.com/blog/island-shangri-la-hong-kong-lowest-price.html), Hong Kong: around $450 a night, 26% less from Lithuania
+- [Kowloon Shangri-La, Hong Kong](https://arbitrica.com/blog/kowloon-shangri-la-hong-kong-lowest-price.html), Hong Kong: around $300 a night, 25% less from Guatemala
+- [Grand Hyatt Hong Kong](https://arbitrica.com/blog/grand-hyatt-hong-kong-lowest-price.html), Hong Kong: around $400 a night, 23% less from India
+- [Regent Hong Kong](https://arbitrica.com/blog/regent-hong-kong-lowest-price.html), Hong Kong: around $600 a night, 25% less from Papua New Guinea
+- [The Langham, Hong Kong](https://arbitrica.com/blog/the-langham-hong-kong-lowest-price.html), Hong Kong: around $350 a night, 26% less from Malaysia
+- [Harbour Grand Kowloon](https://arbitrica.com/blog/harbour-grand-kowloon-lowest-price.html), Hong Kong: around $200 a night, 26% less from Ecuador
+- [Hotel ICON](https://arbitrica.com/blog/hotel-icon-lowest-price.html), Hong Kong: around $250 a night, 27% less from Mexico
+- [Cordis, Hong Kong](https://arbitrica.com/blog/cordis-hong-kong-lowest-price.html), Hong Kong: around $250 a night, 23% less from Guatemala
+- [Hyatt Regency Hong Kong, Tsim Sha Tsui](https://arbitrica.com/blog/hyatt-regency-hong-kong-tsim-sha-tsui-lowest-price.html), Hong Kong: around $250 a night, 25% less from Australia
+- [Hong Kong Disneyland Hotel](https://arbitrica.com/blog/hong-kong-disneyland-hotel-lowest-price.html), Hong Kong: around $400 a night, 21% less from Papua New Guinea
+- [Disney Explorers Lodge](https://arbitrica.com/blog/disney-explorers-lodge-lowest-price.html), Hong Kong: around $300 a night, 27% less from Dominican Republic
+- [Novotel Century Hong Kong](https://arbitrica.com/blog/novotel-century-hong-kong-lowest-price.html), Hong Kong: around $150 a night, 23% less from Honduras
+- [ibis Hong Kong Central and Sheung Wan](https://arbitrica.com/blog/ibis-hong-kong-central-and-sheung-wan-lowest-price.html), Hong Kong: around $100 a night, 23% less from Canada
+- [Conrad Hong Kong](https://arbitrica.com/blog/conrad-hong-kong-lowest-price.html), Hong Kong: around $400 a night, 16% less from Pakistan
+- [The Upper House](https://arbitrica.com/blog/the-upper-house-lowest-price.html), Hong Kong: around $700 a night, 19% less from Honduras
+- [Marco Polo Hongkong Hotel](https://arbitrica.com/blog/marco-polo-hongkong-hotel-lowest-price.html), Hong Kong: around $180 a night, 24% less from Sri Lanka
+- [Hong Kong Gold Coast Hotel](https://arbitrica.com/blog/hong-kong-gold-coast-hotel-lowest-price.html), Hong Kong: around $180 a night, 27% less from Malaysia
+- [Royal Park Hotel](https://arbitrica.com/blog/royal-park-hotel-lowest-price.html), Hong Kong: around $180 a night, 25% less from Ecuador
+- [Novotel Nathan Road Kowloon Hong Kong](https://arbitrica.com/blog/novotel-nathan-road-kowloon-hong-kong-lowest-price.html), Hong Kong: around $180 a night, 20% less from Vietnam
+- [The St. Regis Hong Kong](https://arbitrica.com/blog/the-st-regis-hong-kong-lowest-price.html), Hong Kong: around $580 a night, 23% less from Czechia
+- [Eaton Hotel Hong Kong](https://arbitrica.com/blog/eaton-hotel-hong-kong-lowest-price.html), Hong Kong: around $180 a night, 26% less from Costa Rica
+- [The Jervois](https://arbitrica.com/blog/the-jervois-lowest-price.html), Hong Kong: around $180 a night, 22% less from Bolivia
+- [Hotel Indigo Hong Kong Island](https://arbitrica.com/blog/hotel-indigo-hong-kong-island-lowest-price.html), Hong Kong: around $180 a night, 25% less from Tunisia
+- [Hilton Garden Inn Hong Kong Mongkok](https://arbitrica.com/blog/hilton-garden-inn-hong-kong-mongkok-lowest-price.html), Hong Kong: around $270 a night, 26% less from Dominican Republic
+- [W Hong Kong](https://arbitrica.com/blog/w-hong-kong-lowest-price.html), Hong Kong: around $180 a night, 27% less from Morocco
+- [InterContinental Grand Stanford Hong Kong](https://arbitrica.com/blog/intercontinental-grand-stanford-hong-kong-lowest-price.html), Hong Kong: around $270 a night, 25% less from Kenya
+- [Royal Plaza Hotel](https://arbitrica.com/blog/royal-plaza-hotel-lowest-price.html), Hong Kong: around $180 a night, 25% less from India
+- [Harbour Plaza Metropolis](https://arbitrica.com/blog/harbour-plaza-metropolis-lowest-price.html), Hong Kong: around $180 a night, 27% less from Costa Rica
+- [Travelodge Central, Hollywood Road](https://arbitrica.com/blog/travelodge-central-hollywood-road-lowest-price.html), Hong Kong: around $110 a night, 26% less from Pakistan
+- [The Landmark Mandarin Oriental Hotel](https://arbitrica.com/blog/the-landmark-mandarin-oriental-hotel-lowest-price.html), Hong Kong: around $580 a night, 22% less from Tanzania
+- [The Silveri Hong Kong](https://arbitrica.com/blog/the-silveri-hong-kong-lowest-price.html), Hong Kong: around $180 a night, 25% less from Costa Rica

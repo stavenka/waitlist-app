@@ -1,0 +1,29 @@
+# Lowest hotel prices in South Africa: 27 popular hotels
+
+- [The Silo Hotel](https://arbitrica.com/blog/the-silo-hotel-lowest-price.html), Cape Town: around $1,100 a night, 23% less from Papua New Guinea
+- [One&Only Cape Town](https://arbitrica.com/blog/one-and-only-cape-town-lowest-price.html), Cape Town: around $700 a night, 24% less from Tunisia
+- [Belmond Mount Nelson Hotel](https://arbitrica.com/blog/belmond-mount-nelson-hotel-lowest-price.html), Cape Town: around $450 a night, 27% less from Bangladesh
+- [The Table Bay Hotel](https://arbitrica.com/blog/the-table-bay-hotel-lowest-price.html), Cape Town: around $300 a night, 27% less from Dominican Republic
+- [Cape Grace](https://arbitrica.com/blog/cape-grace-lowest-price.html), Cape Town: around $450 a night, 26% less from Fiji
+- [The Westin Cape Town](https://arbitrica.com/blog/the-westin-cape-town-lowest-price.html), Cape Town: around $220 a night, 23% less from New Zealand
+- [Radisson RED Hotel V&A Waterfront Cape Town](https://arbitrica.com/blog/radisson-red-hotel-v-and-a-waterfront-cape-town-lowest-price.html), Cape Town: around $200 a night, 24% less from Kenya
+- [Ellerman House](https://arbitrica.com/blog/ellerman-house-lowest-price.html), Cape Town: around $1,200 a night, 22% less from Argentina
+- [Twelve Apostles Hotel and Spa](https://arbitrica.com/blog/twelve-apostles-hotel-and-spa-lowest-price.html), Cape Town: around $500 a night, 21% less from Honduras
+- [The Saxon Hotel, Villas and Spa](https://arbitrica.com/blog/the-saxon-hotel-villas-and-spa-lowest-price.html), Johannesburg: around $450 a night, 25% less from Colombia
+- [Four Seasons Hotel The Westcliff Johannesburg](https://arbitrica.com/blog/four-seasons-hotel-the-westcliff-johannesburg-lowest-price.html), Johannesburg: around $400 a night, 24% less from Serbia
+- [Michelangelo Hotel](https://arbitrica.com/blog/michelangelo-hotel-lowest-price.html), Johannesburg: around $220 a night, 25% less from Egypt
+- [The Palace of the Lost City](https://arbitrica.com/blog/the-palace-of-the-lost-city-lowest-price.html), Sun City: around $400 a night, 26% less from Ghana
+- [Singita Ebony Lodge](https://arbitrica.com/blog/singita-ebony-lodge-lowest-price.html), Sabi Sand: around $2,500 a night, 25% less from Portugal
+- [Sabi Sabi Bush Lodge](https://arbitrica.com/blog/sabi-sabi-bush-lodge-lowest-price.html), Sabi Sand: around $1,500 a night, 26% less from Costa Rica
+- [Londolozi Varty Camp](https://arbitrica.com/blog/londolozi-varty-camp-lowest-price.html), Sabi Sand: around $1,800 a night, 26% less from Ghana
+- [Kruger Shalati](https://arbitrica.com/blog/kruger-shalati-lowest-price.html), Kruger National Park: around $1,200 a night, 23% less from Tanzania
+- [The Oyster Box](https://arbitrica.com/blog/the-oyster-box-lowest-price.html), Umhlanga: around $400 a night, 18% less from Canada
+- [Delaire Graff Lodges and Spa](https://arbitrica.com/blog/delaire-graff-lodges-and-spa-lowest-price.html), Stellenbosch: around $900 a night, 25% less from Nigeria
+- [Grootbos Private Nature Reserve](https://arbitrica.com/blog/grootbos-private-nature-reserve-lowest-price.html), Gansbaai: around $800 a night, 27% less from Thailand
+- [Protea Hotels](https://arbitrica.com/blog/protea-hotels-lowest-price.html): around $120 a night, 24% less from Brazil
+- [Vineyard Hotel](https://arbitrica.com/blog/vineyard-hotel-lowest-price.html), Cape Town: around $120 a night, 24% less from Poland
+- [Rio Casino Resort](https://arbitrica.com/blog/rio-casino-resort-lowest-price.html): around $180 a night, 27% less from Papua New Guinea
+- [The Ranch Resort](https://arbitrica.com/blog/the-ranch-resort-lowest-price.html): around $180 a night, 18% less from Bolivia
+- [Hilton Sandton](https://arbitrica.com/blog/hilton-sandton-lowest-price.html): around $180 a night, 20% less from Czechia
+- [Pumba Private Game Reserve](https://arbitrica.com/blog/pumba-private-game-reserve-lowest-price.html), Eastern Cape: around $120 a night, 27% less from Tunisia
+- [Dutch Manor Antique Hotel](https://arbitrica.com/blog/dutch-manor-antique-hotel-lowest-price.html), Cape Town: around $120 a night, 21% less from Serbia

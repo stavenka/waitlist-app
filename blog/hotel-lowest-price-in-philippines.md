@@ -1,0 +1,38 @@
+# Lowest hotel prices in Philippines: 36 popular hotels
+
+- [Shangri-La The Fort, Manila](https://arbitrica.com/blog/shangri-la-the-fort-manila-lowest-price.html), Manila: around $300 a night, 23% less from Peru
+- [Okada Manila](https://arbitrica.com/blog/okada-manila-lowest-price.html), Manila: around $300 a night, 23% less from Ukraine
+- [Solaire Resort Entertainment City](https://arbitrica.com/blog/solaire-resort-entertainment-city-lowest-price.html), Manila: around $250 a night, 24% less from Serbia
+- [Raffles Makati](https://arbitrica.com/blog/raffles-makati-lowest-price.html), Manila: around $400 a night, 26% less from Vietnam
+- [Fairmont Makati](https://arbitrica.com/blog/fairmont-makati-lowest-price.html), Manila: around $250 a night, 27% less from South Africa
+- [Discovery Primea](https://arbitrica.com/blog/discovery-primea-lowest-price.html), Manila: around $250 a night, 24% less from Bangladesh
+- [Marco Polo Ortigas Manila](https://arbitrica.com/blog/marco-polo-ortigas-manila-lowest-price.html), Manila: around $150 a night, 20% less from Canada
+- [Conrad Manila](https://arbitrica.com/blog/conrad-manila-lowest-price.html), Manila: around $220 a night, 25% less from Argentina
+- [Shangri-La Mactan, Cebu](https://arbitrica.com/blog/shangri-la-mactan-cebu-lowest-price.html), Cebu: around $300 a night, 26% less from Dominican Republic
+- [Crimson Resort and Spa Mactan](https://arbitrica.com/blog/crimson-resort-and-spa-mactan-lowest-price.html), Cebu: around $220 a night, 22% less from Poland
+- [Plantation Bay Resort and Spa](https://arbitrica.com/blog/plantation-bay-resort-and-spa-lowest-price.html), Cebu: around $250 a night, 16% less from Ecuador
+- [Shangri-La Boracay](https://arbitrica.com/blog/shangri-la-boracay-lowest-price.html), Boracay: around $500 a night, 23% less from Indonesia
+- [Discovery Shores Boracay](https://arbitrica.com/blog/discovery-shores-boracay-lowest-price.html), Boracay: around $300 a night, 26% less from Malaysia
+- [Henann Regency Resort & Spa](https://arbitrica.com/blog/henann-regency-resort-and-spa-lowest-price.html), Boracay: around $180 a night, 26% less from Australia
+- [El Nido Resorts Lagen Island](https://arbitrica.com/blog/el-nido-resorts-lagen-island-lowest-price.html), El Nido: around $600 a night, 26% less from Australia
+- [El Nido Resorts Pangulasian Island](https://arbitrica.com/blog/el-nido-resorts-pangulasian-island-lowest-price.html), El Nido: around $800 a night, 21% less from Colombia
+- [Amanpulo](https://arbitrica.com/blog/amanpulo-lowest-price.html), Palawan: around $2,000 a night, 26% less from Australia
+- [Huma Island Resort](https://arbitrica.com/blog/huma-island-resort-lowest-price.html), Busuanga: around $700 a night, 27% less from Hungary
+- [Henann Resort Alona Beach](https://arbitrica.com/blog/henann-resort-alona-beach-lowest-price.html), Bohol: around $180 a night, 24% less from Sri Lanka
+- [Amorita Resort](https://arbitrica.com/blog/amorita-resort-lowest-price.html), Bohol: around $250 a night, 23% less from Morocco
+- [Grand Hyatt Manila](https://arbitrica.com/blog/grand-hyatt-manila-lowest-price.html), Bonifacio Global: around $120 a night, 26% less from Guatemala
+- [Manila Hotel](https://arbitrica.com/blog/manila-hotel-lowest-price.html), Ermita: around $80 a night, 26% less from Vietnam
+- [The Peninsula Manila](https://arbitrica.com/blog/the-peninsula-manila-lowest-price.html): around $260 a night, 24% less from Bangladesh
+- [Solaire Resort & Casino](https://arbitrica.com/blog/solaire-resort-casino-lowest-price.html): around $120 a night, 22% less from Canada
+- [Makati Shangri-La](https://arbitrica.com/blog/makati-shangri-la-lowest-price.html), Makati: around $260 a night, 22% less from Costa Rica
+- [Rizal Park Hotel](https://arbitrica.com/blog/rizal-park-hotel-lowest-price.html), Ermita: around $80 a night, 23% less from Vietnam
+- [InterContinental Manila](https://arbitrica.com/blog/intercontinental-manila-lowest-price.html), Makati: around $120 a night, 26% less from Colombia
+- [Newport World Resorts](https://arbitrica.com/blog/newport-world-resorts-lowest-price.html): around $120 a night, 25% less from Hungary
+- [Luneta Hotel](https://arbitrica.com/blog/luneta-hotel-lowest-price.html), Ermita: around $80 a night, 23% less from Honduras
+- [Edsa Shangri-La, Manila](https://arbitrica.com/blog/edsa-shangri-la-manila-lowest-price.html): around $260 a night, 21% less from Bulgaria
+- [Waterfront Cebu City Hotel & Casino](https://arbitrica.com/blog/waterfront-cebu-city-hotel-casino-lowest-price.html), Cebu: around $120 a night, 27% less from Croatia
+- [City of Dreams Manila](https://arbitrica.com/blog/city-of-dreams-manila-lowest-price.html): around $80 a night, 25% less from Romania
+- [Manila Grand Opera Hotel & Casino](https://arbitrica.com/blog/manila-grand-opera-hotel-casino-lowest-price.html), Santa Cruz: around $120 a night, 27% less from New Zealand
+- [Holiday Inn & Suites Makati](https://arbitrica.com/blog/holiday-inn-suites-makati-lowest-price.html), Makati: around $80 a night, 27% less from Mexico
+- [Manila Marriott Hotel](https://arbitrica.com/blog/manila-marriott-hotel-lowest-price.html), Pasay: around $120 a night, 19% less from Serbia
+- [Crowne Plaza Manila Galleria Philippines](https://arbitrica.com/blog/crowne-plaza-manila-galleria-philippines-lowest-price.html): around $120 a night, 25% less from Nigeria

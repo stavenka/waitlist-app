@@ -1,0 +1,57 @@
+# Lowest hotel prices in Czech Republic: 55 popular hotels
+
+- [Grandhotel Pupp](https://arbitrica.com/blog/grandhotel-pupp-lowest-price.html), Karlovy Vary: around $160 a night, 27% less from Tanzania
+- [Hilton Prague Atrium](https://arbitrica.com/blog/hilton-prague-atrium-lowest-price.html), Karlín: around $160 a night, 26% less from Sri Lanka
+- [Parkhotel Richmond](https://arbitrica.com/blog/parkhotel-richmond-lowest-price.html), Karlovy Vary: around $110 a night, 25% less from Mexico
+- [Four Seasons Hotel](https://arbitrica.com/blog/four-seasons-hotel-lowest-price.html), Old Town: around $350 a night, 23% less from Paraguay
+- [Hotel International](https://arbitrica.com/blog/hotel-international-lowest-price.html), Brno-město: around $110 a night, 26% less from Panama
+- [Almanac X Alcron Prague](https://arbitrica.com/blog/almanac-x-alcron-prague-lowest-price.html), Prague: around $110 a night, 27% less from Poland
+- [Grandhotel Zvon](https://arbitrica.com/blog/grandhotel-zvon-lowest-price.html): around $160 a night, 22% less from Dominican Republic
+- [The Mozart Prague](https://arbitrica.com/blog/the-mozart-prague-lowest-price.html), Old Town: around $110 a night, 26% less from Costa Rica
+- [Hotel Bellevue Tlapák](https://arbitrica.com/blog/hotel-bellevue-tlapak-lowest-price.html), Poděbrady III: around $110 a night, 27% less from Australia
+- [Hotel Zlatá hvězda](https://arbitrica.com/blog/hotel-zlata-hvezda-lowest-price.html), Třeboň: around $110 a night, 26% less from Tunisia
+- [The Grand Mark Prague](https://arbitrica.com/blog/the-grand-mark-prague-lowest-price.html), New Town: around $160 a night, 20% less from New Zealand
+- [hotel Olšanka](https://arbitrica.com/blog/hotel-olsanka-lowest-price.html), Žižkov: around $110 a night, 26% less from Sri Lanka
+- [Hotel Olympik](https://arbitrica.com/blog/hotel-olympik-lowest-price.html), Karlín: around $110 a night, 22% less from Morocco
+- [Hotel Grůň](https://arbitrica.com/blog/hotel-grun-lowest-price.html), Mosty u Jablunkova: around $110 a night, 20% less from Costa Rica
+- [Hotel Barceló](https://arbitrica.com/blog/hotel-barcelo-lowest-price.html), Brno-město: around $110 a night, 21% less from New Zealand
+- [Horský hotel Figura](https://arbitrica.com/blog/horsky-hotel-figura-lowest-price.html), Malá Morávka: around $110 a night, 23% less from Guatemala
+- [Hotel Libenský](https://arbitrica.com/blog/hotel-libensky-lowest-price.html), Poděbrady III: around $110 a night, 24% less from Colombia
+- [Hotel Zimní lázně](https://arbitrica.com/blog/hotel-zimni-lazne-lowest-price.html), Poděbrady III: around $110 a night, 26% less from New Zealand
+- [Hotel Praha](https://arbitrica.com/blog/hotel-praha-lowest-price.html), Boží Dar: around $110 a night, 21% less from Poland
+- [Hotel Meteor Plaza](https://arbitrica.com/blog/hotel-meteor-plaza-lowest-price.html), New Town: around $110 a night, 26% less from Ghana
+- [Hotel Červenohorské Sedlo](https://arbitrica.com/blog/hotel-cervenohorske-sedlo-lowest-price.html), Loučná nad Desnou: around $110 a night, 22% less from Tunisia
+- [Hotel U Královny Elišky](https://arbitrica.com/blog/hotel-u-kralovny-elisky-lowest-price.html), Hradec Králové: around $110 a night, 24% less from Papua New Guinea
+- [Ovčárna](https://arbitrica.com/blog/ovcarna-lowest-price.html), Malá Morávka: around $110 a night, 26% less from Philippines
+- [Hotel Leon D ́Oro](https://arbitrica.com/blog/hotel-leon-d-oro-lowest-price.html), Prague: around $110 a night, 23% less from South Africa
+- [Hotel Aurum](https://arbitrica.com/blog/hotel-aurum-lowest-price.html), Černý Důl: around $110 a night, 18% less from Egypt
+- [A & O Hotel and Hostel](https://arbitrica.com/blog/a-o-hotel-and-hostel-lowest-price.html), Střížkov: around $70 a night, 24% less from Ecuador
+- [Hotel Ibis Plzeň](https://arbitrica.com/blog/hotel-ibis-plzen-lowest-price.html), Plzeň: around $70 a night, 22% less from Nigeria
+- [Cosmopolitan Hotel Prague](https://arbitrica.com/blog/cosmopolitan-hotel-prague-lowest-price.html), Prague: around $110 a night, 26% less from Tanzania
+- [Hotel Lesní dům](https://arbitrica.com/blog/hotel-lesni-dum-lowest-price.html), Janské Lázně: around $110 a night, 25% less from Nigeria
+- [ibis Praha Wenceslas Square](https://arbitrica.com/blog/ibis-praha-wenceslas-square-lowest-price.html), New Town: around $70 a night, 27% less from Brazil
+- [Hotel Popelka](https://arbitrica.com/blog/hotel-popelka-lowest-price.html), Smíchov: around $110 a night, 16% less from Bolivia
+- [Horský Hotel Kubát](https://arbitrica.com/blog/horsky-hotel-kubat-lowest-price.html), Benecko: around $110 a night, 20% less from Canada
+- [Gallery Hotel SIS](https://arbitrica.com/blog/gallery-hotel-sis-lowest-price.html), Nusle: around $110 a night, 27% less from India
+- [Hotel Tyl](https://arbitrica.com/blog/hotel-tyl-lowest-price.html), Vinohrady: around $110 a night, 27% less from Nigeria
+- [Hotel Galileo](https://arbitrica.com/blog/hotel-galileo-lowest-price.html), Vinohrady: around $110 a night, 25% less from Tunisia
+- [Hotel U Kříže](https://arbitrica.com/blog/hotel-u-krize-lowest-price.html), Malá Strana: around $110 a night, 24% less from Vietnam
+- [Hotel Merkur](https://arbitrica.com/blog/hotel-merkur-lowest-price.html), New Town: around $110 a night, 22% less from Argentina
+- [tx Hotel](https://arbitrica.com/blog/tx-hotel-lowest-price.html), Hostinné: around $110 a night, 27% less from Nigeria
+- [Hotel Na Zámečku](https://arbitrica.com/blog/hotel-na-zamecku-lowest-price.html), Záběhlice: around $110 a night, 22% less from Poland
+- [Hotel City Club](https://arbitrica.com/blog/hotel-city-club-lowest-price.html), New Town: around $110 a night, 25% less from Papua New Guinea
+- [Praděd Hotel](https://arbitrica.com/blog/praded-hotel-lowest-price.html), Malá Morávka: around $110 a night, 25% less from Ecuador
+- [Deminka Palace](https://arbitrica.com/blog/deminka-palace-lowest-price.html), Vinohrady: around $350 a night, 19% less from Hungary
+- [Hotel Žalý](https://arbitrica.com/blog/hotel-zaly-lowest-price.html), Benecko: around $110 a night, 27% less from Pakistan
+- [hotel Černý kůň](https://arbitrica.com/blog/hotel-cerny-kun-lowest-price.html): around $110 a night, 27% less from Sri Lanka
+- [Aurea Legends by Eurostars Hotel Company](https://arbitrica.com/blog/aurea-legends-by-eurostars-hotel-company-lowest-price.html), Prague: around $110 a night, 27% less from Fiji
+- [Comfort Hotel Prague City East](https://arbitrica.com/blog/comfort-hotel-prague-city-east-lowest-price.html), Strašnice: around $110 a night, 23% less from Paraguay
+- [Parkhotel](https://arbitrica.com/blog/parkhotel-lowest-price.html), Plzeň: around $110 a night, 25% less from Bolivia
+- [Hotel U páva](https://arbitrica.com/blog/hotel-u-pava-lowest-price.html), Malá Strana: around $110 a night, 26% less from Peru
+- [Hotel Obecná škola](https://arbitrica.com/blog/hotel-obecna-skola-lowest-price.html), Svatý Jan pod Skalou: around $110 a night, 16% less from Australia
+- [Vintage Design Hotel Sax](https://arbitrica.com/blog/vintage-design-hotel-sax-lowest-price.html), Prague: around $110 a night, 26% less from Australia
+- [Hotel Troja](https://arbitrica.com/blog/hotel-troja-lowest-price.html), Libeň: around $110 a night, 25% less from Croatia
+- [Hotel Grandezza](https://arbitrica.com/blog/hotel-grandezza-lowest-price.html), Brno-město: around $160 a night, 17% less from New Zealand
+- [Hotel Hoffmeister](https://arbitrica.com/blog/hotel-hoffmeister-lowest-price.html), Malá Strana: around $110 a night, 24% less from Australia
+- [Hotel Ametyst](https://arbitrica.com/blog/hotel-ametyst-lowest-price.html), Prague: around $110 a night, 25% less from Croatia
+- [Hotel Kampa Garden](https://arbitrica.com/blog/hotel-kampa-garden-lowest-price.html), Malá Strana: around $110 a night, 20% less from Colombia

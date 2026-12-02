@@ -1,0 +1,42 @@
+# Lowest hotel prices in Thailand: 40 popular hotels
+
+- [Mandarin Oriental, Bangkok](https://arbitrica.com/blog/mandarin-oriental-bangkok-lowest-price.html), Bangkok: around $700 a night, 26% less from Tanzania
+- [The Peninsula Bangkok](https://arbitrica.com/blog/the-peninsula-bangkok-lowest-price.html), Bangkok: around $450 a night, 25% less from Papua New Guinea
+- [Centara Grand at CentralWorld](https://arbitrica.com/blog/centara-grand-at-centralworld-lowest-price.html), Bangkok: around $180 a night, 26% less from New Zealand
+- [Banyan Tree Bangkok](https://arbitrica.com/blog/banyan-tree-bangkok-lowest-price.html), Bangkok: around $220 a night, 27% less from Panama
+- [Novotel Bangkok Sukhumvit 20](https://arbitrica.com/blog/novotel-bangkok-sukhumvit-20-lowest-price.html), Bangkok: around $110 a night, 27% less from Tunisia
+- [Pullman Bangkok King Power](https://arbitrica.com/blog/pullman-bangkok-king-power-lowest-price.html), Bangkok: around $140 a night, 22% less from Kenya
+- [Siam Kempinski Hotel Bangkok](https://arbitrica.com/blog/siam-kempinski-hotel-bangkok-lowest-price.html), Bangkok: around $400 a night, 26% less from Philippines
+- [Shangri-La Bangkok](https://arbitrica.com/blog/shangri-la-bangkok-lowest-price.html), Bangkok: around $280 a night, 23% less from Kazakhstan
+- [Avani+ Riverside Bangkok Hotel](https://arbitrica.com/blog/avani-riverside-bangkok-hotel-lowest-price.html), Bangkok: around $150 a night, 21% less from Hungary
+- [Amari Watergate Bangkok](https://arbitrica.com/blog/amari-watergate-bangkok-lowest-price.html), Bangkok: around $130 a night, 23% less from South Africa
+- [Hilton Phuket Arcadia Resort & Spa](https://arbitrica.com/blog/hilton-phuket-arcadia-resort-and-spa-lowest-price.html), Phuket: around $180 a night, 27% less from Honduras
+- [Amari Phuket](https://arbitrica.com/blog/amari-phuket-lowest-price.html), Phuket: around $180 a night, 26% less from Chile
+- [The Nai Harn](https://arbitrica.com/blog/the-nai-harn-lowest-price.html), Phuket: around $350 a night, 26% less from South Africa
+- [Banyan Tree Phuket](https://arbitrica.com/blog/banyan-tree-phuket-lowest-price.html), Phuket: around $600 a night, 16% less from Colombia
+- [Novotel Phuket Kata Avista Resort and Spa](https://arbitrica.com/blog/novotel-phuket-kata-avista-resort-and-spa-lowest-price.html), Phuket: around $140 a night, 19% less from Hungary
+- [Holiday Inn Resort Phuket](https://arbitrica.com/blog/holiday-inn-resort-phuket-lowest-price.html), Phuket: around $130 a night, 26% less from South Africa
+- [Centara Grand Beach Resort Samui](https://arbitrica.com/blog/centara-grand-beach-resort-samui-lowest-price.html), Koh Samui: around $250 a night, 27% less from Egypt
+- [Four Seasons Resort Chiang Mai](https://arbitrica.com/blog/four-seasons-resort-chiang-mai-lowest-price.html), Chiang Mai: around $800 a night, 27% less from Kazakhstan
+- [Rayavadee](https://arbitrica.com/blog/rayavadee-lowest-price.html), Krabi: around $700 a night, 26% less from Kenya
+- [Centara Grand Mirage Beach Resort Pattaya](https://arbitrica.com/blog/centara-grand-mirage-beach-resort-pattaya-lowest-price.html), Pattaya: around $160 a night, 25% less from Papua New Guinea
+- [Capella Bangkok](https://arbitrica.com/blog/capella-bangkok-lowest-price.html), Bangkok: around $800 a night, 27% less from Costa Rica
+- [Rosewood Bangkok](https://arbitrica.com/blog/rosewood-bangkok-lowest-price.html), Bangkok: around $400 a night, 16% less from Ecuador
+- [The Sukhothai Bangkok](https://arbitrica.com/blog/the-sukhothai-bangkok-lowest-price.html), Bangkok: around $300 a night, 25% less from Mexico
+- [Anantara Siam Bangkok Hotel](https://arbitrica.com/blog/anantara-siam-bangkok-hotel-lowest-price.html), Bangkok: around $220 a night, 27% less from South Africa
+- [Sri Panwa Phuket](https://arbitrica.com/blog/sri-panwa-phuket-lowest-price.html), Phuket: around $600 a night, 27% less from Lithuania
+- [Trisara](https://arbitrica.com/blog/trisara-lowest-price.html), Phuket: around $900 a night, 23% less from India
+- [Four Seasons Resort Koh Samui](https://arbitrica.com/blog/four-seasons-resort-koh-samui-lowest-price.html), Koh Samui: around $1,100 a night, 26% less from Peru
+- [Six Senses Samui](https://arbitrica.com/blog/six-senses-samui-lowest-price.html), Koh Samui: around $700 a night, 27% less from Brazil
+- [Anantara Golden Triangle Elephant Camp & Resort](https://arbitrica.com/blog/anantara-golden-triangle-elephant-camp-and-resort-lowest-price.html), Chiang Rai: around $1,500 a night, 27% less from Fiji
+- [Hilton Pattaya](https://arbitrica.com/blog/hilton-pattaya-lowest-price.html), Pattaya: around $150 a night, 20% less from Vietnam
+- [Royal Cliff Hotels Group](https://arbitrica.com/blog/royal-cliff-hotels-group-lowest-price.html), Pattaya: around $140 a night, 27% less from New Zealand
+- [Conrad Bangkok](https://arbitrica.com/blog/conrad-bangkok-lowest-price.html), Bangkok: around $290 a night, 26% less from Papua New Guinea
+- [Amanpuri](https://arbitrica.com/blog/amanpuri-lowest-price.html), Phuket: around $290 a night, 26% less from Ukraine
+- [Millennium Hilton Bangkok](https://arbitrica.com/blog/millennium-hilton-bangkok-lowest-price.html), Bangkok: around $140 a night, 25% less from Peru
+- [The Atlanta Hotel](https://arbitrica.com/blog/the-atlanta-hotel-lowest-price.html), Bangkok: around $90 a night, 19% less from Paraguay
+- [Bangkok Marriott Marquis Queen’s Park](https://arbitrica.com/blog/bangkok-marriott-marquis-queens-park-lowest-price.html), Bangkok: around $140 a night, 22% less from Papua New Guinea
+- [The Grand Napat](https://arbitrica.com/blog/the-grand-napat-lowest-price.html), Chiang Mai: around $140 a night, 26% less from Guatemala
+- [JW Marriott Hotel Bangkok](https://arbitrica.com/blog/jw-marriott-hotel-bangkok-lowest-price.html), Bangkok: around $140 a night, 25% less from Kenya
+- [Baiyoke Sky Hotel](https://arbitrica.com/blog/baiyoke-sky-hotel-lowest-price.html), Bangkok: around $90 a night, 24% less from New Zealand
+- [Anantara Hua Hin Resort & Spa](https://arbitrica.com/blog/anantara-hua-hin-resort-spa-lowest-price.html), Hua Hin: around $290 a night, 26% less from Australia

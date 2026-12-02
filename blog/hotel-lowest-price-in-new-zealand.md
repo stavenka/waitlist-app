@@ -1,0 +1,21 @@
+# Lowest hotel prices in New Zealand: 19 popular hotels
+
+- [Thistle Inn](https://arbitrica.com/blog/thistle-inn-lowest-price.html), Wellington: around $150 a night, 26% less from Dominican Republic
+- [Chateau Tongariro](https://arbitrica.com/blog/chateau-tongariro-lowest-price.html), Ruapehu: around $150 a night, 26% less from Croatia
+- [Skycity Auckland](https://arbitrica.com/blog/skycity-auckland-lowest-price.html), Auckland: around $150 a night, 26% less from Argentina
+- [Eagles Nest, New Zealand](https://arbitrica.com/blog/eagles-nest-new-zealand-lowest-price.html), Far North: around $150 a night, 26% less from Serbia
+- [The Aitutaki Lagoon Resort & Spa](https://arbitrica.com/blog/the-aitutaki-lagoon-resort-spa-lowest-price.html): around $220 a night, 27% less from Paraguay
+- [The White Swan Hotel](https://arbitrica.com/blog/the-white-swan-hotel-lowest-price.html), Wellington Region: around $150 a night, 24% less from Bolivia
+- [The Hermitage Hotel](https://arbitrica.com/blog/the-hermitage-hotel-lowest-price.html), Canterbury Region: around $150 a night, 27% less from Croatia
+- [Kentish Hotel](https://arbitrica.com/blog/kentish-hotel-lowest-price.html), Auckland Region: around $150 a night, 21% less from Canada
+- [The Vicarage Geraldine](https://arbitrica.com/blog/the-vicarage-geraldine-lowest-price.html), Timaru: around $150 a night, 26% less from Vietnam
+- [Hilton Auckland](https://arbitrica.com/blog/hilton-auckland-lowest-price.html), Auckland: around $220 a night, 18% less from Honduras
+- [Hotel Grand Chancellor Auckland City](https://arbitrica.com/blog/hotel-grand-chancellor-auckland-city-lowest-price.html), Auckland: around $220 a night, 24% less from Argentina
+- [Prospect of Howick Hotel](https://arbitrica.com/blog/prospect-of-howick-hotel-lowest-price.html), Auckland: around $150 a night, 25% less from Guatemala
+- [VR Rotorua Lake Resort](https://arbitrica.com/blog/vr-rotorua-lake-resort-lowest-price.html), Bay of Plenty Region: around $220 a night, 20% less from Hungary
+- [The Devereux Boutique Hotel](https://arbitrica.com/blog/the-devereux-boutique-hotel-lowest-price.html), Auckland: around $150 a night, 26% less from Fiji
+- [The Spencer Hotel](https://arbitrica.com/blog/the-spencer-hotel-lowest-price.html), Auckland: around $150 a night, 19% less from Australia
+- [Scenic Hotel Te Pania](https://arbitrica.com/blog/scenic-hotel-te-pania-lowest-price.html), Hawke's Bay Region: around $150 a night, 22% less from Paraguay
+- [Jet Park Hotel Rotorua](https://arbitrica.com/blog/jet-park-hotel-rotorua-lowest-price.html), Bay of Plenty Region: around $150 a night, 24% less from Peru
+- [Greyfriars Motel](https://arbitrica.com/blog/greyfriars-motel-lowest-price.html), Wellington Region: around $90 a night, 24% less from Panama
+- [Otira Stagecoach Hotel](https://arbitrica.com/blog/otira-stagecoach-hotel-lowest-price.html), West Coast Region: around $150 a night, 24% less from Papua New Guinea

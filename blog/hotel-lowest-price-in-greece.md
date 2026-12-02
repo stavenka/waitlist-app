@@ -1,0 +1,35 @@
+# Lowest hotel prices in Greece: 33 popular hotels
+
+- [Hotel Grande Bretagne](https://arbitrica.com/blog/hotel-grande-bretagne-lowest-price.html), Athens: around $650 a night, 21% less from Ecuador
+- [Electra Palace Athens](https://arbitrica.com/blog/electra-palace-athens-lowest-price.html), Athens: around $280 a night, 26% less from Bolivia
+- [Divani Caravel Hotel](https://arbitrica.com/blog/divani-caravel-hotel-lowest-price.html), Athens: around $260 a night, 27% less from Fiji
+- [Canaves Oia Suites](https://arbitrica.com/blog/canaves-oia-suites-lowest-price.html), Santorini: around $1,100 a night, 23% less from Tanzania
+- [Mystique, a Luxury Collection Hotel](https://arbitrica.com/blog/mystique-a-luxury-collection-hotel-lowest-price.html), Santorini: around $1,000 a night, 23% less from Czechia
+- [Cavo Tagoo Mykonos](https://arbitrica.com/blog/cavo-tagoo-mykonos-lowest-price.html), Mykonos: around $900 a night, 24% less from Brazil
+- [Grecotel Creta Palace](https://arbitrica.com/blog/grecotel-creta-palace-lowest-price.html), Crete: around $380 a night, 24% less from Ecuador
+- [Stella Island Luxury Resort & Spa](https://arbitrica.com/blog/stella-island-luxury-resort-and-spa-lowest-price.html), Crete: around $420 a night, 22% less from Fiji
+- [Ikos Aria](https://arbitrica.com/blog/ikos-aria-lowest-price.html), Kos: around $700 a night, 27% less from New Zealand
+- [Makedonia Palace](https://arbitrica.com/blog/makedonia-palace-lowest-price.html), Thessaloniki: around $230 a night, 22% less from Panama
+- [King George, a Luxury Collection Hotel](https://arbitrica.com/blog/king-george-a-luxury-collection-hotel-lowest-price.html), Athens: around $550 a night, 23% less from Paraguay
+- [NJV Athens Plaza](https://arbitrica.com/blog/njv-athens-plaza-lowest-price.html), Athens: around $300 a night, 27% less from Ghana
+- [Hilton Athens](https://arbitrica.com/blog/hilton-athens-lowest-price.html), Athens: around $300 a night, 26% less from India
+- [Grace Hotel Santorini](https://arbitrica.com/blog/grace-hotel-santorini-lowest-price.html), Santorini: around $1,000 a night, 27% less from Fiji
+- [Katikies Santorini](https://arbitrica.com/blog/katikies-santorini-lowest-price.html), Santorini: around $1,100 a night, 17% less from Colombia
+- [Santo Maris Oia](https://arbitrica.com/blog/santo-maris-oia-lowest-price.html), Santorini: around $900 a night, 22% less from Panama
+- [Bill & Coo Suites and Lounge](https://arbitrica.com/blog/bill-and-coo-suites-and-lounge-lowest-price.html), Mykonos: around $1,000 a night, 20% less from Colombia
+- [Myconian Ambassador](https://arbitrica.com/blog/myconian-ambassador-lowest-price.html), Mykonos: around $700 a night, 24% less from Australia
+- [Blue Palace, Elounda](https://arbitrica.com/blog/blue-palace-elounda-lowest-price.html), Crete: around $800 a night, 20% less from Brazil
+- [Domes of Corfu](https://arbitrica.com/blog/domes-of-corfu-lowest-price.html), Corfu: around $600 a night, 27% less from India
+- [Electra Metropolis Athens](https://arbitrica.com/blog/electra-metropolis-athens-lowest-price.html), Athens: around $350 a night, 26% less from Costa Rica
+- [Four Seasons Astir Palace Hotel Athens](https://arbitrica.com/blog/four-seasons-astir-palace-hotel-athens-lowest-price.html), Athens: around $1,200 a night, 23% less from Egypt
+- [AthensWas Design Hotel](https://arbitrica.com/blog/athenswas-design-hotel-lowest-price.html), Athens: around $300 a night, 18% less from Papua New Guinea
+- [Andronis Boutique Hotel](https://arbitrica.com/blog/andronis-boutique-hotel-lowest-price.html), Santorini: around $900 a night, 27% less from Mexico
+- [Mykonos Grand Hotel & Resort](https://arbitrica.com/blog/mykonos-grand-hotel-and-resort-lowest-price.html), Mykonos: around $700 a night, 18% less from Chile
+- [Santa Marina, a Luxury Collection Resort, Mykonos](https://arbitrica.com/blog/santa-marina-a-luxury-collection-resort-mykonos-lowest-price.html), Mykonos: around $1,000 a night, 21% less from Canada
+- [Daios Cove Luxury Resort & Villas](https://arbitrica.com/blog/daios-cove-luxury-resort-and-villas-lowest-price.html), Crete: around $600 a night, 26% less from Dominican Republic
+- [Ikos Dassia](https://arbitrica.com/blog/ikos-dassia-lowest-price.html), Corfu: around $600 a night, 26% less from Dominican Republic
+- [The Romanos, a Luxury Collection Resort, Costa Navarino](https://arbitrica.com/blog/the-romanos-a-luxury-collection-resort-costa-navarino-lowest-price.html), Messinia: around $700 a night, 24% less from New Zealand
+- [Sani Beach](https://arbitrica.com/blog/sani-beach-lowest-price.html), Halkidiki: around $500 a night, 26% less from Canada
+- [President Hotel Athens](https://arbitrica.com/blog/president-hotel-athens-lowest-price.html), Athens: around $160 a night, 26% less from Chile
+- [Conrad Athens The Ilisian](https://arbitrica.com/blog/conrad-athens-the-ilisian-lowest-price.html), Athens: around $510 a night, 24% less from South Africa
+- [Messonghi Beach Holiday Resort](https://arbitrica.com/blog/messonghi-beach-holiday-resort-lowest-price.html): around $240 a night, 23% less from New Zealand

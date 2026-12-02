@@ -1,0 +1,38 @@
+# Lowest hotel prices in Taiwan: 36 popular hotels
+
+- [Grand Hyatt Taipei](https://arbitrica.com/blog/grand-hyatt-taipei-lowest-price.html), Taipei: around $160 a night, 23% less from Tanzania
+- [Han-Hsien International Hotel](https://arbitrica.com/blog/han-hsien-international-hotel-lowest-price.html), Lingya: around $110 a night, 26% less from Ghana
+- [Kaohsiung Grand Hotel](https://arbitrica.com/blog/kaohsiung-grand-hotel-lowest-price.html), Niaosong: around $160 a night, 24% less from Thailand
+- [The Splendor Hotel Taichung](https://arbitrica.com/blog/the-splendor-hotel-taichung-lowest-price.html), West: around $110 a night, 19% less from India
+- [Windsor Hotel Taichung](https://arbitrica.com/blog/windsor-hotel-taichung-lowest-price.html), Xitun: around $110 a night, 26% less from Peru
+- [Shangri-La Far Eastern, Taipei](https://arbitrica.com/blog/shangri-la-far-eastern-taipei-lowest-price.html), Taipei: around $350 a night, 24% less from New Zealand
+- [The Landis Taipei](https://arbitrica.com/blog/the-landis-taipei-lowest-price.html), Taipei: around $110 a night, 21% less from Nigeria
+- [Mandarin Oriental, Taipei](https://arbitrica.com/blog/mandarin-oriental-taipei-lowest-price.html), Taipei: around $350 a night, 24% less from Honduras
+- [Tempus Hotel](https://arbitrica.com/blog/tempus-hotel-lowest-price.html), Henan Village: around $110 a night, 27% less from Morocco
+- [Regent Taipei](https://arbitrica.com/blog/regent-taipei-lowest-price.html), Taipei: around $350 a night, 23% less from Papua New Guinea
+- [Hotel Metropolitan Premier Taipei](https://arbitrica.com/blog/hotel-metropolitan-premier-taipei-lowest-price.html), Taipei: around $110 a night, 19% less from Philippines
+- [W Taipei](https://arbitrica.com/blog/w-taipei-lowest-price.html), Taipei: around $110 a night, 27% less from Serbia
+- [Caesar Park Hotel Banqiao](https://arbitrica.com/blog/caesar-park-hotel-banqiao-lowest-price.html), Taipei: around $110 a night, 24% less from Poland
+- [Le Méridien Taipei](https://arbitrica.com/blog/le-meridien-taipei-lowest-price.html), Taipei: around $110 a night, 27% less from Peru
+- [InterContinental Taichung](https://arbitrica.com/blog/intercontinental-taichung-lowest-price.html), Taichung: around $160 a night, 25% less from Chile
+- [Hotel Tainan](https://arbitrica.com/blog/hotel-tainan-lowest-price.html), West Central: around $110 a night, 24% less from New Zealand
+- [H₂O Hotel Kaohsiung](https://arbitrica.com/blog/h2o-hotel-kaohsiung-lowest-price.html), Mingcheng Village: around $110 a night, 27% less from Dominican Republic
+- [Atayal Resort](https://arbitrica.com/blog/atayal-resort-lowest-price.html), Ren-ai: around $160 a night, 27% less from Tanzania
+- [Hotel Nikko Kaohsiung](https://arbitrica.com/blog/hotel-nikko-kaohsiung-lowest-price.html), Cianjhen: around $110 a night, 26% less from Thailand
+- [Taipei City Hotel](https://arbitrica.com/blog/taipei-city-hotel-lowest-price.html), Taipei: around $110 a night, 24% less from Pakistan
+- [InterContinental Taipei](https://arbitrica.com/blog/intercontinental-taipei-lowest-price.html), Taipei: around $160 a night, 21% less from Fiji
+- [Hyatt Regency Taoyuan International Airport](https://arbitrica.com/blog/hyatt-regency-taoyuan-international-airport-lowest-price.html), Dayuan: around $160 a night, 20% less from Egypt
+- [Grand Hi-Lai Hotel](https://arbitrica.com/blog/grand-hi-lai-hotel-lowest-price.html), Cianjin: around $160 a night, 21% less from Egypt
+- [Howard Plaza Hotel Kaohsiung](https://arbitrica.com/blog/howard-plaza-hotel-kaohsiung-lowest-price.html), Sinsing: around $110 a night, 27% less from Costa Rica
+- [Yun Hsien Resort](https://arbitrica.com/blog/yun-hsien-resort-lowest-price.html), Taipei: around $160 a night, 25% less from Philippines
+- [Jianshanpi Jiangnan Resort](https://arbitrica.com/blog/jianshanpi-jiangnan-resort-lowest-price.html), Liouying: around $160 a night, 15% less from Paraguay
+- [Hanbi Lou](https://arbitrica.com/blog/hanbi-lou-lowest-price.html), Yuchih: around $110 a night, 21% less from Bolivia
+- [Alishan House](https://arbitrica.com/blog/alishan-house-lowest-price.html), Alishan: around $110 a night, 23% less from Canada
+- [Orchard Park Hotel](https://arbitrica.com/blog/orchard-park-hotel-lowest-price.html), Dayuan: around $110 a night, 26% less from Dominican Republic
+- [Evergreen Plaza Hotel Tainan](https://arbitrica.com/blog/evergreen-plaza-hotel-tainan-lowest-price.html): around $110 a night, 23% less from Philippines
+- [Hotel ONE Taichung](https://arbitrica.com/blog/hotel-one-taichung-lowest-price.html), West: around $110 a night, 26% less from Colombia
+- [Nankunshen Hotel](https://arbitrica.com/blog/nankunshen-hotel-lowest-price.html), 鯤江里: around $110 a night, 20% less from Costa Rica
+- [East Dragon Hotel](https://arbitrica.com/blog/east-dragon-hotel-lowest-price.html), Taipei: around $110 a night, 25% less from Dominican Republic
+- [Great Roots Resort](https://arbitrica.com/blog/great-roots-resort-lowest-price.html), Taipei: around $160 a night, 24% less from Kenya
+- [Four Points by Sheraton Taipei Bali](https://arbitrica.com/blog/four-points-by-sheraton-taipei-bali-lowest-price.html), Taipei: around $160 a night, 24% less from Tunisia
+- [Century Hotel](https://arbitrica.com/blog/century-hotel-lowest-price.html), Lingya: around $110 a night, 23% less from Sri Lanka

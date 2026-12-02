@@ -1,0 +1,51 @@
+# Lowest hotel prices in Malaysia: 49 popular hotels
+
+- [Mandarin Oriental, Kuala Lumpur](https://arbitrica.com/blog/mandarin-oriental-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $220 a night, 22% less from Papua New Guinea
+- [The Ritz-Carlton, Kuala Lumpur](https://arbitrica.com/blog/the-ritz-carlton-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $220 a night, 26% less from South Africa
+- [Grand Hyatt Kuala Lumpur](https://arbitrica.com/blog/grand-hyatt-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $200 a night, 22% less from New Zealand
+- [Traders Hotel Kuala Lumpur](https://arbitrica.com/blog/traders-hotel-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $130 a night, 24% less from Bolivia
+- [Pullman Kuala Lumpur City Centre Hotel & Residences](https://arbitrica.com/blog/pullman-kuala-lumpur-city-centre-hotel-and-residences-lowest-price.html), Kuala Lumpur: around $120 a night, 24% less from Ecuador
+- [Shangri-La Kuala Lumpur](https://arbitrica.com/blog/shangri-la-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $170 a night, 25% less from Czechia
+- [Hilton Kuala Lumpur](https://arbitrica.com/blog/hilton-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $130 a night, 26% less from Papua New Guinea
+- [Sunway Resort Hotel](https://arbitrica.com/blog/sunway-resort-hotel-lowest-price.html), Petaling Jaya: around $120 a night, 27% less from Kenya
+- [Banyan Tree Kuala Lumpur](https://arbitrica.com/blog/banyan-tree-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $250 a night, 19% less from Honduras
+- [The St. Regis Kuala Lumpur](https://arbitrica.com/blog/the-st-regis-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $300 a night, 27% less from Paraguay
+- [EQ Kuala Lumpur](https://arbitrica.com/blog/eq-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $170 a night, 27% less from Kenya
+- [Four Seasons Resort Langkawi](https://arbitrica.com/blog/four-seasons-resort-langkawi-lowest-price.html), Langkawi: around $900 a night, 23% less from Portugal
+- [The Datai Langkawi](https://arbitrica.com/blog/the-datai-langkawi-lowest-price.html), Langkawi: around $900 a night, 26% less from Honduras
+- [The Andaman, a Luxury Collection Resort, Langkawi](https://arbitrica.com/blog/the-andaman-a-luxury-collection-resort-langkawi-lowest-price.html), Langkawi: around $400 a night, 24% less from Kazakhstan
+- [Shangri-La Rasa Sayang, Penang](https://arbitrica.com/blog/shangri-la-rasa-sayang-penang-lowest-price.html), Penang: around $300 a night, 26% less from Nigeria
+- [Eastern & Oriental Hotel](https://arbitrica.com/blog/eastern-and-oriental-hotel-lowest-price.html), Penang: around $220 a night, 16% less from New Zealand
+- [Shangri-La Tanjung Aru, Kota Kinabalu](https://arbitrica.com/blog/shangri-la-tanjung-aru-kota-kinabalu-lowest-price.html), Kota Kinabalu: around $220 a night, 27% less from Tunisia
+- [Pangkor Laut Resort](https://arbitrica.com/blog/pangkor-laut-resort-lowest-price.html), Pangkor: around $600 a night, 27% less from Dominican Republic
+- [Resorts World Genting - Genting Grand](https://arbitrica.com/blog/resorts-world-genting-genting-grand-lowest-price.html), Genting Highlands: around $100 a night, 25% less from Honduras
+- [Legoland Malaysia Hotel](https://arbitrica.com/blog/legoland-malaysia-hotel-lowest-price.html), Johor Bahru: around $180 a night, 22% less from Panama
+- [Four Points by Sheraton Kuala Lumpur, Chinatown](https://arbitrica.com/blog/four-points-by-sheraton-kuala-lumpur-chinatown-lowest-price.html), Kuala Lumpur: around $90 a night, 26% less from Bulgaria
+- [Hotel Stripes Kuala Lumpur, Autograph Collection](https://arbitrica.com/blog/hotel-stripes-kuala-lumpur-autograph-collection-lowest-price.html), Kuala Lumpur: around $150 a night, 16% less from Hungary
+- [Sheraton Imperial Kuala Lumpur Hotel](https://arbitrica.com/blog/sheraton-imperial-kuala-lumpur-hotel-lowest-price.html), Kuala Lumpur: around $110 a night, 26% less from New Zealand
+- [Majestic Hotel Kuala Lumpur](https://arbitrica.com/blog/majestic-hotel-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $130 a night, 26% less from New Zealand
+- [Le Méridien Kuala Lumpur](https://arbitrica.com/blog/le-meridien-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $120 a night, 25% less from Fiji
+- [The Westin Langkawi Resort & Spa](https://arbitrica.com/blog/the-westin-langkawi-resort-and-spa-lowest-price.html), Langkawi: around $300 a night, 26% less from Hungary
+- [Hard Rock Hotel Penang](https://arbitrica.com/blog/hard-rock-hotel-penang-lowest-price.html), Penang: around $180 a night, 25% less from Guatemala
+- [Gaya Island Resort](https://arbitrica.com/blog/gaya-island-resort-lowest-price.html), Kota Kinabalu: around $450 a night, 26% less from Kenya
+- [Cameron Highlands Resort](https://arbitrica.com/blog/cameron-highlands-resort-lowest-price.html), Cameron Highlands: around $200 a night, 25% less from Sri Lanka
+- [The Majestic Malacca](https://arbitrica.com/blog/the-majestic-malacca-lowest-price.html), Malacca: around $150 a night, 23% less from Brazil
+- [First World Hotel](https://arbitrica.com/blog/first-world-hotel-lowest-price.html), Bentong: around $80 a night, 27% less from Australia
+- [Colmar Tropicale](https://arbitrica.com/blog/colmar-tropicale-lowest-price.html), Pahang: around $80 a night, 27% less from Costa Rica
+- [Renaissance Kuala Lumpur Hotel](https://arbitrica.com/blog/renaissance-kuala-lumpur-hotel-lowest-price.html), Kuala Lumpur: around $120 a night, 26% less from Chile
+- [Jesselton Hotel](https://arbitrica.com/blog/jesselton-hotel-lowest-price.html), Kota Kinabalu: around $80 a night, 27% less from India
+- [Genting Grand Hotel](https://arbitrica.com/blog/genting-grand-hotel-lowest-price.html), Genting Highlands: around $120 a night, 26% less from Costa Rica
+- [JW Marriott Kuala Lumpur](https://arbitrica.com/blog/jw-marriott-kuala-lumpur-lowest-price.html), Kuala Lumpur: around $120 a night, 20% less from Fiji
+- [Highlands Hotel](https://arbitrica.com/blog/highlands-hotel-lowest-price.html): around $80 a night, 23% less from Brazil
+- [Macalister Mansion](https://arbitrica.com/blog/macalister-mansion-lowest-price.html), George Town: around $80 a night, 23% less from Canada
+- [Tune Hotel Danga Bay](https://arbitrica.com/blog/tune-hotel-danga-bay-lowest-price.html), Danga Bay: around $80 a night, 26% less from Panama
+- [GBW Hotel](https://arbitrica.com/blog/gbw-hotel-lowest-price.html), Singapore: around $260 a night, 24% less from Paraguay
+- [LEGOLAND Hotel](https://arbitrica.com/blog/legoland-hotel-lowest-price.html), Medini Iskandar: around $80 a night, 27% less from Honduras
+- [Perkasa Hotel Keningau](https://arbitrica.com/blog/perkasa-hotel-keningau-lowest-price.html), Keningau: around $80 a night, 26% less from Kenya
+- [D'Coconut Island Resort](https://arbitrica.com/blog/d-coconut-island-resort-lowest-price.html), Besar Island: around $120 a night, 18% less from Dominican Republic
+- [Granada Hotel](https://arbitrica.com/blog/granada-hotel-lowest-price.html), Bukit Indah: around $80 a night, 21% less from Guatemala
+- [Hilton Petaling Jaya](https://arbitrica.com/blog/hilton-petaling-jaya-lowest-price.html), Kuala Lumpur: around $120 a night, 21% less from Ecuador
+- [Shangri-La Golden Sands, Penang](https://arbitrica.com/blog/shangri-la-golden-sands-penang-lowest-price.html), George Town: around $260 a night, 27% less from Fiji
+- [Aseania Beach Resort](https://arbitrica.com/blog/aseania-beach-resort-lowest-price.html), Mersing: around $120 a night, 26% less from Pakistan
+- [Jen Hotel Puteri Harbour](https://arbitrica.com/blog/jen-hotel-puteri-harbour-lowest-price.html), Puteri Harbour: around $80 a night, 27% less from Argentina
+- [Crystal Crown Hotel Johor Bahru](https://arbitrica.com/blog/crystal-crown-hotel-johor-bahru-lowest-price.html), Singapore: around $80 a night, 27% less from Argentina

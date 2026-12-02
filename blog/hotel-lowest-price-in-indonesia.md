@@ -1,0 +1,84 @@
+# Lowest hotel prices in Indonesia: 82 popular hotels
+
+- [Ayana Resort Bali](https://arbitrica.com/blog/ayana-resort-bali-lowest-price.html), Bali: around $450 a night, 26% less from Ukraine
+- [The Mulia, Mulia Resort & Villas - Nusa Dua, Bali](https://arbitrica.com/blog/the-mulia-mulia-resort-and-villas-nusa-dua-bali-lowest-price.html), Bali: around $500 a night, 27% less from Canada
+- [Four Seasons Resort Bali at Sayan](https://arbitrica.com/blog/four-seasons-resort-bali-at-sayan-lowest-price.html), Bali: around $900 a night, 24% less from New Zealand
+- [Four Seasons Resort Bali at Jimbaran Bay](https://arbitrica.com/blog/four-seasons-resort-bali-at-jimbaran-bay-lowest-price.html), Bali: around $900 a night, 26% less from Ghana
+- [Padma Resort Legian](https://arbitrica.com/blog/padma-resort-legian-lowest-price.html), Bali: around $250 a night, 22% less from Philippines
+- [The Westin Resort Nusa Dua, Bali](https://arbitrica.com/blog/the-westin-resort-nusa-dua-bali-lowest-price.html), Bali: around $250 a night, 27% less from Pakistan
+- [Hard Rock Hotel Bali](https://arbitrica.com/blog/hard-rock-hotel-bali-lowest-price.html), Bali: around $150 a night, 27% less from South Africa
+- [Alila Villas Uluwatu](https://arbitrica.com/blog/alila-villas-uluwatu-lowest-price.html), Bali: around $800 a night, 26% less from Nigeria
+- [Hanging Gardens of Bali](https://arbitrica.com/blog/hanging-gardens-of-bali-lowest-price.html), Bali: around $500 a night, 26% less from Vietnam
+- [The St. Regis Bali Resort](https://arbitrica.com/blog/the-st-regis-bali-resort-lowest-price.html), Bali: around $650 a night, 24% less from Vietnam
+- [Viceroy Bali](https://arbitrica.com/blog/viceroy-bali-lowest-price.html), Bali: around $700 a night, 26% less from Brazil
+- [Komaneka at Bisma](https://arbitrica.com/blog/komaneka-at-bisma-lowest-price.html), Bali: around $250 a night, 21% less from Kazakhstan
+- [Hotel Indonesia Kempinski Jakarta](https://arbitrica.com/blog/hotel-indonesia-kempinski-jakarta-lowest-price.html), Jakarta: around $220 a night, 21% less from Canada
+- [The Ritz-Carlton Jakarta, Pacific Place](https://arbitrica.com/blog/the-ritz-carlton-jakarta-pacific-place-lowest-price.html), Jakarta: around $250 a night, 15% less from Fiji
+- [Raffles Jakarta](https://arbitrica.com/blog/raffles-jakarta-lowest-price.html), Jakarta: around $330 a night, 22% less from Brazil
+- [Shangri-La Jakarta](https://arbitrica.com/blog/shangri-la-jakarta-lowest-price.html), Jakarta: around $180 a night, 26% less from Lithuania
+- [Hotel Tentrem Yogyakarta](https://arbitrica.com/blog/hotel-tentrem-yogyakarta-lowest-price.html), Yogyakarta: around $120 a night, 21% less from Fiji
+- [Amanjiwo](https://arbitrica.com/blog/amanjiwo-lowest-price.html), Borobudur: around $1,300 a night, 23% less from Canada
+- [The Oberoi Beach Resort, Lombok](https://arbitrica.com/blog/the-oberoi-beach-resort-lombok-lowest-price.html), Lombok: around $300 a night, 21% less from Philippines
+- [Ayana Komodo Waecicu Beach](https://arbitrica.com/blog/ayana-komodo-waecicu-beach-lowest-price.html), Labuan Bajo: around $400 a night, 24% less from Croatia
+- [COMO Uma Ubud](https://arbitrica.com/blog/como-uma-ubud-lowest-price.html), Bali: around $450 a night, 25% less from Colombia
+- [Mandapa, a Ritz-Carlton Reserve](https://arbitrica.com/blog/mandapa-a-ritz-carlton-reserve-lowest-price.html), Bali: around $1,300 a night, 27% less from Paraguay
+- [The Legian Seminyak, Bali](https://arbitrica.com/blog/the-legian-seminyak-bali-lowest-price.html), Bali: around $600 a night, 25% less from Paraguay
+- [W Bali - Seminyak](https://arbitrica.com/blog/w-bali-seminyak-lowest-price.html), Bali: around $500 a night, 25% less from Argentina
+- [Bulgari Resort Bali](https://arbitrica.com/blog/bulgari-resort-bali-lowest-price.html), Bali: around $1,300 a night, 24% less from Australia
+- [Courtyard by Marriott Bali Nusa Dua Resort](https://arbitrica.com/blog/courtyard-by-marriott-bali-nusa-dua-resort-lowest-price.html), Bali: around $150 a night, 27% less from Paraguay
+- [Grand Hyatt Bali](https://arbitrica.com/blog/grand-hyatt-bali-lowest-price.html), Bali: around $250 a night, 23% less from Serbia
+- [Raffles Bali](https://arbitrica.com/blog/raffles-bali-lowest-price.html), Bali: around $1,100 a night, 24% less from Malaysia
+- [Fairmont Jakarta](https://arbitrica.com/blog/fairmont-jakarta-lowest-price.html), Jakarta: around $180 a night, 27% less from India
+- [Plataran Komodo Resort & Spa](https://arbitrica.com/blog/plataran-komodo-resort-and-spa-lowest-price.html), Labuan Bajo: around $250 a night, 24% less from Thailand
+- [Savoy Homann Bidakara Hotel](https://arbitrica.com/blog/savoy-homann-bidakara-hotel-lowest-price.html), Bandung: around $290 a night, 25% less from Costa Rica
+- [Hotel Indonesia](https://arbitrica.com/blog/hotel-indonesia-lowest-price.html), Jakarta: around $90 a night, 27% less from Romania
+- [Hotel Majapahit](https://arbitrica.com/blog/hotel-majapahit-lowest-price.html), Surabaya: around $90 a night, 26% less from Sri Lanka
+- [Grand Inna Medan](https://arbitrica.com/blog/grand-inna-medan-lowest-price.html), Medan: around $140 a night, 26% less from Thailand
+- [Hotel Preanger](https://arbitrica.com/blog/hotel-preanger-lowest-price.html), Bandung: around $90 a night, 24% less from Colombia
+- [Intercontinental Hotel Bali](https://arbitrica.com/blog/intercontinental-hotel-bali-lowest-price.html), Badung: around $140 a night, 22% less from Tanzania
+- [Axana Hotel](https://arbitrica.com/blog/axana-hotel-lowest-price.html), Padang: around $90 a night, 22% less from Dominican Republic
+- [Hilton Bandung](https://arbitrica.com/blog/hilton-bandung-lowest-price.html), Bandung: around $140 a night, 26% less from Ukraine
+- [Hotel Borobudur Jakarta](https://arbitrica.com/blog/hotel-borobudur-jakarta-lowest-price.html), Central Jakarta: around $90 a night, 27% less from Ecuador
+- [Mandarin Oriental Jakarta](https://arbitrica.com/blog/mandarin-oriental-jakarta-lowest-price.html), Central Jakarta: around $290 a night, 26% less from Peru
+- [Hotel Aryaduta Jakarta](https://arbitrica.com/blog/hotel-aryaduta-jakarta-lowest-price.html), Jakarta: around $90 a night, 21% less from Tanzania
+- [JW Marriott Jakarta](https://arbitrica.com/blog/jw-marriott-jakarta-lowest-price.html), Jakarta: around $140 a night, 25% less from Dominican Republic
+- [Swissôtel Nusantata](https://arbitrica.com/blog/swissotel-nusantata-lowest-price.html): around $90 a night, 27% less from Dominican Republic
+- [Inna Bali](https://arbitrica.com/blog/inna-bali-lowest-price.html), Denpasar: around $90 a night, 26% less from Ghana
+- [Club Med Ria Bintan](https://arbitrica.com/blog/club-med-ria-bintan-lowest-price.html), Bintan: around $90 a night, 27% less from Morocco
+- [Hotel Tjampuhan](https://arbitrica.com/blog/hotel-tjampuhan-lowest-price.html), Gianyar: around $90 a night, 27% less from Honduras
+- [Inna Grand Bali Beach](https://arbitrica.com/blog/inna-grand-bali-beach-lowest-price.html), Denpasar: around $140 a night, 24% less from Egypt
+- [The Laguna, a Luxury Collection Resort & Spa, Nusa Dua, Bali](https://arbitrica.com/blog/the-laguna-a-luxury-collection-resort-spa-nusa-dua-bali-lowest-price.html), Badung: around $140 a night, 27% less from Kazakhstan
+- [Amankila](https://arbitrica.com/blog/amankila-lowest-price.html), Karangasem: around $290 a night, 21% less from Serbia
+- [Grand Sahid Jaya](https://arbitrica.com/blog/grand-sahid-jaya-lowest-price.html), Central Jakarta: around $140 a night, 21% less from Honduras
+- [Tugu Malang Hotel](https://arbitrica.com/blog/tugu-malang-hotel-lowest-price.html): around $90 a night, 23% less from South Africa
+- [Banyan Tree Bintan](https://arbitrica.com/blog/banyan-tree-bintan-lowest-price.html), Bintan: around $290 a night, 25% less from Fiji
+- [Paradisus by Meliá Bali](https://arbitrica.com/blog/paradisus-by-melia-bali-lowest-price.html), Badung: around $90 a night, 13% less from Colombia
+- [Amanusa](https://arbitrica.com/blog/amanusa-lowest-price.html), Badung: around $290 a night, 26% less from Morocco
+- [Hermes Palace Hotel](https://arbitrica.com/blog/hermes-palace-hotel-lowest-price.html), Banda Aceh: around $290 a night, 20% less from Panama
+- [Grand Aquila Hotel](https://arbitrica.com/blog/grand-aquila-hotel-lowest-price.html), Bandung: around $140 a night, 25% less from Colombia
+- [Amanwana](https://arbitrica.com/blog/amanwana-lowest-price.html): around $290 a night, 22% less from Tunisia
+- [Novotel Balikpapan](https://arbitrica.com/blog/novotel-balikpapan-lowest-price.html), Balikpapan: around $90 a night, 26% less from Czechia
+- [Grand Candi Hotel Semarang](https://arbitrica.com/blog/grand-candi-hotel-semarang-lowest-price.html): around $140 a night, 24% less from Brazil
+- [The Pade Hotel Aceh Besar](https://arbitrica.com/blog/the-pade-hotel-aceh-besar-lowest-price.html), Great Aceh: around $90 a night, 19% less from Pakistan
+- [Hotel Santika Pandegiling Surabaya](https://arbitrica.com/blog/hotel-santika-pandegiling-surabaya-lowest-price.html): around $90 a night, 24% less from Chile
+- [The Patra Bali Resort & Villas](https://arbitrica.com/blog/the-patra-bali-resort-villas-lowest-price.html), Badung: around $140 a night, 24% less from Morocco
+- [Le Dian Hotel](https://arbitrica.com/blog/le-dian-hotel-lowest-price.html), Serang: around $90 a night, 22% less from Thailand
+- [Bintang Flores Hotel](https://arbitrica.com/blog/bintang-flores-hotel-lowest-price.html), Komodo: around $90 a night, 24% less from Fiji
+- [Golo Hilltop Hotel](https://arbitrica.com/blog/golo-hilltop-hotel-lowest-price.html), Komodo: around $90 a night, 22% less from Ghana
+- [Grand Inna Kuta](https://arbitrica.com/blog/grand-inna-kuta-lowest-price.html), Badung: around $140 a night, 27% less from Fiji
+- [Novotel Lampung](https://arbitrica.com/blog/novotel-lampung-lowest-price.html), Bandar Lampung: around $90 a night, 27% less from Kazakhstan
+- [Holiday Inn Bandung Pasteur](https://arbitrica.com/blog/holiday-inn-bandung-pasteur-lowest-price.html), Bandung: around $90 a night, 26% less from Kazakhstan
+- [Sheraton Mustika Yogyakarta Resort and Spa](https://arbitrica.com/blog/sheraton-mustika-yogyakarta-resort-and-spa-lowest-price.html), Yogyakarta: around $140 a night, 19% less from Papua New Guinea
+- [Padma Hotel Bandung](https://arbitrica.com/blog/padma-hotel-bandung-lowest-price.html), Bandung: around $90 a night, 23% less from Fiji
+- [Hilton Bali Resort](https://arbitrica.com/blog/hilton-bali-resort-lowest-price.html), Badung: around $140 a night, 27% less from Guatemala
+- [Swiss-Belhotel Ambon](https://arbitrica.com/blog/swiss-belhotel-ambon-lowest-price.html): around $90 a night, 24% less from Portugal
+- [Novotel Suites Yogyakarta Malioboro](https://arbitrica.com/blog/novotel-suites-yogyakarta-malioboro-lowest-price.html): around $90 a night, 23% less from Colombia
+- [Novotel Palembang](https://arbitrica.com/blog/novotel-palembang-lowest-price.html), Palembang: around $90 a night, 27% less from Fiji
+- [GH Universal Hotel Bandung](https://arbitrica.com/blog/gh-universal-hotel-bandung-lowest-price.html), Bandung: around $90 a night, 27% less from Bolivia
+- [Lorin Solo Hotel](https://arbitrica.com/blog/lorin-solo-hotel-lowest-price.html): around $90 a night, 22% less from Argentina
+- [Prama Sanur Beach Hotel Bali](https://arbitrica.com/blog/prama-sanur-beach-hotel-bali-lowest-price.html), Denpasar: around $90 a night, 23% less from Fiji
+- [Swiss-Belhotel Borneo Samarinda](https://arbitrica.com/blog/swiss-belhotel-borneo-samarinda-lowest-price.html), Samarinda: around $90 a night, 24% less from Peru
+- [Patra Semarang Hotel & Convention](https://arbitrica.com/blog/patra-semarang-hotel-convention-lowest-price.html): around $90 a night, 27% less from Romania
+- [Hotel Sahid Makassar](https://arbitrica.com/blog/hotel-sahid-makassar-lowest-price.html), Makassar: around $90 a night, 18% less from Dominican Republic
+- [Ayodya Resort Bali](https://arbitrica.com/blog/ayodya-resort-bali-lowest-price.html), Badung: around $140 a night, 27% less from Bangladesh
+- [Bumi Surabaya City Resort](https://arbitrica.com/blog/bumi-surabaya-city-resort-lowest-price.html): around $140 a night, 16% less from Canada

@@ -1,0 +1,37 @@
+# Lowest hotel prices in Brazil: 35 popular hotels
+
+- [Copacabana Palace, A Belmond Hotel](https://arbitrica.com/blog/copacabana-palace-a-belmond-hotel-lowest-price.html), Rio de Janeiro: around $650 a night, 20% less from Panama
+- [Fairmont Rio de Janeiro Copacabana](https://arbitrica.com/blog/fairmont-rio-de-janeiro-copacabana-lowest-price.html), Rio de Janeiro: around $350 a night, 21% less from New Zealand
+- [Hilton Rio de Janeiro Copacabana](https://arbitrica.com/blog/hilton-rio-de-janeiro-copacabana-lowest-price.html), Rio de Janeiro: around $200 a night, 27% less from Philippines
+- [Windsor Atlântica Hotel](https://arbitrica.com/blog/windsor-atlantica-hotel-lowest-price.html), Rio de Janeiro: around $170 a night, 26% less from Hungary
+- [JW Marriott Hotel Rio de Janeiro](https://arbitrica.com/blog/jw-marriott-hotel-rio-de-janeiro-lowest-price.html), Rio de Janeiro: around $250 a night, 24% less from Ecuador
+- [Hotel Fasano Rio de Janeiro](https://arbitrica.com/blog/hotel-fasano-rio-de-janeiro-lowest-price.html), Rio de Janeiro: around $600 a night, 17% less from Hungary
+- [Grand Hyatt Rio de Janeiro](https://arbitrica.com/blog/grand-hyatt-rio-de-janeiro-lowest-price.html), Rio de Janeiro: around $300 a night, 26% less from Bulgaria
+- [Pestana Rio Atlântica](https://arbitrica.com/blog/pestana-rio-atlantica-lowest-price.html), Rio de Janeiro: around $180 a night, 27% less from Serbia
+- [Hotel Emiliano Rio](https://arbitrica.com/blog/hotel-emiliano-rio-lowest-price.html), Rio de Janeiro: around $500 a night, 26% less from Honduras
+- [Hilton Barra Rio de Janeiro](https://arbitrica.com/blog/hilton-barra-rio-de-janeiro-lowest-price.html), Rio de Janeiro: around $200 a night, 25% less from Malaysia
+- [Grand Mercure Rio de Janeiro Copacabana](https://arbitrica.com/blog/grand-mercure-rio-de-janeiro-copacabana-lowest-price.html), Rio de Janeiro: around $180 a night, 24% less from Czechia
+- [Rosewood São Paulo](https://arbitrica.com/blog/rosewood-sao-paulo-lowest-price.html), São Paulo: around $700 a night, 19% less from Ukraine
+- [Hotel Unique](https://arbitrica.com/blog/hotel-unique-lowest-price.html), São Paulo: around $400 a night, 23% less from Indonesia
+- [Tivoli Mofarrej São Paulo](https://arbitrica.com/blog/tivoli-mofarrej-sao-paulo-lowest-price.html), São Paulo: around $250 a night, 22% less from Hungary
+- [Renaissance São Paulo Hotel](https://arbitrica.com/blog/renaissance-sao-paulo-hotel-lowest-price.html), São Paulo: around $200 a night, 26% less from Ecuador
+- [Belmond Hotel das Cataratas](https://arbitrica.com/blog/belmond-hotel-das-cataratas-lowest-price.html), Foz do Iguaçu: around $600 a night, 16% less from Sri Lanka
+- [Txai Resort Itacaré](https://arbitrica.com/blog/txai-resort-itacare-lowest-price.html), Itacaré: around $500 a night, 21% less from Croatia
+- [Club Med Trancoso](https://arbitrica.com/blog/club-med-trancoso-lowest-price.html), Trancoso: around $450 a night, 27% less from Australia
+- [Fasano Salvador](https://arbitrica.com/blog/fasano-salvador-lowest-price.html), Salvador: around $350 a night, 27% less from Pakistan
+- [Nannai Muro Alto](https://arbitrica.com/blog/nannai-muro-alto-lowest-price.html), Porto de Galinhas: around $300 a night, 27% less from Portugal
+- [Plaza São Rafael Hotel](https://arbitrica.com/blog/plaza-sao-rafael-hotel-lowest-price.html): around $100 a night, 27% less from Thailand
+- [Grande Hotel de Araxá](https://arbitrica.com/blog/grande-hotel-de-araxa-lowest-price.html), Araxá: around $150 a night, 27% less from Paraguay
+- [JW Marriot Hotel Rio de Janeiro](https://arbitrica.com/blog/jw-marriot-hotel-rio-de-janeiro-lowest-price.html), Rio de Janeiro: around $100 a night, 20% less from Egypt
+- [Tambaú Hotel](https://arbitrica.com/blog/tambau-hotel-lowest-price.html), João Pessoa: around $100 a night, 26% less from Chile
+- [Grand Hyatt São Paulo](https://arbitrica.com/blog/grand-hyatt-sao-paulo-lowest-price.html), São Paulo: around $150 a night, 26% less from Australia
+- [Sofitel Guarujá Jequitimar](https://arbitrica.com/blog/sofitel-guaruja-jequitimar-lowest-price.html), Guarujá: around $150 a night, 27% less from Chile
+- [Amazon EcoPark Jungle Lodge](https://arbitrica.com/blog/amazon-ecopark-jungle-lodge-lowest-price.html), Manaus: around $100 a night, 22% less from Australia
+- [Itacaiúnas Hotel](https://arbitrica.com/blog/itacaiunas-hotel-lowest-price.html), Marabá: around $100 a night, 23% less from Poland
+- [Grande Hotel São Pedro](https://arbitrica.com/blog/grande-hotel-sao-pedro-lowest-price.html), Águas de São Pedro: around $150 a night, 25% less from Sri Lanka
+- [Gran Hotel Stella Maris](https://arbitrica.com/blog/gran-hotel-stella-maris-lowest-price.html), Salvador: around $100 a night, 26% less from Ghana
+- [Casa Grande Hotel Resort & Spa](https://arbitrica.com/blog/casa-grande-hotel-resort-spa-lowest-price.html), Guarujá: around $150 a night, 20% less from Guatemala
+- [Hotel Quatro Rodas](https://arbitrica.com/blog/hotel-quatro-rodas-lowest-price.html), Salvador: around $100 a night, 20% less from Ukraine
+- [Parque do Avestruz resort hotel](https://arbitrica.com/blog/parque-do-avestruz-resort-hotel-lowest-price.html), Esmeraldas: around $150 a night, 26% less from Mexico
+- [Hotel Baiazinha](https://arbitrica.com/blog/hotel-baiazinha-lowest-price.html), Cáceres: around $100 a night, 24% less from Mexico
+- [Ouro Minas Palace Hotel](https://arbitrica.com/blog/ouro-minas-palace-hotel-lowest-price.html), Belo Horizonte: around $320 a night, 24% less from Canada

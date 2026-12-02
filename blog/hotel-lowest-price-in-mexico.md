@@ -1,0 +1,36 @@
+# Lowest hotel prices in Mexico: 34 popular hotels
+
+- [Hotel Xcaret México](https://arbitrica.com/blog/hotel-xcaret-mexico-lowest-price.html), Playa del Carmen: around $900 a night, 22% less from Australia
+- [Hyatt Ziva Cancún](https://arbitrica.com/blog/hyatt-ziva-cancun-lowest-price.html), Cancún: around $620 a night, 24% less from Czechia
+- [Grand Fiesta Americana Coral Beach Cancún](https://arbitrica.com/blog/grand-fiesta-americana-coral-beach-cancun-lowest-price.html), Cancún: around $360 a night, 27% less from Colombia
+- [Riu Palace Peninsula](https://arbitrica.com/blog/riu-palace-peninsula-lowest-price.html), Cancún: around $450 a night, 21% less from Nigeria
+- [Barceló Maya Palace](https://arbitrica.com/blog/barcelo-maya-palace-lowest-price.html), Riviera Maya: around $380 a night, 19% less from Panama
+- [Hard Rock Hotel Riviera Maya](https://arbitrica.com/blog/hard-rock-hotel-riviera-maya-lowest-price.html), Riviera Maya: around $480 a night, 26% less from Sri Lanka
+- [Iberostar Selection Cancún](https://arbitrica.com/blog/iberostar-selection-cancun-lowest-price.html), Cancún: around $520 a night, 26% less from Thailand
+- [Hotel Riu Santa Fe](https://arbitrica.com/blog/hotel-riu-santa-fe-lowest-price.html), Los Cabos: around $300 a night, 27% less from Romania
+- [Hyatt Regency Mexico City](https://arbitrica.com/blog/hyatt-regency-mexico-city-lowest-price.html), Mexico City: around $220 a night, 22% less from Peru
+- [Four Seasons Hotel Mexico City](https://arbitrica.com/blog/four-seasons-hotel-mexico-city-lowest-price.html), Mexico City: around $750 a night, 21% less from Ghana
+- [Secrets The Vine Cancún](https://arbitrica.com/blog/secrets-the-vine-cancun-lowest-price.html), Cancún: around $480 a night, 26% less from Nigeria
+- [Le Blanc Spa Resort Cancún](https://arbitrica.com/blog/le-blanc-spa-resort-cancun-lowest-price.html), Cancún: around $900 a night, 25% less from Fiji
+- [Hyatt Zilara Cancún](https://arbitrica.com/blog/hyatt-zilara-cancun-lowest-price.html), Cancún: around $550 a night, 23% less from Czechia
+- [The Fives Beach Hotel & Residences](https://arbitrica.com/blog/the-fives-beach-hotel-and-residences-lowest-price.html), Playa del Carmen: around $420 a night, 27% less from Kenya
+- [Grand Velas Riviera Maya](https://arbitrica.com/blog/grand-velas-riviera-maya-lowest-price.html), Riviera Maya: around $1,100 a night, 20% less from India
+- [Hotel Riu Palace Cabo San Lucas](https://arbitrica.com/blog/hotel-riu-palace-cabo-san-lucas-lowest-price.html), Los Cabos: around $480 a night, 25% less from Tunisia
+- [Waldorf Astoria Los Cabos Pedregal](https://arbitrica.com/blog/waldorf-astoria-los-cabos-pedregal-lowest-price.html), Los Cabos: around $1,400 a night, 14% less from Tunisia
+- [Hotel Xcaret Arte](https://arbitrica.com/blog/hotel-xcaret-arte-lowest-price.html), Playa del Carmen: around $900 a night, 25% less from Indonesia
+- [Camino Real Polanco México](https://arbitrica.com/blog/camino-real-polanco-mexico-lowest-price.html), Mexico City: around $170 a night, 23% less from Pakistan
+- [St. Regis Mexico City](https://arbitrica.com/blog/st-regis-mexico-city-lowest-price.html), Mexico City: around $600 a night, 21% less from Argentina
+- [Nizuc Resort & Spa](https://arbitrica.com/blog/nizuc-resort-and-spa-lowest-price.html), Cancún: around $900 a night, 24% less from Brazil
+- [Hotel Riu Palace Las Americas](https://arbitrica.com/blog/hotel-riu-palace-las-americas-lowest-price.html), Cancún: around $400 a night, 23% less from Peru
+- [Excellence Playa Mujeres](https://arbitrica.com/blog/excellence-playa-mujeres-lowest-price.html), Cancún: around $550 a night, 27% less from Hungary
+- [Rosewood Mayakoba](https://arbitrica.com/blog/rosewood-mayakoba-lowest-price.html), Playa del Carmen: around $1,300 a night, 23% less from Dominican Republic
+- [Banyan Tree Mayakoba](https://arbitrica.com/blog/banyan-tree-mayakoba-lowest-price.html), Playa del Carmen: around $900 a night, 27% less from New Zealand
+- [One&Only Palmilla](https://arbitrica.com/blog/one-and-only-palmilla-lowest-price.html), Los Cabos: around $1,500 a night, 27% less from Guatemala
+- [Pueblo Bonito Sunset Beach Golf & Spa Resort](https://arbitrica.com/blog/pueblo-bonito-sunset-beach-golf-and-spa-resort-lowest-price.html), Los Cabos: around $350 a night, 26% less from Hungary
+- [Four Seasons Resort Punta Mita](https://arbitrica.com/blog/four-seasons-resort-punta-mita-lowest-price.html), Punta Mita: around $1,500 a night, 27% less from Bangladesh
+- [Hotel Geneve Ciudad de México](https://arbitrica.com/blog/hotel-geneve-ciudad-de-mexico-lowest-price.html), Mexico City: around $150 a night, 26% less from Canada
+- [Hard Rock Hotel Vallarta](https://arbitrica.com/blog/hard-rock-hotel-vallarta-lowest-price.html), Puerto Vallarta: around $400 a night, 26% less from Dominican Republic
+- [Hotel Riu Plaza Guadalajara](https://arbitrica.com/blog/hotel-riu-plaza-guadalajara-lowest-price.html), Guadalajara: around $140 a night, 27% less from Paraguay
+- [Grand Hotel Tijuana](https://arbitrica.com/blog/grand-hotel-tijuana-lowest-price.html), Tijuana: around $210 a night, 25% less from Costa Rica
+- [Hotel Geneve Mexico City](https://arbitrica.com/blog/hotel-geneve-mexico-city-lowest-price.html): around $140 a night, 19% less from Papua New Guinea
+- [Hotel Caesars](https://arbitrica.com/blog/hotel-caesars-lowest-price.html), Tijuana: around $210 a night, 25% less from Sri Lanka

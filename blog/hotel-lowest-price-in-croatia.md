@@ -1,0 +1,35 @@
+# Lowest hotel prices in Croatia: 33 popular hotels
+
+- [Hotel Excelsior Dubrovnik](https://arbitrica.com/blog/hotel-excelsior-dubrovnik-lowest-price.html), Dubrovnik: around $600 a night, 24% less from Philippines
+- [Rixos Premium Dubrovnik](https://arbitrica.com/blog/rixos-premium-dubrovnik-lowest-price.html), Dubrovnik: around $350 a night, 22% less from Pakistan
+- [Valamar Lacroma Dubrovnik](https://arbitrica.com/blog/valamar-lacroma-dubrovnik-lowest-price.html), Dubrovnik: around $300 a night, 27% less from Australia
+- [Hotel Bellevue Dubrovnik](https://arbitrica.com/blog/hotel-bellevue-dubrovnik-lowest-price.html), Dubrovnik: around $450 a night, 18% less from Brazil
+- [Villa Dubrovnik](https://arbitrica.com/blog/villa-dubrovnik-lowest-price.html), Dubrovnik: around $800 a night, 21% less from Ukraine
+- [Sun Gardens Dubrovnik](https://arbitrica.com/blog/sun-gardens-dubrovnik-lowest-price.html), Dubrovnik: around $350 a night, 25% less from Bulgaria
+- [Hilton Imperial Dubrovnik](https://arbitrica.com/blog/hilton-imperial-dubrovnik-lowest-price.html), Dubrovnik: around $350 a night, 19% less from Fiji
+- [Le Méridien Lav Split](https://arbitrica.com/blog/le-meridien-lav-split-lowest-price.html), Split: around $300 a night, 17% less from Czechia
+- [Radisson Blu Resort & Spa, Split](https://arbitrica.com/blog/radisson-blu-resort-and-spa-split-lowest-price.html), Split: around $230 a night, 26% less from Australia
+- [Hotel Park Split](https://arbitrica.com/blog/hotel-park-split-lowest-price.html), Split: around $280 a night, 25% less from Fiji
+- [Cornaro Hotel](https://arbitrica.com/blog/cornaro-hotel-lowest-price.html), Split: around $250 a night, 24% less from Panama
+- [Hotel Esplanade Zagreb](https://arbitrica.com/blog/hotel-esplanade-zagreb-lowest-price.html), Zagreb: around $220 a night, 27% less from Bulgaria
+- [Sheraton Zagreb Hotel](https://arbitrica.com/blog/sheraton-zagreb-hotel-lowest-price.html), Zagreb: around $150 a night, 19% less from Dominican Republic
+- [Grand Park Hotel Rovinj](https://arbitrica.com/blog/grand-park-hotel-rovinj-lowest-price.html), Rovinj: around $450 a night, 21% less from Tunisia
+- [Hotel Lone](https://arbitrica.com/blog/hotel-lone-lowest-price.html), Rovinj: around $300 a night, 23% less from Poland
+- [Falkensteiner Hotel & Spa Iadera](https://arbitrica.com/blog/falkensteiner-hotel-and-spa-iadera-lowest-price.html), Zadar: around $330 a night, 27% less from Ghana
+- [Hotel Amfora Hvar Grand Beach Resort](https://arbitrica.com/blog/hotel-amfora-hvar-grand-beach-resort-lowest-price.html), Hvar: around $300 a night, 26% less from Poland
+- [Hotel Adriana Hvar](https://arbitrica.com/blog/hotel-adriana-hvar-lowest-price.html), Hvar: around $400 a night, 22% less from Fiji
+- [Hotel Bellevue Mali Lošinj](https://arbitrica.com/blog/hotel-bellevue-mali-losinj-lowest-price.html), Mali Lošinj: around $300 a night, 26% less from Australia
+- [Valamar Diamant Hotel](https://arbitrica.com/blog/valamar-diamant-hotel-lowest-price.html), Poreč: around $180 a night, 18% less from Fiji
+- [Hotel Dubrovnik Palace](https://arbitrica.com/blog/hotel-dubrovnik-palace-lowest-price.html), Dubrovnik: around $330 a night, 26% less from Colombia
+- [Hotel Kompas Dubrovnik](https://arbitrica.com/blog/hotel-kompas-dubrovnik-lowest-price.html), Dubrovnik: around $250 a night, 26% less from Nigeria
+- [Hotel More](https://arbitrica.com/blog/hotel-more-lowest-price.html), Dubrovnik: around $450 a night, 26% less from Australia
+- [Hotel Lapad](https://arbitrica.com/blog/hotel-lapad-lowest-price.html), Dubrovnik: around $200 a night, 27% less from Guatemala
+- [Hotel Vestibul Palace](https://arbitrica.com/blog/hotel-vestibul-palace-lowest-price.html), Split: around $300 a night, 22% less from Peru
+- [AC Hotel by Marriott Split](https://arbitrica.com/blog/ac-hotel-by-marriott-split-lowest-price.html), Split: around $200 a night, 15% less from Pakistan
+- [The Westin Zagreb](https://arbitrica.com/blog/the-westin-zagreb-lowest-price.html), Zagreb: around $150 a night, 23% less from Morocco
+- [Hotel Monte Mulini](https://arbitrica.com/blog/hotel-monte-mulini-lowest-price.html), Rovinj: around $450 a night, 15% less from Fiji
+- [Ikador Luxury Boutique Hotel & Spa](https://arbitrica.com/blog/ikador-luxury-boutique-hotel-and-spa-lowest-price.html), Opatija: around $350 a night, 20% less from Papua New Guinea
+- [Hotel Kolovare](https://arbitrica.com/blog/hotel-kolovare-lowest-price.html), Zadar: around $150 a night, 21% less from Kazakhstan
+- [Hotel Kvarner](https://arbitrica.com/blog/hotel-kvarner-lowest-price.html), Opatija: around $210 a night, 15% less from Nigeria
+- [Haludovo Palace Hotel](https://arbitrica.com/blog/haludovo-palace-hotel-lowest-price.html), Malinska – Dubašnica: around $450 a night, 18% less from Colombia
+- [Dubrovnik Hotel](https://arbitrica.com/blog/dubrovnik-hotel-lowest-price.html), Donji grad: around $140 a night, 25% less from Poland

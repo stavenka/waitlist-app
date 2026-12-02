@@ -1,0 +1,82 @@
+# Lowest hotel prices in Australia: 80 popular hotels
+
+- [Park Hyatt Sydney](https://arbitrica.com/blog/park-hyatt-sydney-lowest-price.html), Sydney: around $1,100 a night, 23% less from Pakistan
+- [Shangri-La Sydney](https://arbitrica.com/blog/shangri-la-sydney-lowest-price.html), Sydney: around $400 a night, 24% less from Malaysia
+- [Four Seasons Hotel Sydney](https://arbitrica.com/blog/four-seasons-hotel-sydney-lowest-price.html), Sydney: around $450 a night, 22% less from Vietnam
+- [The Langham, Sydney](https://arbitrica.com/blog/the-langham-sydney-lowest-price.html), Sydney: around $550 a night, 24% less from Chile
+- [Hilton Sydney](https://arbitrica.com/blog/hilton-sydney-lowest-price.html), Sydney: around $330 a night, 21% less from Pakistan
+- [QT Sydney](https://arbitrica.com/blog/qt-sydney-lowest-price.html), Sydney: around $330 a night, 24% less from Romania
+- [Sofitel Sydney Darling Harbour](https://arbitrica.com/blog/sofitel-sydney-darling-harbour-lowest-price.html), Sydney: around $350 a night, 23% less from South Africa
+- [Pullman Quay Grand Sydney Harbour](https://arbitrica.com/blog/pullman-quay-grand-sydney-harbour-lowest-price.html), Sydney: around $400 a night, 23% less from Honduras
+- [Crown Towers Melbourne](https://arbitrica.com/blog/crown-towers-melbourne-lowest-price.html), Melbourne: around $500 a night, 26% less from Tanzania
+- [The Langham, Melbourne](https://arbitrica.com/blog/the-langham-melbourne-lowest-price.html), Melbourne: around $330 a night, 25% less from Panama
+- [Park Hyatt Melbourne](https://arbitrica.com/blog/park-hyatt-melbourne-lowest-price.html), Melbourne: around $400 a night, 26% less from Thailand
+- [Sofitel Melbourne on Collins](https://arbitrica.com/blog/sofitel-melbourne-on-collins-lowest-price.html), Melbourne: around $300 a night, 26% less from Croatia
+- [The Calile Hotel](https://arbitrica.com/blog/the-calile-hotel-lowest-price.html), Brisbane: around $330 a night, 27% less from Bangladesh
+- [Emporium Hotel South Bank](https://arbitrica.com/blog/emporium-hotel-south-bank-lowest-price.html), Brisbane: around $330 a night, 26% less from Bangladesh
+- [Sheraton Grand Mirage Resort, Gold Coast](https://arbitrica.com/blog/sheraton-grand-mirage-resort-gold-coast-lowest-price.html), Gold Coast: around $300 a night, 26% less from Croatia
+- [Crowne Plaza Surfers Paradise](https://arbitrica.com/blog/crowne-plaza-surfers-paradise-lowest-price.html), Gold Coast: around $220 a night, 20% less from Egypt
+- [Qualia](https://arbitrica.com/blog/qualia-lowest-price.html), Hamilton Island: around $1,500 a night, 27% less from Peru
+- [Crown Towers Perth](https://arbitrica.com/blog/crown-towers-perth-lowest-price.html), Perth: around $400 a night, 27% less from Papua New Guinea
+- [Hilton Cairns](https://arbitrica.com/blog/hilton-cairns-lowest-price.html), Cairns: around $220 a night, 23% less from Egypt
+- [Longitude 131°](https://arbitrica.com/blog/longitude-131-lowest-price.html), Uluru: around $2,500 a night, 22% less from Vietnam
+- [InterContinental Sydney](https://arbitrica.com/blog/intercontinental-sydney-lowest-price.html), Sydney: around $400 a night, 22% less from Serbia
+- [Capella Sydney](https://arbitrica.com/blog/capella-sydney-lowest-price.html), Sydney: around $1,100 a night, 26% less from Colombia
+- [Ovolo Woolloomooloo](https://arbitrica.com/blog/ovolo-woolloomooloo-lowest-price.html), Sydney: around $330 a night, 22% less from Costa Rica
+- [Sheraton Grand Sydney Hyde Park](https://arbitrica.com/blog/sheraton-grand-sydney-hyde-park-lowest-price.html), Sydney: around $330 a night, 27% less from Philippines
+- [W Melbourne](https://arbitrica.com/blog/w-melbourne-lowest-price.html), Melbourne: around $350 a night, 22% less from Pakistan
+- [Crown Promenade Melbourne](https://arbitrica.com/blog/crown-promenade-melbourne-lowest-price.html), Melbourne: around $250 a night, 27% less from Mexico
+- [Hotel Grand Chancellor Hobart](https://arbitrica.com/blog/hotel-grand-chancellor-hobart-lowest-price.html), Hobart: around $200 a night, 23% less from Colombia
+- [MONA Pavilions](https://arbitrica.com/blog/mona-pavilions-lowest-price.html), Hobart: around $800 a night, 27% less from India
+- [Saffire Freycinet](https://arbitrica.com/blog/saffire-freycinet-lowest-price.html), Freycinet: around $2,000 a night, 27% less from Fiji
+- [Shangri-La The Marina, Cairns](https://arbitrica.com/blog/shangri-la-the-marina-cairns-lowest-price.html), Cairns: around $300 a night, 18% less from Morocco
+- [Versace Palace](https://arbitrica.com/blog/versace-palace-lowest-price.html), Queensland: around $580 a night, 26% less from Costa Rica
+- [Hotel Canberra](https://arbitrica.com/blog/hotel-canberra-lowest-price.html), Australian Capital Territory: around $180 a night, 22% less from Sri Lanka
+- [Palisade Hotel](https://arbitrica.com/blog/palisade-hotel-lowest-price.html), Sydney: around $180 a night, 26% less from Fiji
+- [Commercial Hotel](https://arbitrica.com/blog/commercial-hotel-lowest-price.html), Fremantle: around $180 a night, 27% less from Argentina
+- [Subiaco Hotel](https://arbitrica.com/blog/subiaco-hotel-lowest-price.html), Western Australia: around $180 a night, 26% less from South Africa
+- [Hydro Majestic Hotel](https://arbitrica.com/blog/hydro-majestic-hotel-lowest-price.html), New South Wales: around $180 a night, 23% less from Ecuador
+- [Harbour Rocks Hotel](https://arbitrica.com/blog/harbour-rocks-hotel-lowest-price.html), Sydney: around $180 a night, 14% less from Papua New Guinea
+- [York Hotel](https://arbitrica.com/blog/york-hotel-lowest-price.html), Western Australia: around $180 a night, 25% less from Kazakhstan
+- [Holiday Inn, Townsville](https://arbitrica.com/blog/holiday-inn-townsville-lowest-price.html), Queensland: around $180 a night, 26% less from Serbia
+- [Hotel Grand Chancellor](https://arbitrica.com/blog/hotel-grand-chancellor-lowest-price.html), Tasmania: around $270 a night, 21% less from South Africa
+- [Wrest Point Hotel Casino](https://arbitrica.com/blog/wrest-point-hotel-casino-lowest-price.html), Sandy Bay: around $270 a night, 27% less from Guatemala
+- [Hotel Grand Chancellor, Launceston](https://arbitrica.com/blog/hotel-grand-chancellor-launceston-lowest-price.html), Tasmania: around $270 a night, 23% less from Guatemala
+- [Treasury Casino](https://arbitrica.com/blog/treasury-casino-lowest-price.html), Queensland: around $270 a night, 23% less from Paraguay
+- [Faversham House](https://arbitrica.com/blog/faversham-house-lowest-price.html), Shire of York: around $180 a night, 27% less from Bangladesh
+- [The Star Gold Coast](https://arbitrica.com/blog/the-star-gold-coast-lowest-price.html), Queensland: around $180 a night, 27% less from Croatia
+- [Lasseters](https://arbitrica.com/blog/lasseters-lowest-price.html), Northern Territory: around $180 a night, 22% less from Tunisia
+- [Hotel Metropole, West Ipswich](https://arbitrica.com/blog/hotel-metropole-west-ipswich-lowest-price.html), Queensland: around $180 a night, 27% less from Fiji
+- [Royal Hotel, Cooma](https://arbitrica.com/blog/royal-hotel-cooma-lowest-price.html), New South Wales: around $180 a night, 17% less from Papua New Guinea
+- [Criterion Hotel](https://arbitrica.com/blog/criterion-hotel-lowest-price.html), Perth: around $180 a night, 23% less from Honduras
+- [Shamrock Hotel](https://arbitrica.com/blog/shamrock-hotel-lowest-price.html), Victoria: around $180 a night, 20% less from Malaysia
+- [Grand View Hotel](https://arbitrica.com/blog/grand-view-hotel-lowest-price.html), Queensland: around $580 a night, 23% less from Bolivia
+- [Birdsville Hotel](https://arbitrica.com/blog/birdsville-hotel-lowest-price.html), Queensland: around $180 a night, 27% less from Fiji
+- [Court Hotel](https://arbitrica.com/blog/court-hotel-lowest-price.html), Perth: around $180 a night, 19% less from New Zealand
+- [Langham Hotel, Warwick](https://arbitrica.com/blog/langham-hotel-warwick-lowest-price.html), Queensland: around $580 a night, 23% less from Ghana
+- [Waterloo Bay Hotel](https://arbitrica.com/blog/waterloo-bay-hotel-lowest-price.html), Queensland: around $180 a night, 26% less from Bolivia
+- [Norfolk Hotel](https://arbitrica.com/blog/norfolk-hotel-lowest-price.html), Fremantle: around $180 a night, 27% less from Philippines
+- [Newport Arms Hotel](https://arbitrica.com/blog/newport-arms-hotel-lowest-price.html), New South Wales: around $180 a night, 13% less from Vietnam
+- [Esplanade Hotel, Fremantle](https://arbitrica.com/blog/esplanade-hotel-fremantle-lowest-price.html), Fremantle: around $180 a night, 22% less from Canada
+- [Rosemount Hotel](https://arbitrica.com/blog/rosemount-hotel-lowest-price.html), Vincent: around $180 a night, 27% less from Paraguay
+- [Pagoda Resort and Spa](https://arbitrica.com/blog/pagoda-resort-and-spa-lowest-price.html), Western Australia: around $270 a night, 11% less from Serbia
+- [Palace Hotel, Broken Hill](https://arbitrica.com/blog/palace-hotel-broken-hill-lowest-price.html), New South Wales: around $580 a night, 22% less from Croatia
+- [Babinda Hotel](https://arbitrica.com/blog/babinda-hotel-lowest-price.html), Queensland: around $180 a night, 26% less from Tanzania
+- [Freemasons Hotel, Bridgetown](https://arbitrica.com/blog/freemasons-hotel-bridgetown-lowest-price.html), Shire of Bridgetown-Greenbushes: around $180 a night, 19% less from Vietnam
+- [Criterion Hotel, Warwick](https://arbitrica.com/blog/criterion-hotel-warwick-lowest-price.html), Queensland: around $180 a night, 23% less from Vietnam
+- [The Carrington Hotel, Katoomba](https://arbitrica.com/blog/the-carrington-hotel-katoomba-lowest-price.html), New South Wales: around $180 a night, 25% less from Serbia
+- [Melbourne Hotel](https://arbitrica.com/blog/melbourne-hotel-lowest-price.html), Western Australia: around $180 a night, 23% less from Serbia
+- [Lilianfels](https://arbitrica.com/blog/lilianfels-lowest-price.html), Blue Mountains: around $180 a night, 27% less from Morocco
+- [Moorilla Estate](https://arbitrica.com/blog/moorilla-estate-lowest-price.html), Tasmania: around $180 a night, 19% less from Honduras
+- [Country Club Casino](https://arbitrica.com/blog/country-club-casino-lowest-price.html), Tasmania: around $270 a night, 22% less from New Zealand
+- [SkyCity Adelaide](https://arbitrica.com/blog/skycity-adelaide-lowest-price.html), South Australia: around $180 a night, 27% less from Ghana
+- [Crowne Plaza Melbourne](https://arbitrica.com/blog/crowne-plaza-melbourne-lowest-price.html), Melbourne: around $270 a night, 22% less from Peru
+- [InterContinental Melbourne the Rialto](https://arbitrica.com/blog/intercontinental-melbourne-the-rialto-lowest-price.html), Victoria: around $270 a night, 23% less from Peru
+- [Hunts Hotel Liverpool](https://arbitrica.com/blog/hunts-hotel-liverpool-lowest-price.html), New South Wales: around $180 a night, 16% less from Bolivia
+- [Novotel Melbourne on Collins](https://arbitrica.com/blog/novotel-melbourne-on-collins-lowest-price.html), Victoria: around $180 a night, 26% less from Pakistan
+- [Ross Hotel](https://arbitrica.com/blog/ross-hotel-lowest-price.html), Northern Midlands Council: around $180 a night, 27% less from Serbia
+- [Novotel Canberra](https://arbitrica.com/blog/novotel-canberra-lowest-price.html), Australian Capital Territory: around $180 a night, 20% less from Papua New Guinea
+- [Gold Creek Tourist Resort](https://arbitrica.com/blog/gold-creek-tourist-resort-lowest-price.html), Australian Capital Territory: around $270 a night, 27% less from Chile
+- [Harrington Hotel](https://arbitrica.com/blog/harrington-hotel-lowest-price.html), New South Wales: around $180 a night, 25% less from Papua New Guinea
+- [Davilak Hotel](https://arbitrica.com/blog/davilak-hotel-lowest-price.html), Fremantle: around $180 a night, 24% less from New Zealand
+- [Australia Hotel](https://arbitrica.com/blog/australia-hotel-lowest-price.html), New South Wales: around $180 a night, 25% less from Kazakhstan

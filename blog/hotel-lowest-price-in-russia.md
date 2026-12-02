@@ -1,0 +1,51 @@
+# Lowest hotel prices in Russia: 49 popular hotels
+
+- [Radisson Collection Hotel Moscow](https://arbitrica.com/blog/radisson-collection-hotel-moscow-lowest-price.html), Dorogomilovo: around $140 a night, 23% less from Bangladesh
+- [Hilton Moscow Leningradskaya](https://arbitrica.com/blog/hilton-moscow-leningradskaya-lowest-price.html), Krasnoselsky: around $140 a night, 25% less from Fiji
+- [Pekin](https://arbitrica.com/blog/pekin-lowest-price.html), Presnensky: around $140 a night, 16% less from Paraguay
+- [Cosmos Hotel](https://arbitrica.com/blog/cosmos-hotel-lowest-price.html), Alexeyevsky: around $140 a night, 26% less from Colombia
+- [Angleterre Hotel](https://arbitrica.com/blog/angleterre-hotel-lowest-price.html), Saint Petersburg: around $140 a night, 24% less from Vietnam
+- [Swissôtel Krasnye Holmy Moscow](https://arbitrica.com/blog/swissotel-krasnye-holmy-moscow-lowest-price.html), Moscow: around $90 a night, 18% less from Papua New Guinea
+- [Carlton Hotel Moscow](https://arbitrica.com/blog/carlton-hotel-moscow-lowest-price.html), Moscow: around $90 a night, 20% less from Malaysia
+- [Izmailovo Hotel](https://arbitrica.com/blog/izmailovo-hotel-lowest-price.html), Izmaylovo: around $90 a night, 22% less from Bolivia
+- [Corinthia Hotel St. Petersburg](https://arbitrica.com/blog/corinthia-hotel-st-petersburg-lowest-price.html), Saint Petersburg: around $90 a night, 27% less from Paraguay
+- [Don-Plaza](https://arbitrica.com/blog/don-plaza-lowest-price.html), Rostov-on-Don: around $90 a night, 26% less from Mexico
+- [Rostov Hotel](https://arbitrica.com/blog/rostov-hotel-lowest-price.html), Rostov-on-Don: around $90 a night, 27% less from Lithuania
+- [Lotte Hotel Moscow](https://arbitrica.com/blog/lotte-hotel-moscow-lowest-price.html), Moscow: around $90 a night, 24% less from Poland
+- [President-hotel Moscow](https://arbitrica.com/blog/president-hotel-moscow-lowest-price.html), Moscow: around $90 a night, 25% less from Hungary
+- [Ararat Park Hyatt Moscow](https://arbitrica.com/blog/ararat-park-hyatt-moscow-lowest-price.html), Moscow: around $290 a night, 25% less from Brazil
+- [Sovietsky Hotel](https://arbitrica.com/blog/sovietsky-hotel-lowest-price.html), Begovoy: around $90 a night, 27% less from Nigeria
+- [Severnaja Hotel](https://arbitrica.com/blog/severnaja-hotel-lowest-price.html), Petrozavodsk: around $90 a night, 27% less from Panama
+- [Hotel Bashkiria, Ufa](https://arbitrica.com/blog/hotel-bashkiria-ufa-lowest-price.html), Ufa: around $90 a night, 26% less from Australia
+- [Safmar Grand Moscow](https://arbitrica.com/blog/safmar-grand-moscow-lowest-price.html), Moscow: around $140 a night, 25% less from Thailand
+- [Salyut Hotel](https://arbitrica.com/blog/salyut-hotel-lowest-price.html), Troparyovo-Nikulino: around $90 a night, 27% less from Canada
+- [Park Inn Pribaltiyskaya](https://arbitrica.com/blog/park-inn-pribaltiyskaya-lowest-price.html), Saint Petersburg: around $90 a night, 27% less from Peru
+- [Hotel Arctic](https://arbitrica.com/blog/hotel-arctic-lowest-price.html), Murmansk: around $90 a night, 25% less from Australia
+- [Hotel Continental Moscow](https://arbitrica.com/blog/hotel-continental-moscow-lowest-price.html), Moscow: around $90 a night, 27% less from Paraguay
+- [The hotel Volgograd](https://arbitrica.com/blog/the-hotel-volgograd-lowest-price.html), Tsentralny: around $90 a night, 26% less from Romania
+- [Azimut Hotel](https://arbitrica.com/blog/azimut-hotel-lowest-price.html), Saint Petersburg: around $90 a night, 24% less from Egypt
+- [Riviera](https://arbitrica.com/blog/riviera-lowest-price.html), Kazan: around $90 a night, 27% less from Malaysia
+- [Korston](https://arbitrica.com/blog/korston-lowest-price.html), Waxitof City: around $90 a night, 26% less from New Zealand
+- [Hotel of Troitse-Sergiyeva Lavra](https://arbitrica.com/blog/hotel-of-troitse-sergiyeva-lavra-lowest-price.html), Sergiyevo-Posadsky: around $90 a night, 23% less from South Africa
+- [Hotel Bolshoy Ural](https://arbitrica.com/blog/hotel-bolshoy-ural-lowest-price.html), Oktyabrski district: around $90 a night, 26% less from Brazil
+- [Hotel Tsentralnaya](https://arbitrica.com/blog/hotel-tsentralnaya-lowest-price.html), Yekaterinburg: around $90 a night, 13% less from Philippines
+- [Novotel Moscow City](https://arbitrica.com/blog/novotel-moscow-city-lowest-price.html), Moscow: around $90 a night, 24% less from Serbia
+- [Narzan Hotel](https://arbitrica.com/blog/narzan-hotel-lowest-price.html), Kislovodsk: around $90 a night, 26% less from Serbia
+- [Astoria Hotel, Saratov](https://arbitrica.com/blog/astoria-hotel-saratov-lowest-price.html), Saratov: around $90 a night, 24% less from Nigeria
+- [The St. Regis Moscow Nikolskaya](https://arbitrica.com/blog/the-st-regis-moscow-nikolskaya-lowest-price.html), Moscow: around $290 a night, 27% less from Argentina
+- [Hyatt Regency Ekaterinburg](https://arbitrica.com/blog/hyatt-regency-ekaterinburg-lowest-price.html), Yekaterinburg: around $140 a night, 26% less from Australia
+- [Azimut Hotel Siberia](https://arbitrica.com/blog/azimut-hotel-siberia-lowest-price.html), Novosibirsk: around $90 a night, 20% less from Lithuania
+- [Hotel Vostok, Tyumen](https://arbitrica.com/blog/hotel-vostok-tyumen-lowest-price.html): around $90 a night, 13% less from Ukraine
+- [Hotel Rossiya](https://arbitrica.com/blog/hotel-rossiya-lowest-price.html), Saint Petersburg: around $90 a night, 23% less from Hungary
+- [Hotel Milan](https://arbitrica.com/blog/hotel-milan-lowest-price.html), Moscow: around $90 a night, 17% less from Fiji
+- [Iset Hotel](https://arbitrica.com/blog/iset-hotel-lowest-price.html), Kirovski district: around $90 a night, 26% less from Canada
+- [Molodezhnaya Hotel](https://arbitrica.com/blog/molodezhnaya-hotel-lowest-price.html), Moscow: around $90 a night, 24% less from Costa Rica
+- [Aerostar Hotel](https://arbitrica.com/blog/aerostar-hotel-lowest-price.html), Moscow: around $90 a night, 23% less from Poland
+- [Marins Park Hotel Ekaterinburg](https://arbitrica.com/blog/marins-park-hotel-ekaterinburg-lowest-price.html), Zheleznodorozhniy: around $90 a night, 23% less from Thailand
+- [Rodina Grand Hotel & SPA](https://arbitrica.com/blog/rodina-grand-hotel-spa-lowest-price.html), Sochi: around $140 a night, 22% less from Papua New Guinea
+- [Palmira Garden Hotel & Spa](https://arbitrica.com/blog/palmira-garden-hotel-spa-lowest-price.html), Vidnoye: around $140 a night, 27% less from India
+- [Onega Castle Hotel](https://arbitrica.com/blog/onega-castle-hotel-lowest-price.html): around $90 a night, 24% less from Paraguay
+- [Cosmos Selection Moscow Arbat](https://arbitrica.com/blog/cosmos-selection-moscow-arbat-lowest-price.html), Moscow: around $90 a night, 26% less from Czechia
+- [Hotel Kaliningrad](https://arbitrica.com/blog/hotel-kaliningrad-lowest-price.html), Kaliningrad: around $90 a night, 27% less from Papua New Guinea
+- [Piter Inn](https://arbitrica.com/blog/piter-inn-lowest-price.html), Petrozavodsk: around $90 a night, 24% less from Papua New Guinea
+- [Malahit hotel](https://arbitrica.com/blog/malahit-hotel-lowest-price.html), Chelyabinsk: around $90 a night, 26% less from Tanzania

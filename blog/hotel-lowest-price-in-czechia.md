@@ -1,0 +1,32 @@
+# Lowest hotel prices in Czechia: 30 popular hotels
+
+- [Four Seasons Hotel Prague](https://arbitrica.com/blog/four-seasons-hotel-prague-lowest-price.html), Prague: around $700 a night, 23% less from Australia
+- [Mandarin Oriental, Prague](https://arbitrica.com/blog/mandarin-oriental-prague-lowest-price.html), Prague: around $600 a night, 23% less from Dominican Republic
+- [Hotel Paris Prague](https://arbitrica.com/blog/hotel-paris-prague-lowest-price.html), Prague: around $280 a night, 23% less from Bangladesh
+- [Hilton Prague](https://arbitrica.com/blog/hilton-prague-lowest-price.html), Prague: around $200 a night, 22% less from Fiji
+- [Hilton Prague Old Town](https://arbitrica.com/blog/hilton-prague-old-town-lowest-price.html), Prague: around $230 a night, 27% less from Dominican Republic
+- [Grandior Hotel Prague](https://arbitrica.com/blog/grandior-hotel-prague-lowest-price.html), Prague: around $170 a night, 27% less from Ukraine
+- [Hotel Kings Court](https://arbitrica.com/blog/hotel-kings-court-lowest-price.html), Prague: around $200 a night, 25% less from Australia
+- [Alchymist Grand Hotel and Spa](https://arbitrica.com/blog/alchymist-grand-hotel-and-spa-lowest-price.html), Prague: around $300 a night, 27% less from Lithuania
+- [Aria Hotel Prague](https://arbitrica.com/blog/aria-hotel-prague-lowest-price.html), Prague: around $300 a night, 26% less from Ukraine
+- [Augustine, a Luxury Collection Hotel, Prague](https://arbitrica.com/blog/augustine-a-luxury-collection-hotel-prague-lowest-price.html), Prague: around $450 a night, 26% less from Kazakhstan
+- [Hotel Josef](https://arbitrica.com/blog/hotel-josef-lowest-price.html), Prague: around $200 a night, 22% less from Fiji
+- [Andaz Prague](https://arbitrica.com/blog/andaz-prague-lowest-price.html), Prague: around $330 a night, 27% less from New Zealand
+- [Hotel Pod Věží](https://arbitrica.com/blog/hotel-pod-vezi-lowest-price.html), Prague: around $250 a night, 22% less from Dominican Republic
+- [Vienna House by Wyndham Andel's Prague](https://arbitrica.com/blog/vienna-house-by-wyndham-andels-prague-lowest-price.html), Prague: around $130 a night, 22% less from Kazakhstan
+- [Clarion Congress Hotel Prague](https://arbitrica.com/blog/clarion-congress-hotel-prague-lowest-price.html), Prague: around $120 a night, 24% less from Panama
+- [Courtyard by Marriott Prague City](https://arbitrica.com/blog/courtyard-by-marriott-prague-city-lowest-price.html), Prague: around $150 a night, 26% less from Ghana
+- [Grand Hotel Pupp](https://arbitrica.com/blog/grand-hotel-pupp-lowest-price.html), Karlovy Vary: around $300 a night, 24% less from Costa Rica
+- [Hotel Imperial Karlovy Vary](https://arbitrica.com/blog/hotel-imperial-karlovy-vary-lowest-price.html), Karlovy Vary: around $150 a night, 26% less from Fiji
+- [Hotel Ruze](https://arbitrica.com/blog/hotel-ruze-lowest-price.html), Český Krumlov: around $200 a night, 25% less from Colombia
+- [Barceló Brno Palace](https://arbitrica.com/blog/barcelo-brno-palace-lowest-price.html), Brno: around $150 a night, 23% less from Papua New Guinea
+- [Golden Well Hotel](https://arbitrica.com/blog/golden-well-hotel-lowest-price.html), Prague: around $400 a night, 27% less from Brazil
+- [Hotel Savoy Prague](https://arbitrica.com/blog/hotel-savoy-prague-lowest-price.html), Prague: around $300 a night, 25% less from Bangladesh
+- [The Emblem Hotel](https://arbitrica.com/blog/the-emblem-hotel-lowest-price.html), Prague: around $250 a night, 25% less from Guatemala
+- [Hotel Century Old Town Prague - MGallery](https://arbitrica.com/blog/hotel-century-old-town-prague-mgallery-lowest-price.html), Prague: around $150 a night, 26% less from Nigeria
+- [Hotel Jalta Prague](https://arbitrica.com/blog/hotel-jalta-prague-lowest-price.html), Prague: around $150 a night, 27% less from Tunisia
+- [Mosaic House](https://arbitrica.com/blog/mosaic-house-lowest-price.html), Prague: around $100 a night, 27% less from South Africa
+- [Iron Gate Hotel & Suites](https://arbitrica.com/blog/iron-gate-hotel-and-suites-lowest-price.html), Prague: around $200 a night, 18% less from Tunisia
+- [Hotel International Prague](https://arbitrica.com/blog/hotel-international-prague-lowest-price.html), Prague: around $120 a night, 27% less from Costa Rica
+- [Hotel Thermal](https://arbitrica.com/blog/hotel-thermal-lowest-price.html), Karlovy Vary: around $100 a night, 26% less from Australia
+- [Hotel Bellevue Český Krumlov](https://arbitrica.com/blog/hotel-bellevue-cesky-krumlov-lowest-price.html), Český Krumlov: around $130 a night, 27% less from Australia

@@ -1,0 +1,68 @@
+# Lowest hotel prices in India: 66 popular hotels
+
+- [The Taj Mahal Palace, Mumbai](https://arbitrica.com/blog/the-taj-mahal-palace-mumbai-lowest-price.html), Mumbai: around $350 a night, 23% less from Colombia
+- [The Oberoi, Mumbai](https://arbitrica.com/blog/the-oberoi-mumbai-lowest-price.html), Mumbai: around $330 a night, 25% less from Fiji
+- [Trident Nariman Point](https://arbitrica.com/blog/trident-nariman-point-lowest-price.html), Mumbai: around $180 a night, 25% less from Ecuador
+- [JW Marriott Mumbai Juhu](https://arbitrica.com/blog/jw-marriott-mumbai-juhu-lowest-price.html), Mumbai: around $250 a night, 27% less from Indonesia
+- [The Leela Palace New Delhi](https://arbitrica.com/blog/the-leela-palace-new-delhi-lowest-price.html), Delhi: around $350 a night, 27% less from Mexico
+- [The Imperial, New Delhi](https://arbitrica.com/blog/the-imperial-new-delhi-lowest-price.html), Delhi: around $300 a night, 25% less from Egypt
+- [Taj Palace, New Delhi](https://arbitrica.com/blog/taj-palace-new-delhi-lowest-price.html), Delhi: around $250 a night, 26% less from Hungary
+- [ITC Maurya, a Luxury Collection Hotel, New Delhi](https://arbitrica.com/blog/itc-maurya-a-luxury-collection-hotel-new-delhi-lowest-price.html), Delhi: around $250 a night, 19% less from Portugal
+- [The Oberoi Amarvilas, Agra](https://arbitrica.com/blog/the-oberoi-amarvilas-agra-lowest-price.html), Agra: around $900 a night, 27% less from Australia
+- [ITC Mughal, a Luxury Collection Hotel, Agra](https://arbitrica.com/blog/itc-mughal-a-luxury-collection-hotel-agra-lowest-price.html), Agra: around $180 a night, 22% less from Tunisia
+- [Taj Lake Palace](https://arbitrica.com/blog/taj-lake-palace-lowest-price.html), Udaipur: around $900 a night, 27% less from Honduras
+- [The Oberoi Udaivilas](https://arbitrica.com/blog/the-oberoi-udaivilas-lowest-price.html), Udaipur: around $1,000 a night, 24% less from Romania
+- [Rambagh Palace](https://arbitrica.com/blog/rambagh-palace-lowest-price.html), Jaipur: around $700 a night, 26% less from Tunisia
+- [ITC Rajputana, a Luxury Collection Hotel, Jaipur](https://arbitrica.com/blog/itc-rajputana-a-luxury-collection-hotel-jaipur-lowest-price.html), Jaipur: around $150 a night, 25% less from Panama
+- [Taj Exotica Resort & Spa, Goa](https://arbitrica.com/blog/taj-exotica-resort-and-spa-goa-lowest-price.html), Goa: around $400 a night, 26% less from Serbia
+- [W Goa](https://arbitrica.com/blog/w-goa-lowest-price.html), Goa: around $400 a night, 25% less from Australia
+- [The Leela Goa](https://arbitrica.com/blog/the-leela-goa-lowest-price.html), Goa: around $350 a night, 25% less from Canada
+- [Kumarakom Lake Resort](https://arbitrica.com/blog/kumarakom-lake-resort-lowest-price.html), Kumarakom: around $300 a night, 22% less from Colombia
+- [The Leela Palace Bengaluru](https://arbitrica.com/blog/the-leela-palace-bengaluru-lowest-price.html), Bengaluru: around $250 a night, 27% less from Costa Rica
+- [Taj Falaknuma Palace](https://arbitrica.com/blog/taj-falaknuma-palace-lowest-price.html), Hyderabad: around $800 a night, 22% less from Serbia
+- [Taj Lands End](https://arbitrica.com/blog/taj-lands-end-lowest-price.html), Mumbai: around $200 a night, 20% less from Kazakhstan
+- [The St. Regis Mumbai](https://arbitrica.com/blog/the-st-regis-mumbai-lowest-price.html), Mumbai: around $250 a night, 25% less from Brazil
+- [The Lodhi](https://arbitrica.com/blog/the-lodhi-lowest-price.html), Delhi: around $300 a night, 27% less from Argentina
+- [Taj Mahal, New Delhi](https://arbitrica.com/blog/taj-mahal-new-delhi-lowest-price.html), Delhi: around $250 a night, 26% less from Czechia
+- [Taj Hotel & Convention Centre Agra](https://arbitrica.com/blog/taj-hotel-and-convention-centre-agra-lowest-price.html), Agra: around $120 a night, 24% less from Australia
+- [The Leela Palace Udaipur](https://arbitrica.com/blog/the-leela-palace-udaipur-lowest-price.html), Udaipur: around $600 a night, 24% less from Papua New Guinea
+- [Fairmont Jaipur](https://arbitrica.com/blog/fairmont-jaipur-lowest-price.html), Jaipur: around $250 a night, 22% less from Chile
+- [Taj Fort Aguada Resort & Spa, Goa](https://arbitrica.com/blog/taj-fort-aguada-resort-and-spa-goa-lowest-price.html), Goa: around $300 a night, 27% less from Colombia
+- [Wildflower Hall, Shimla in the Himalayas](https://arbitrica.com/blog/wildflower-hall-shimla-in-the-himalayas-lowest-price.html), Shimla: around $450 a night, 23% less from Australia
+- [Taj Bengal](https://arbitrica.com/blog/taj-bengal-lowest-price.html), Kolkata: around $200 a night, 18% less from Mexico
+- [Lalitha Mahal](https://arbitrica.com/blog/lalitha-mahal-lowest-price.html), Mysore: around $120 a night, 20% less from Malaysia
+- [Great Eastern Hotel](https://arbitrica.com/blog/great-eastern-hotel-lowest-price.html), Ward No. 46, Kolkata Municipal Corporation: around $120 a night, 27% less from Papua New Guinea
+- [ITC Grand Chola Hotel](https://arbitrica.com/blog/itc-grand-chola-hotel-lowest-price.html), Guindy: around $120 a night, 27% less from Czechia
+- [Four Seasons Hotel Mumbai](https://arbitrica.com/blog/four-seasons-hotel-mumbai-lowest-price.html): around $260 a night, 27% less from Bangladesh
+- [The Park, Chennai](https://arbitrica.com/blog/the-park-chennai-lowest-price.html), Chennai: around $120 a night, 21% less from Ecuador
+- [Taj Connemara](https://arbitrica.com/blog/taj-connemara-lowest-price.html), Chennai: around $260 a night, 24% less from Fiji
+- [Park Hyatt Hyderabad](https://arbitrica.com/blog/park-hyatt-hyderabad-lowest-price.html), India: around $260 a night, 27% less from Ukraine
+- [Savera Hotel](https://arbitrica.com/blog/savera-hotel-lowest-price.html), India: around $80 a night, 24% less from Bolivia
+- [Kohinoor Asiana Hotel](https://arbitrica.com/blog/kohinoor-asiana-hotel-lowest-price.html), India: around $80 a night, 21% less from Bolivia
+- [Morgan House](https://arbitrica.com/blog/morgan-house-lowest-price.html), Kalimpong: around $80 a night, 26% less from Sri Lanka
+- [Radha Regent Hotel, Chennai](https://arbitrica.com/blog/radha-regent-hotel-chennai-lowest-price.html), Chennai: around $260 a night, 23% less from Kenya
+- [Accord Metropolitan](https://arbitrica.com/blog/accord-metropolitan-lowest-price.html), Chennai: around $80 a night, 22% less from Egypt
+- [Hyatt Regency Kolkata](https://arbitrica.com/blog/hyatt-regency-kolkata-lowest-price.html), Ward No. 37, Bidhannagar Municipal Corporation: around $120 a night, 25% less from Vietnam
+- [Hyatt Regency Chennai](https://arbitrica.com/blog/hyatt-regency-chennai-lowest-price.html), Chennai: around $120 a night, 18% less from Papua New Guinea
+- [Taj Coromandel](https://arbitrica.com/blog/taj-coromandel-lowest-price.html), Chennai: around $260 a night, 21% less from Panama
+- [Residency Towers Chennai](https://arbitrica.com/blog/residency-towers-chennai-lowest-price.html), India: around $80 a night, 24% less from Costa Rica
+- [Le Royal Meridien, Chennai](https://arbitrica.com/blog/le-royal-meridien-chennai-lowest-price.html), India: around $80 a night, 21% less from Brazil
+- [Chittaranjan Palace](https://arbitrica.com/blog/chittaranjan-palace-lowest-price.html), Mysore: around $260 a night, 24% less from New Zealand
+- [Windamere Hotel](https://arbitrica.com/blog/windamere-hotel-lowest-price.html), Darjeeling: around $80 a night, 27% less from Bangladesh
+- [Grand Chennai, By GRT Hotels](https://arbitrica.com/blog/grand-chennai-by-grt-hotels-lowest-price.html), India: around $120 a night, 21% less from New Zealand
+- [Hilton Chennai](https://arbitrica.com/blog/hilton-chennai-lowest-price.html), Chennai: around $120 a night, 22% less from Dominican Republic
+- [Park Hyatt Chennai](https://arbitrica.com/blog/park-hyatt-chennai-lowest-price.html): around $260 a night, 21% less from Kenya
+- [Fisherman's Cove](https://arbitrica.com/blog/fisherman-s-cove-lowest-price.html), Chennai: around $80 a night, 17% less from Philippines
+- [Jayamahal Palace Hotel](https://arbitrica.com/blog/jayamahal-palace-hotel-lowest-price.html), India: around $260 a night, 12% less from Pakistan
+- [The Leela Palace Chennai](https://arbitrica.com/blog/the-leela-palace-chennai-lowest-price.html), Chennai: around $260 a night, 26% less from Papua New Guinea
+- [Hyatt Regency Delhi](https://arbitrica.com/blog/hyatt-regency-delhi-lowest-price.html), India: around $120 a night, 15% less from Tanzania
+- [Paradise Hotel](https://arbitrica.com/blog/paradise-hotel-lowest-price.html), Hyderabad: around $80 a night, 17% less from New Zealand
+- [Jhargram Palace](https://arbitrica.com/blog/jhargram-palace-lowest-price.html), Jhargram: around $260 a night, 27% less from Tanzania
+- [Hotel de l'Orient](https://arbitrica.com/blog/hotel-de-l-orient-lowest-price.html): around $120 a night, 22% less from Peru
+- [Taj Surya Coimbatore](https://arbitrica.com/blog/taj-surya-coimbatore-lowest-price.html), Coimbatore: around $260 a night, 25% less from New Zealand
+- [Elgin Fairlawn](https://arbitrica.com/blog/elgin-fairlawn-lowest-price.html), Ward No. 63, Kolkata Municipal Corporation: around $80 a night, 19% less from Peru
+- [The Corinthians Resort & Club](https://arbitrica.com/blog/the-corinthians-resort-club-lowest-price.html), Pune: around $120 a night, 24% less from Kazakhstan
+- [Sheraton Grand Pune Bund Garden Hotel](https://arbitrica.com/blog/sheraton-grand-pune-bund-garden-hotel-lowest-price.html), Pune: around $120 a night, 23% less from Romania
+- [The Westin Pune Koregaon Park](https://arbitrica.com/blog/the-westin-pune-koregaon-park-lowest-price.html), Pune: around $120 a night, 21% less from Brazil
+- [Hotel Homeland](https://arbitrica.com/blog/hotel-homeland-lowest-price.html), Pune: around $80 a night, 15% less from Philippines
+- [JW Marriot Hotel Kolkata](https://arbitrica.com/blog/jw-marriot-hotel-kolkata-lowest-price.html), Ward No. 58, Kolkata Municipal Corporation: around $80 a night, 21% less from Fiji

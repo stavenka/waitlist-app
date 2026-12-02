@@ -1,0 +1,25 @@
+# Lowest hotel prices in Dominican Republic: 23 popular hotels
+
+- [Hard Rock Hotel & Casino Punta Cana](https://arbitrica.com/blog/hard-rock-hotel-and-casino-punta-cana-lowest-price.html), Punta Cana: around $400 a night, 20% less from Guatemala
+- [Excellence Punta Cana](https://arbitrica.com/blog/excellence-punta-cana-lowest-price.html), Punta Cana: around $500 a night, 25% less from Australia
+- [Paradisus Palma Real Golf & Spa Resort](https://arbitrica.com/blog/paradisus-palma-real-golf-and-spa-resort-lowest-price.html), Punta Cana: around $400 a night, 24% less from Australia
+- [Barceló Bávaro Palace](https://arbitrica.com/blog/barcelo-bavaro-palace-lowest-price.html), Punta Cana: around $300 a night, 25% less from Costa Rica
+- [Secrets Cap Cana Resort & Spa](https://arbitrica.com/blog/secrets-cap-cana-resort-and-spa-lowest-price.html), Punta Cana: around $550 a night, 27% less from Peru
+- [Dreams Macao Beach Punta Cana](https://arbitrica.com/blog/dreams-macao-beach-punta-cana-lowest-price.html), Punta Cana: around $350 a night, 26% less from Thailand
+- [Iberostar Grand Bávaro](https://arbitrica.com/blog/iberostar-grand-bavaro-lowest-price.html), Punta Cana: around $600 a night, 27% less from Panama
+- [Hyatt Ziva Cap Cana](https://arbitrica.com/blog/hyatt-ziva-cap-cana-lowest-price.html), Punta Cana: around $600 a night, 27% less from Colombia
+- [Majestic Elegance Punta Cana](https://arbitrica.com/blog/majestic-elegance-punta-cana-lowest-price.html), Punta Cana: around $400 a night, 27% less from Serbia
+- [Royalton Punta Cana Resort & Casino](https://arbitrica.com/blog/royalton-punta-cana-resort-and-casino-lowest-price.html), Punta Cana: around $350 a night, 27% less from Nigeria
+- [Lopesan Costa Bávaro Resort, Spa & Casino](https://arbitrica.com/blog/lopesan-costa-bavaro-resort-spa-and-casino-lowest-price.html), Punta Cana: around $300 a night, 24% less from Tanzania
+- [Riu Palace Bavaro](https://arbitrica.com/blog/riu-palace-bavaro-lowest-price.html), Punta Cana: around $350 a night, 26% less from Tunisia
+- [Sanctuary Cap Cana](https://arbitrica.com/blog/sanctuary-cap-cana-lowest-price.html), Punta Cana: around $500 a night, 26% less from Mexico
+- [Eden Roc Cap Cana](https://arbitrica.com/blog/eden-roc-cap-cana-lowest-price.html), Punta Cana: around $900 a night, 23% less from Kenya
+- [Ocean El Faro](https://arbitrica.com/blog/ocean-el-faro-lowest-price.html), Punta Cana: around $300 a night, 22% less from Ghana
+- [Casa de Campo Resort & Villas](https://arbitrica.com/blog/casa-de-campo-resort-and-villas-lowest-price.html), La Romana: around $500 a night, 27% less from Costa Rica
+- [Hilton La Romana, an All-Inclusive Resort](https://arbitrica.com/blog/hilton-la-romana-an-all-inclusive-resort-lowest-price.html), Bayahibe: around $350 a night, 20% less from Guatemala
+- [Dreams Dominicus La Romana Resort & Spa](https://arbitrica.com/blog/dreams-dominicus-la-romana-resort-and-spa-lowest-price.html), Bayahibe: around $300 a night, 20% less from Argentina
+- [JW Marriott Hotel Santo Domingo](https://arbitrica.com/blog/jw-marriott-hotel-santo-domingo-lowest-price.html), Santo Domingo: around $200 a night, 18% less from Canada
+- [Casas del XVI](https://arbitrica.com/blog/casas-del-xvi-lowest-price.html), Santo Domingo: around $350 a night, 26% less from Fiji
+- [Casa de Campo, Dominican Republic](https://arbitrica.com/blog/casa-de-campo-dominican-republic-lowest-price.html), La Romana: around $120 a night, 27% less from Croatia
+- [Now Larimar Resort](https://arbitrica.com/blog/now-larimar-resort-lowest-price.html), Punta Cana: around $180 a night, 23% less from Ecuador
+- [Puntacana Resort & Club](https://arbitrica.com/blog/puntacana-resort-club-lowest-price.html), Punta Cana: around $180 a night, 27% less from Bangladesh

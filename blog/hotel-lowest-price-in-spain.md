@@ -1,0 +1,87 @@
+# Lowest hotel prices in Spain: 85 popular hotels
+
+- [Hotel Riu Plaza España](https://arbitrica.com/blog/hotel-riu-plaza-espana-lowest-price.html), Madrid: around $230 a night, 30% less from Croatia
+- [Barceló Torre de Madrid](https://arbitrica.com/blog/barcelo-torre-de-madrid-lowest-price.html), Madrid: around $290 a night, 27% less from Portugal
+- [NH Collection Madrid Eurobuilding](https://arbitrica.com/blog/nh-collection-madrid-eurobuilding-lowest-price.html), Madrid: around $230 a night, 25% less from Vietnam
+- [Hotel Arts Barcelona](https://arbitrica.com/blog/hotel-arts-barcelona-lowest-price.html), Barcelona: around $560 a night, 19% less from India
+- [W Barcelona](https://arbitrica.com/blog/w-barcelona-lowest-price.html), Barcelona: around $520 a night, 25% less from Serbia
+- [Catalonia Barcelona Plaza](https://arbitrica.com/blog/catalonia-barcelona-plaza-lowest-price.html), Barcelona: around $210 a night, 27% less from Pakistan
+- [Meliá Barcelona Sky](https://arbitrica.com/blog/melia-barcelona-sky-lowest-price.html), Barcelona: around $230 a night, 25% less from Malaysia
+- [Gran Hotel Bali](https://arbitrica.com/blog/gran-hotel-bali-lowest-price.html), Benidorm: around $150 a night, 25% less from Bolivia
+- [Iberostar Selection Playa de Palma](https://arbitrica.com/blog/iberostar-selection-playa-de-palma-lowest-price.html), Mallorca: around $260 a night, 24% less from Tanzania
+- [Barceló Sevilla Renacimiento](https://arbitrica.com/blog/barcelo-sevilla-renacimiento-lowest-price.html), Seville: around $160 a night, 22% less from Nigeria
+- [Hotel Barceló Sants](https://arbitrica.com/blog/hotel-barcelo-sants-lowest-price.html), Barcelona: around $180 a night, 25% less from Lithuania
+- [Hotel Miramar Barcelona](https://arbitrica.com/blog/hotel-miramar-barcelona-lowest-price.html), Barcelona: around $380 a night, 26% less from Argentina
+- [Mandarin Oriental Ritz, Madrid](https://arbitrica.com/blog/mandarin-oriental-ritz-madrid-lowest-price.html), Madrid: around $950 a night, 20% less from Ecuador
+- [Hotel Puerta de América](https://arbitrica.com/blog/hotel-puerta-de-america-lowest-price.html), Madrid: around $180 a night, 22% less from Malaysia
+- [Meliá Castilla](https://arbitrica.com/blog/melia-castilla-lowest-price.html), Madrid: around $200 a night, 18% less from Portugal
+- [Hotel Alfonso XIII](https://arbitrica.com/blog/hotel-alfonso-xiii-lowest-price.html), Seville: around $500 a night, 24% less from Philippines
+- [Gran Hotel Miramar](https://arbitrica.com/blog/gran-hotel-miramar-lowest-price.html), Málaga: around $330 a night, 25% less from Kenya
+- [Hotel Riu Palace Tenerife](https://arbitrica.com/blog/hotel-riu-palace-tenerife-lowest-price.html), Tenerife: around $300 a night, 22% less from Nigeria
+- [Hard Rock Hotel Ibiza](https://arbitrica.com/blog/hard-rock-hotel-ibiza-lowest-price.html), Ibiza: around $450 a night, 21% less from Lithuania
+- [Hotel Don Pepe Gran Meliá](https://arbitrica.com/blog/hotel-don-pepe-gran-melia-lowest-price.html), Marbella: around $380 a night, 25% less from Serbia
+- [Majestic Hotel & Spa Barcelona](https://arbitrica.com/blog/majestic-hotel-and-spa-barcelona-lowest-price.html), Barcelona: around $450 a night, 26% less from Nigeria
+- [Hotel Casa Fuster](https://arbitrica.com/blog/hotel-casa-fuster-lowest-price.html), Barcelona: around $350 a night, 24% less from Colombia
+- [Iberostar Selection Paseo de Gracia](https://arbitrica.com/blog/iberostar-selection-paseo-de-gracia-lowest-price.html), Barcelona: around $280 a night, 24% less from Philippines
+- [Rosewood Villa Magna](https://arbitrica.com/blog/rosewood-villa-magna-lowest-price.html), Madrid: around $900 a night, 25% less from Australia
+- [Four Seasons Hotel Madrid](https://arbitrica.com/blog/four-seasons-hotel-madrid-lowest-price.html), Madrid: around $1,100 a night, 22% less from Sri Lanka
+- [Hotel Colón Gran Meliá](https://arbitrica.com/blog/hotel-colon-gran-melia-lowest-price.html), Seville: around $300 a night, 27% less from Kazakhstan
+- [Parador de Granada](https://arbitrica.com/blog/parador-de-granada-lowest-price.html), Granada: around $400 a night, 25% less from Argentina
+- [Hotel Riu Palace Maspalomas](https://arbitrica.com/blog/hotel-riu-palace-maspalomas-lowest-price.html), Gran Canaria: around $250 a night, 27% less from Philippines
+- [Hotel Hacienda Na Xamena](https://arbitrica.com/blog/hotel-hacienda-na-xamena-lowest-price.html), Ibiza: around $800 a night, 26% less from Mexico
+- [Hotel Formentor, a Royal Hideaway Hotel](https://arbitrica.com/blog/hotel-formentor-a-royal-hideaway-hotel-lowest-price.html), Mallorca: around $700 a night, 25% less from Kenya
+- [Marqués de Riscal Hotel](https://arbitrica.com/blog/marques-de-riscal-hotel-lowest-price.html), Elciego: around $150 a night, 27% less from Panama
+- [Castle of Sigüenza](https://arbitrica.com/blog/castle-of-siguenza-lowest-price.html), Sigüenza: around $150 a night, 26% less from Paraguay
+- [Pazo of the Maceda Counts](https://arbitrica.com/blog/pazo-of-the-maceda-counts-lowest-price.html), Pontevedra: around $150 a night, 24% less from Nigeria
+- [Hotel María Cristina](https://arbitrica.com/blog/hotel-maria-cristina-lowest-price.html), San Sebastián: around $150 a night, 25% less from Tunisia
+- [Marbella Club Hotel](https://arbitrica.com/blog/marbella-club-hotel-lowest-price.html), Marbella: around $150 a night, 23% less from Australia
+- [Gran Hotel Montesol Ibiza](https://arbitrica.com/blog/gran-hotel-montesol-ibiza-lowest-price.html), Ibiza: around $150 a night, 23% less from Fiji
+- [Hotel Pez Espada](https://arbitrica.com/blog/hotel-pez-espada-lowest-price.html), Torremolinos: around $220 a night, 23% less from Chile
+- [Casa Alberola Alicante, Curio Collection by Hilton](https://arbitrica.com/blog/casa-alberola-alicante-curio-collection-by-hilton-lowest-price.html), Alicante: around $220 a night, 23% less from Kenya
+- [Hotel Occidental Bilbao](https://arbitrica.com/blog/hotel-occidental-bilbao-lowest-price.html), Bilbao: around $150 a night, 26% less from Papua New Guinea
+- [Santa Catalina, a Royal Hideaway Hotel](https://arbitrica.com/blog/santa-catalina-a-royal-hideaway-hotel-lowest-price.html), Las Palmas de Gran Canaria: around $150 a night, 24% less from Argentina
+- [Meliá Barcelona Sarrià Hotel](https://arbitrica.com/blog/melia-barcelona-sarria-hotel-lowest-price.html), Les Corts: around $150 a night, 26% less from Philippines
+- [Hotel Barceló Bilbao Nervión](https://arbitrica.com/blog/hotel-barcelo-bilbao-nervion-lowest-price.html), Castaños / Gazteleku: around $150 a night, 25% less from Lithuania
+- [Hilton Barcelona](https://arbitrica.com/blog/hilton-barcelona-lowest-price.html), Barcelona: around $220 a night, 15% less from Fiji
+- [Hotel Mencey](https://arbitrica.com/blog/hotel-mencey-lowest-price.html), Santa Cruz de Tenerife: around $150 a night, 23% less from Canada
+- [Hotel Tres Reyes](https://arbitrica.com/blog/hotel-tres-reyes-lowest-price.html), Pamplona: around $150 a night, 27% less from Honduras
+- [Hotel Meliá Bilbao](https://arbitrica.com/blog/hotel-melia-bilbao-lowest-price.html), Bilbao: around $150 a night, 26% less from Chile
+- [Gran Hotel Puente Colgante](https://arbitrica.com/blog/gran-hotel-puente-colgante-lowest-price.html), Portugalete: around $150 a night, 25% less from Fiji
+- [Hotel The Artist](https://arbitrica.com/blog/hotel-the-artist-lowest-price.html), Bilbao: around $150 a night, 13% less from Argentina
+- [Gran Hotel Almería](https://arbitrica.com/blog/gran-hotel-almeria-lowest-price.html): around $150 a night, 25% less from Bangladesh
+- [NYX Hotel Bilbao](https://arbitrica.com/blog/nyx-hotel-bilbao-lowest-price.html), Casco Viejo: around $150 a night, 27% less from Colombia
+- [Hotel Vincci Consulado de Bilbao](https://arbitrica.com/blog/hotel-vincci-consulado-de-bilbao-lowest-price.html), Biscay: around $150 a night, 21% less from Czechia
+- [Pikes Hotel](https://arbitrica.com/blog/pikes-hotel-lowest-price.html), Sant Antoni de Portmany: around $150 a night, 26% less from Hungary
+- [Hotel Silken Indautxu](https://arbitrica.com/blog/hotel-silken-indautxu-lowest-price.html), Bilbao: around $150 a night, 27% less from Panama
+- [Hotel Abba Euskalduna](https://arbitrica.com/blog/hotel-abba-euskalduna-lowest-price.html), Bilbao: around $150 a night, 25% less from Costa Rica
+- [Hotel Tayko Bilbao](https://arbitrica.com/blog/hotel-tayko-bilbao-lowest-price.html), Casco Viejo: around $150 a night, 27% less from Bolivia
+- [Hotel Hesperia Bilbao](https://arbitrica.com/blog/hotel-hesperia-bilbao-lowest-price.html), Bilbao: around $150 a night, 25% less from Philippines
+- [Hotel Pazo Los Escudos](https://arbitrica.com/blog/hotel-pazo-los-escudos-lowest-price.html), Alcabre, Vigo: around $150 a night, 18% less from Panama
+- [Hotel Ercilla](https://arbitrica.com/blog/hotel-ercilla-lowest-price.html), Bilbao: around $150 a night, 26% less from Guatemala
+- [Alhambra Palace Hotel](https://arbitrica.com/blog/alhambra-palace-hotel-lowest-price.html), Granada: around $480 a night, 25% less from Czechia
+- [Hotel Rías Bajas](https://arbitrica.com/blog/hotel-rias-bajas-lowest-price.html), Pontevedra: around $150 a night, 24% less from Morocco
+- [Ibiza Rocks Hotel](https://arbitrica.com/blog/ibiza-rocks-hotel-lowest-price.html), Sant Antoni de Portmany: around $150 a night, 24% less from Honduras
+- [Grand Hyatt Barcelona](https://arbitrica.com/blog/grand-hyatt-barcelona-lowest-price.html), Barcelona: around $220 a night, 24% less from New Zealand
+- [Hotel ILUNION San Mamés](https://arbitrica.com/blog/hotel-ilunion-san-mames-lowest-price.html), Basque Country: around $150 a night, 19% less from Costa Rica
+- [AC Hotel Gran Canaria](https://arbitrica.com/blog/ac-hotel-gran-canaria-lowest-price.html), Las Palmas de Gran Canaria: around $150 a night, 27% less from Australia
+- [Hotel de Londres y de Inglaterra](https://arbitrica.com/blog/hotel-de-londres-y-de-inglaterra-lowest-price.html), San Sebastián: around $220 a night, 26% less from Honduras
+- [Hilton Diagonal Mar Barcelona](https://arbitrica.com/blog/hilton-diagonal-mar-barcelona-lowest-price.html), Diagonal Mar i el Front Marítim del Poblenou: around $220 a night, 24% less from Hungary
+- [Parador de Cruz de Tejeda](https://arbitrica.com/blog/parador-de-cruz-de-tejeda-lowest-price.html), Tejeda: around $150 a night, 23% less from Thailand
+- [Parador de Alcalá de Henares](https://arbitrica.com/blog/parador-de-alcala-de-henares-lowest-price.html), Alcalá de Henares: around $150 a night, 27% less from Ecuador
+- [Palacio del Duque de Granada de Ega, Madrid](https://arbitrica.com/blog/palacio-del-duque-de-granada-de-ega-madrid-lowest-price.html), Madrid: around $150 a night, 26% less from Indonesia
+- [Parador de Las Cañadas del Teide](https://arbitrica.com/blog/parador-de-las-canadas-del-teide-lowest-price.html), La Orotava: around $150 a night, 27% less from Peru
+- [Hotel ILUNION Mérida Palace](https://arbitrica.com/blog/hotel-ilunion-merida-palace-lowest-price.html), Mérida: around $480 a night, 23% less from Vietnam
+- [AYA Seahotel - Adults Only](https://arbitrica.com/blog/aya-seahotel-adults-only-lowest-price.html), Palma: around $150 a night, 19% less from Australia
+- [Iberostar Waves Royal Andalus](https://arbitrica.com/blog/iberostar-waves-royal-andalus-lowest-price.html), Cádiz Province: around $150 a night, 25% less from Dominican Republic
+- [Eurostars Gran Hotel La Toja](https://arbitrica.com/blog/eurostars-gran-hotel-la-toja-lowest-price.html), Pontevedra Province: around $150 a night, 27% less from Fiji
+- [Allsun Hotel Esplendido](https://arbitrica.com/blog/allsun-hotel-esplendido-lowest-price.html), San Bartolomé de Tirajana: around $150 a night, 18% less from Ukraine
+- [Hotel Fariones](https://arbitrica.com/blog/hotel-fariones-lowest-price.html), Tías: around $150 a night, 22% less from Papua New Guinea
+- [Hotel Boston Zaragoza](https://arbitrica.com/blog/hotel-boston-zaragoza-lowest-price.html), Zaragoza: around $150 a night, 24% less from New Zealand
+- [Hotel Llevant](https://arbitrica.com/blog/hotel-llevant-lowest-price.html), Llafranc: around $150 a night, 23% less from Czechia
+- [Barceló Cabo de Gata](https://arbitrica.com/blog/barcelo-cabo-de-gata-lowest-price.html), Retamar y el Toyo: around $150 a night, 25% less from Tunisia
+- [Hotel ILUNION Málaga](https://arbitrica.com/blog/hotel-ilunion-malaga-lowest-price.html), Centro (District 1): around $150 a night, 27% less from Bolivia
+- [Gran Hotel Taoro](https://arbitrica.com/blog/gran-hotel-taoro-lowest-price.html), Puerto de la Cruz: around $150 a night, 26% less from Canada
+- [Hotel Hiberus](https://arbitrica.com/blog/hotel-hiberus-lowest-price.html), Zaragoza: around $150 a night, 24% less from Nigeria
+- [Hotel Rio Park](https://arbitrica.com/blog/hotel-rio-park-lowest-price.html), Benidorm: around $150 a night, 22% less from Tunisia
+- [Hotel Vincci Costa Golf](https://arbitrica.com/blog/hotel-vincci-costa-golf-lowest-price.html), Chiclana de la Frontera: around $150 a night, 22% less from Egypt
+- [Hotel Vincci Frontaura](https://arbitrica.com/blog/hotel-vincci-frontaura-lowest-price.html), Valladolid: around $150 a night, 26% less from Papua New Guinea

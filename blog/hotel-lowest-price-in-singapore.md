@@ -1,0 +1,41 @@
+# Lowest hotel prices in Singapore: 39 popular hotels
+
+- [Marina Bay Sands](https://arbitrica.com/blog/marina-bay-sands-lowest-price.html), Singapore: around $700 a night, 26% less from Czechia
+- [Raffles Hotel Singapore](https://arbitrica.com/blog/raffles-hotel-singapore-lowest-price.html), Singapore: around $1,100 a night, 24% less from Australia
+- [The Fullerton Hotel Singapore](https://arbitrica.com/blog/the-fullerton-hotel-singapore-lowest-price.html), Singapore: around $450 a night, 24% less from Sri Lanka
+- [Shangri-La Singapore](https://arbitrica.com/blog/shangri-la-singapore-lowest-price.html), Singapore: around $450 a night, 23% less from Poland
+- [Mandarin Oriental, Singapore](https://arbitrica.com/blog/mandarin-oriental-singapore-lowest-price.html), Singapore: around $450 a night, 19% less from Morocco
+- [Pan Pacific Singapore](https://arbitrica.com/blog/pan-pacific-singapore-lowest-price.html), Singapore: around $330 a night, 27% less from Canada
+- [Swissôtel The Stamford](https://arbitrica.com/blog/swissotel-the-stamford-lowest-price.html), Singapore: around $280 a night, 26% less from Paraguay
+- [Fairmont Singapore](https://arbitrica.com/blog/fairmont-singapore-lowest-price.html), Singapore: around $330 a night, 24% less from Peru
+- [Capella Singapore](https://arbitrica.com/blog/capella-singapore-lowest-price.html), Singapore: around $900 a night, 20% less from Fiji
+- [Shangri-La Rasa Sentosa, Singapore](https://arbitrica.com/blog/shangri-la-rasa-sentosa-singapore-lowest-price.html), Singapore: around $400 a night, 27% less from Tunisia
+- [Pan Pacific Orchard](https://arbitrica.com/blog/pan-pacific-orchard-lowest-price.html), Singapore: around $400 a night, 20% less from Poland
+- [Hilton Singapore Orchard](https://arbitrica.com/blog/hilton-singapore-orchard-lowest-price.html), Singapore: around $300 a night, 26% less from Nigeria
+- [Grand Hyatt Singapore](https://arbitrica.com/blog/grand-hyatt-singapore-lowest-price.html), Singapore: around $350 a night, 22% less from Vietnam
+- [The Ritz-Carlton, Millenia Singapore](https://arbitrica.com/blog/the-ritz-carlton-millenia-singapore-lowest-price.html), Singapore: around $500 a night, 23% less from Papua New Guinea
+- [Parkroyal Collection Pickering](https://arbitrica.com/blog/parkroyal-collection-pickering-lowest-price.html), Singapore: around $330 a night, 26% less from Tanzania
+- [Carlton Hotel Singapore](https://arbitrica.com/blog/carlton-hotel-singapore-lowest-price.html), Singapore: around $230 a night, 27% less from Hungary
+- [Andaz Singapore](https://arbitrica.com/blog/andaz-singapore-lowest-price.html), Singapore: around $350 a night, 22% less from Papua New Guinea
+- [JW Marriott Hotel Singapore South Beach](https://arbitrica.com/blog/jw-marriott-hotel-singapore-south-beach-lowest-price.html), Singapore: around $400 a night, 25% less from Philippines
+- [Hotel Boss](https://arbitrica.com/blog/hotel-boss-lowest-price.html), Singapore: around $120 a night, 23% less from Colombia
+- [Crowne Plaza Changi Airport](https://arbitrica.com/blog/crowne-plaza-changi-airport-lowest-price.html), Singapore: around $250 a night, 25% less from Tanzania
+- [The Fullerton Bay Hotel Singapore](https://arbitrica.com/blog/the-fullerton-bay-hotel-singapore-lowest-price.html), Singapore: around $600 a night, 24% less from Portugal
+- [Conrad Singapore Marina](https://arbitrica.com/blog/conrad-singapore-marina-lowest-price.html), Singapore: around $350 a night, 27% less from Tunisia
+- [Sofitel Singapore City Centre](https://arbitrica.com/blog/sofitel-singapore-city-centre-lowest-price.html), Singapore: around $300 a night, 19% less from Guatemala
+- [InterContinental Singapore](https://arbitrica.com/blog/intercontinental-singapore-lowest-price.html), Singapore: around $300 a night, 27% less from Hungary
+- [Hotel Fort Canning](https://arbitrica.com/blog/hotel-fort-canning-lowest-price.html), Singapore: around $250 a night, 25% less from Colombia
+- [Village Hotel Albert Court by Far East Hospitality](https://arbitrica.com/blog/village-hotel-albert-court-by-far-east-hospitality-lowest-price.html), Singapore: around $150 a night, 22% less from Bulgaria
+- [PARKROYAL on Beach Road](https://arbitrica.com/blog/parkroyal-on-beach-road-lowest-price.html), Singapore: around $200 a night, 24% less from Panama
+- [Sofitel Singapore Sentosa Resort & Spa](https://arbitrica.com/blog/sofitel-singapore-sentosa-resort-and-spa-lowest-price.html), Singapore: around $400 a night, 20% less from Sri Lanka
+- [Siloso Beach Resort](https://arbitrica.com/blog/siloso-beach-resort-lowest-price.html), Singapore: around $150 a night, 26% less from Bangladesh
+- [Hotel Indigo Singapore Katong](https://arbitrica.com/blog/hotel-indigo-singapore-katong-lowest-price.html), Singapore: around $200 a night, 24% less from Brazil
+- [Raffles Hotel](https://arbitrica.com/blog/raffles-hotel-lowest-price.html), Singapore: around $740 a night, 21% less from Poland
+- [Resorts World Sentosa](https://arbitrica.com/blog/resorts-world-sentosa-lowest-price.html), Singapore: around $340 a night, 27% less from Colombia
+- [Goodwood Park Hotel](https://arbitrica.com/blog/goodwood-park-hotel-lowest-price.html), Singapore: around $230 a night, 22% less from Poland
+- [voco Orchard Singapore](https://arbitrica.com/blog/voco-orchard-singapore-lowest-price.html), Singapore: around $230 a night, 26% less from Fiji
+- [The Scarlet Hotel](https://arbitrica.com/blog/the-scarlet-hotel-lowest-price.html), Singapore: around $230 a night, 24% less from Fiji
+- [Rendezvous Hotel Singapore](https://arbitrica.com/blog/rendezvous-hotel-singapore-lowest-price.html), Singapore: around $230 a night, 27% less from Bolivia
+- [Ibis Singapore on Bencoolen](https://arbitrica.com/blog/ibis-singapore-on-bencoolen-lowest-price.html), Singapore: around $140 a night, 25% less from Peru
+- [Studio M Hotel](https://arbitrica.com/blog/studio-m-hotel-lowest-price.html), Singapore: around $230 a night, 24% less from Bolivia
+- [Sheraton Towers Singapore](https://arbitrica.com/blog/sheraton-towers-singapore-lowest-price.html), Singapore: around $340 a night, 26% less from Tanzania

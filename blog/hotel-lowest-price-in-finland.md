@@ -1,0 +1,32 @@
+# Lowest hotel prices in Finland: 30 popular hotels
+
+- [Hotel Kämp](https://arbitrica.com/blog/hotel-kamp-lowest-price.html), Helsinki: around $180 a night, 22% less from Bangladesh
+- [Hotel Torni](https://arbitrica.com/blog/hotel-torni-lowest-price.html), Helsinki: around $180 a night, 26% less from Sri Lanka
+- [Hotel Torni Tampere](https://arbitrica.com/blog/hotel-torni-tampere-lowest-price.html), Tampere: around $120 a night, 26% less from Brazil
+- [Hotel Ilves](https://arbitrica.com/blog/hotel-ilves-lowest-price.html), Tampere: around $120 a night, 25% less from Serbia
+- [Imatran Valtionhotelli](https://arbitrica.com/blog/imatran-valtionhotelli-lowest-price.html), Imatra: around $120 a night, 27% less from Costa Rica
+- [Hotel Tammer](https://arbitrica.com/blog/hotel-tammer-lowest-price.html), Tampere: around $120 a night, 20% less from Tunisia
+- [Spa Hotel Eden](https://arbitrica.com/blog/spa-hotel-eden-lowest-price.html), Oulu: around $180 a night, 24% less from Brazil
+- [Hotel Korpilampi](https://arbitrica.com/blog/hotel-korpilampi-lowest-price.html), Espoo: around $120 a night, 26% less from Nigeria
+- [Hilton Helsinki Kalastajatorppa](https://arbitrica.com/blog/hilton-helsinki-kalastajatorppa-lowest-price.html), Helsinki: around $180 a night, 25% less from Mexico
+- [Hotel Pallas](https://arbitrica.com/blog/hotel-pallas-lowest-price.html), Muonio: around $120 a night, 22% less from Romania
+- [Hotel Punkaharju](https://arbitrica.com/blog/hotel-punkaharju-lowest-price.html), Savonlinna: around $120 a night, 17% less from Peru
+- [Hotel Helka](https://arbitrica.com/blog/hotel-helka-lowest-price.html), Helsinki: around $120 a night, 25% less from Romania
+- [Hotel Aulanko](https://arbitrica.com/blog/hotel-aulanko-lowest-price.html), Hämeenlinna: around $120 a night, 21% less from Malaysia
+- [Original Sokos Hotel Presidentti](https://arbitrica.com/blog/original-sokos-hotel-presidentti-lowest-price.html), Helsinki: around $120 a night, 25% less from Nigeria
+- [Hotel Pohjanhovi](https://arbitrica.com/blog/hotel-pohjanhovi-lowest-price.html), Rovaniemi: around $120 a night, 22% less from Tanzania
+- [Haikko Manor](https://arbitrica.com/blog/haikko-manor-lowest-price.html), Porvoo: around $120 a night, 27% less from Bangladesh
+- [Hotel Arina](https://arbitrica.com/blog/hotel-arina-lowest-price.html), Oulu: around $120 a night, 21% less from Paraguay
+- [Spa Hotel Rauhalahti](https://arbitrica.com/blog/spa-hotel-rauhalahti-lowest-price.html), Kuopio: around $180 a night, 27% less from Dominican Republic
+- [Sokos Hotel Vantaa](https://arbitrica.com/blog/sokos-hotel-vantaa-lowest-price.html), Vantaa: around $120 a night, 21% less from Canada
+- [Sport & Spa Hotel Vesileppis](https://arbitrica.com/blog/sport-spa-hotel-vesileppis-lowest-price.html), Leppävirta: around $180 a night, 19% less from Ukraine
+- [Hotel Arthur](https://arbitrica.com/blog/hotel-arthur-lowest-price.html), Helsinki: around $120 a night, 24% less from Brazil
+- [Solo Sokos Hotel Pier 4](https://arbitrica.com/blog/solo-sokos-hotel-pier-4-lowest-price.html), Helsinki: around $120 a night, 27% less from Bangladesh
+- [Hotel Mesikämmen](https://arbitrica.com/blog/hotel-mesikammen-lowest-price.html), Ähtäri: around $120 a night, 25% less from Guatemala
+- [Gustavelund](https://arbitrica.com/blog/gustavelund-lowest-price.html), Tuusula: around $120 a night, 25% less from Argentina
+- [Scandic Patria](https://arbitrica.com/blog/scandic-patria-lowest-price.html), Lappeenranta: around $120 a night, 27% less from Egypt
+- [Holiday Club Saimaa](https://arbitrica.com/blog/holiday-club-saimaa-lowest-price.html), Lappeenranta: around $120 a night, 27% less from Ukraine
+- [Hotel Kultahovi](https://arbitrica.com/blog/hotel-kultahovi-lowest-price.html), Inari: around $120 a night, 27% less from Ecuador
+- [Hilton Helsinki Strand](https://arbitrica.com/blog/hilton-helsinki-strand-lowest-price.html), Helsinki: around $180 a night, 27% less from Colombia
+- [Hotel Kalevala](https://arbitrica.com/blog/hotel-kalevala-lowest-price.html), Kuhmo: around $120 a night, 21% less from Nigeria
+- [Santa's Hotel Santa Claus](https://arbitrica.com/blog/santa-s-hotel-santa-claus-lowest-price.html), Rovaniemi: around $120 a night, 27% less from South Africa

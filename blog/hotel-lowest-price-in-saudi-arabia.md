@@ -1,0 +1,32 @@
+# Lowest hotel prices in Saudi Arabia: 30 popular hotels
+
+- [Raffles Makkah Palace](https://arbitrica.com/blog/raffles-makkah-palace-lowest-price.html), Makkah: around $500 a night, 22% less from Romania
+- [Fairmont Makkah Clock Royal Tower](https://arbitrica.com/blog/fairmont-makkah-clock-royal-tower-lowest-price.html), Makkah: around $450 a night, 27% less from Colombia
+- [Swissôtel Makkah](https://arbitrica.com/blog/swissotel-makkah-lowest-price.html), Makkah: around $300 a night, 25% less from Chile
+- [Pullman ZamZam Makkah](https://arbitrica.com/blog/pullman-zamzam-makkah-lowest-price.html), Makkah: around $250 a night, 26% less from Guatemala
+- [Hilton Suites Makkah](https://arbitrica.com/blog/hilton-suites-makkah-lowest-price.html), Makkah: around $300 a night, 27% less from Colombia
+- [Conrad Makkah](https://arbitrica.com/blog/conrad-makkah-lowest-price.html), Makkah: around $300 a night, 23% less from Morocco
+- [Jabal Omar Hyatt Regency Makkah](https://arbitrica.com/blog/jabal-omar-hyatt-regency-makkah-lowest-price.html), Makkah: around $280 a night, 25% less from Papua New Guinea
+- [The Oberoi Madinah](https://arbitrica.com/blog/the-oberoi-madinah-lowest-price.html), Madinah: around $400 a night, 21% less from Indonesia
+- [Anwar Al Madinah Mövenpick Hotel](https://arbitrica.com/blog/anwar-al-madinah-movenpick-hotel-lowest-price.html), Madinah: around $220 a night, 24% less from Canada
+- [Pullman Zamzam Madina](https://arbitrica.com/blog/pullman-zamzam-madina-lowest-price.html), Madinah: around $200 a night, 19% less from Nigeria
+- [Four Seasons Hotel Riyadh at Kingdom Centre](https://arbitrica.com/blog/four-seasons-hotel-riyadh-at-kingdom-centre-lowest-price.html), Riyadh: around $500 a night, 25% less from Peru
+- [The Ritz-Carlton, Riyadh](https://arbitrica.com/blog/the-ritz-carlton-riyadh-lowest-price.html), Riyadh: around $550 a night, 26% less from Colombia
+- [Hilton Riyadh Hotel & Residences](https://arbitrica.com/blog/hilton-riyadh-hotel-and-residences-lowest-price.html), Riyadh: around $250 a night, 27% less from Guatemala
+- [Fairmont Riyadh](https://arbitrica.com/blog/fairmont-riyadh-lowest-price.html), Riyadh: around $250 a night, 24% less from Dominican Republic
+- [JW Marriott Hotel Riyadh](https://arbitrica.com/blog/jw-marriott-hotel-riyadh-lowest-price.html), Riyadh: around $350 a night, 23% less from Lithuania
+- [Mandarin Oriental Al Faisaliah, Riyadh](https://arbitrica.com/blog/mandarin-oriental-al-faisaliah-riyadh-lowest-price.html), Riyadh: around $400 a night, 24% less from Dominican Republic
+- [Rosewood Jeddah](https://arbitrica.com/blog/rosewood-jeddah-lowest-price.html), Jeddah: around $300 a night, 25% less from Portugal
+- [Park Hyatt Jeddah - Marina, Club and Spa](https://arbitrica.com/blog/park-hyatt-jeddah-marina-club-and-spa-lowest-price.html), Jeddah: around $450 a night, 26% less from Costa Rica
+- [Habitas AlUla](https://arbitrica.com/blog/habitas-alula-lowest-price.html), AlUla: around $900 a night, 27% less from Bulgaria
+- [Banyan Tree AlUla](https://arbitrica.com/blog/banyan-tree-alula-lowest-price.html), AlUla: around $1,300 a night, 25% less from Fiji
+- [Swissôtel Al Maqam Makkah](https://arbitrica.com/blog/swissotel-al-maqam-makkah-lowest-price.html), Makkah: around $250 a night, 27% less from Papua New Guinea
+- [Le Méridien Towers Makkah](https://arbitrica.com/blog/le-meridien-towers-makkah-lowest-price.html), Makkah: around $200 a night, 27% less from Ecuador
+- [Address Jabal Omar Makkah](https://arbitrica.com/blog/address-jabal-omar-makkah-lowest-price.html), Makkah: around $330 a night, 24% less from Lithuania
+- [Dar Al Taqwa Hotel](https://arbitrica.com/blog/dar-al-taqwa-hotel-lowest-price.html), Madinah: around $300 a night, 23% less from Vietnam
+- [Crowne Plaza Madinah](https://arbitrica.com/blog/crowne-plaza-madinah-lowest-price.html), Madinah: around $180 a night, 27% less from Peru
+- [Narcissus Hotel and Residence Riyadh](https://arbitrica.com/blog/narcissus-hotel-and-residence-riyadh-lowest-price.html), Riyadh: around $250 a night, 26% less from Ghana
+- [Crowne Plaza Riyadh RDC Hotel & Convention](https://arbitrica.com/blog/crowne-plaza-riyadh-rdc-hotel-and-convention-lowest-price.html), Riyadh: around $180 a night, 16% less from Fiji
+- [Waldorf Astoria Jeddah - Qasr Al Sharq](https://arbitrica.com/blog/waldorf-astoria-jeddah-qasr-al-sharq-lowest-price.html), Jeddah: around $450 a night, 24% less from Vietnam
+- [The Ritz-Carlton, Jeddah](https://arbitrica.com/blog/the-ritz-carlton-jeddah-lowest-price.html), Jeddah: around $400 a night, 26% less from Vietnam
+- [Six Senses Southern Dunes, The Red Sea](https://arbitrica.com/blog/six-senses-southern-dunes-the-red-sea-lowest-price.html), Red Sea: around $1,500 a night, 25% less from Egypt

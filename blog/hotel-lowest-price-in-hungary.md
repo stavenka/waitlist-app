@@ -1,0 +1,36 @@
+# Lowest hotel prices in Hungary: 34 popular hotels
+
+- [Four Seasons Hotel Gresham Palace Budapest](https://arbitrica.com/blog/four-seasons-hotel-gresham-palace-budapest-lowest-price.html), Budapest: around $700 a night, 21% less from Canada
+- [Corinthia Hotel Budapest](https://arbitrica.com/blog/corinthia-hotel-budapest-lowest-price.html), Budapest: around $300 a night, 25% less from Ghana
+- [Hilton Budapest](https://arbitrica.com/blog/hilton-budapest-lowest-price.html), Budapest: around $220 a night, 27% less from New Zealand
+- [InterContinental Budapest](https://arbitrica.com/blog/intercontinental-budapest-lowest-price.html), Budapest: around $220 a night, 27% less from Ukraine
+- [Kempinski Hotel Corvinus Budapest](https://arbitrica.com/blog/kempinski-hotel-corvinus-budapest-lowest-price.html), Budapest: around $300 a night, 22% less from Panama
+- [Hotel Clark Budapest](https://arbitrica.com/blog/hotel-clark-budapest-lowest-price.html), Budapest: around $250 a night, 27% less from Honduras
+- [Aria Hotel Budapest](https://arbitrica.com/blog/aria-hotel-budapest-lowest-price.html), Budapest: around $400 a night, 20% less from Malaysia
+- [Hotel Moments Budapest](https://arbitrica.com/blog/hotel-moments-budapest-lowest-price.html), Budapest: around $180 a night, 21% less from Nigeria
+- [Prestige Hotel Budapest](https://arbitrica.com/blog/prestige-hotel-budapest-lowest-price.html), Budapest: around $200 a night, 24% less from Ecuador
+- [Budapest Marriott Hotel](https://arbitrica.com/blog/budapest-marriott-hotel-lowest-price.html), Budapest: around $230 a night, 24% less from Tunisia
+- [Anantara New York Palace Budapest](https://arbitrica.com/blog/anantara-new-york-palace-budapest-lowest-price.html), Budapest: around $300 a night, 24% less from Tunisia
+- [Hotel Rum Budapest](https://arbitrica.com/blog/hotel-rum-budapest-lowest-price.html), Budapest: around $150 a night, 27% less from Honduras
+- [Novotel Budapest Danube](https://arbitrica.com/blog/novotel-budapest-danube-lowest-price.html), Budapest: around $130 a night, 23% less from Ukraine
+- [Hilton Budapest City](https://arbitrica.com/blog/hilton-budapest-city-lowest-price.html), Budapest: around $150 a night, 27% less from Lithuania
+- [Párisi Udvar Hotel Budapest](https://arbitrica.com/blog/parisi-udvar-hotel-budapest-lowest-price.html), Budapest: around $300 a night, 25% less from Bolivia
+- [The Ritz-Carlton, Budapest](https://arbitrica.com/blog/the-ritz-carlton-budapest-lowest-price.html), Budapest: around $450 a night, 27% less from Czechia
+- [Matild Palace, a Luxury Collection Hotel, Budapest](https://arbitrica.com/blog/matild-palace-a-luxury-collection-hotel-budapest-lowest-price.html), Budapest: around $450 a night, 24% less from Peru
+- [Hotel Palazzo Zichy](https://arbitrica.com/blog/hotel-palazzo-zichy-lowest-price.html), Budapest: around $160 a night, 24% less from Panama
+- [Ensana Thermal Margaret Island](https://arbitrica.com/blog/ensana-thermal-margaret-island-lowest-price.html), Budapest: around $180 a night, 27% less from Colombia
+- [Hotel Azúr Premium](https://arbitrica.com/blog/hotel-azur-premium-lowest-price.html), Siófok: around $180 a night, 26% less from Chile
+- [Danubius Hotel Helia](https://arbitrica.com/blog/danubius-hotel-helia-lowest-price.html), Budapest: around $150 a night, 22% less from Lithuania
+- [Mercure Budapest Korona](https://arbitrica.com/blog/mercure-budapest-korona-lowest-price.html), Budapest: around $110 a night, 20% less from Ghana
+- [Hotel President Budapest](https://arbitrica.com/blog/hotel-president-budapest-lowest-price.html), Budapest: around $130 a night, 27% less from Ghana
+- [Continental Hotel Budapest](https://arbitrica.com/blog/continental-hotel-budapest-lowest-price.html), Budapest: around $150 a night, 15% less from India
+- [Mamaison Hotel Andrassy Budapest](https://arbitrica.com/blog/mamaison-hotel-andrassy-budapest-lowest-price.html), Budapest: around $180 a night, 26% less from Poland
+- [Iberostar Grand Budapest](https://arbitrica.com/blog/iberostar-grand-budapest-lowest-price.html), Budapest: around $200 a night, 26% less from Canada
+- [Hotel Nemzeti Budapest - MGallery](https://arbitrica.com/blog/hotel-nemzeti-budapest-mgallery-lowest-price.html), Budapest: around $130 a night, 25% less from Vietnam
+- [Novotel Budapest City](https://arbitrica.com/blog/novotel-budapest-city-lowest-price.html), Budapest: around $120 a night, 27% less from Paraguay
+- [Ensana Thermal Hévíz](https://arbitrica.com/blog/ensana-thermal-heviz-lowest-price.html), Hévíz: around $150 a night, 22% less from Papua New Guinea
+- [Hotel Eger & Park](https://arbitrica.com/blog/hotel-eger-and-park-lowest-price.html), Eger: around $100 a night, 27% less from Egypt
+- [Hotel Gellért](https://arbitrica.com/blog/hotel-gellert-lowest-price.html), Budapest: around $180 a night, 26% less from Panama
+- [Grand Hotel Aranybika](https://arbitrica.com/blog/grand-hotel-aranybika-lowest-price.html), Debrecen: around $180 a night, 25% less from Poland
+- [Hotel Annabella](https://arbitrica.com/blog/hotel-annabella-lowest-price.html), Balatonfüred: around $120 a night, 24% less from Sri Lanka
+- [Round Hotel](https://arbitrica.com/blog/round-hotel-lowest-price.html), Budapest: around $120 a night, 17% less from Malaysia

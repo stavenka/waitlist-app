@@ -1,0 +1,160 @@
+# Lowest hotel prices in Germany: 158 popular hotels
+
+- [Hotel Adlon Kempinski Berlin](https://arbitrica.com/blog/hotel-adlon-kempinski-berlin-lowest-price.html), Berlin: around $520 a night, 26% less from Honduras
+- [Park Inn by Radisson Berlin Alexanderplatz](https://arbitrica.com/blog/park-inn-by-radisson-berlin-alexanderplatz-lowest-price.html), Berlin: around $140 a night, 21% less from Nigeria
+- [Estrel Berlin](https://arbitrica.com/blog/estrel-berlin-lowest-price.html), Berlin: around $150 a night, 24% less from Panama
+- [Hilton Berlin](https://arbitrica.com/blog/hilton-berlin-lowest-price.html), Berlin: around $210 a night, 18% less from Bulgaria
+- [Hotel Bayerischer Hof](https://arbitrica.com/blog/hotel-bayerischer-hof-lowest-price.html), Munich: around $520 a night, 21% less from Kazakhstan
+- [Hotel Vier Jahreszeiten Kempinski München](https://arbitrica.com/blog/hotel-vier-jahreszeiten-kempinski-munchen-lowest-price.html), Munich: around $560 a night, 24% less from Honduras
+- [Steigenberger Icon Frankfurter Hof](https://arbitrica.com/blog/steigenberger-icon-frankfurter-hof-lowest-price.html), Frankfurt: around $330 a night, 25% less from Australia
+- [Hotel Atlantic Hamburg](https://arbitrica.com/blog/hotel-atlantic-hamburg-lowest-price.html), Hamburg: around $300 a night, 27% less from Portugal
+- [Fairmont Hotel Vier Jahreszeiten](https://arbitrica.com/blog/fairmont-hotel-vier-jahreszeiten-lowest-price.html), Hamburg: around $560 a night, 23% less from Portugal
+- [Hyatt Regency Köln](https://arbitrica.com/blog/hyatt-regency-koln-lowest-price.html), Cologne: around $240 a night, 26% less from Dominican Republic
+- [Hotel de Rome](https://arbitrica.com/blog/hotel-de-rome-lowest-price.html), Berlin: around $480 a night, 24% less from Bulgaria
+- [The Westin Grand Berlin](https://arbitrica.com/blog/the-westin-grand-berlin-lowest-price.html), Berlin: around $260 a night, 19% less from South Africa
+- [Motel One Berlin-Alexanderplatz](https://arbitrica.com/blog/motel-one-berlin-alexanderplatz-lowest-price.html), Berlin: around $120 a night, 27% less from Portugal
+- [Mandarin Oriental, Munich](https://arbitrica.com/blog/mandarin-oriental-munich-lowest-price.html), Munich: around $900 a night, 24% less from Ghana
+- [Sofitel Munich Bayerpost](https://arbitrica.com/blog/sofitel-munich-bayerpost-lowest-price.html), Munich: around $330 a night, 21% less from India
+- [Hilton Munich Park](https://arbitrica.com/blog/hilton-munich-park-lowest-price.html), Munich: around $240 a night, 23% less from New Zealand
+- [The Fontenay](https://arbitrica.com/blog/the-fontenay-lowest-price.html), Hamburg: around $480 a night, 22% less from India
+- [Steigenberger Hotel Hamburg](https://arbitrica.com/blog/steigenberger-hotel-hamburg-lowest-price.html), Hamburg: around $220 a night, 25% less from Nigeria
+- [Excelsior Hotel Ernst](https://arbitrica.com/blog/excelsior-hotel-ernst-lowest-price.html), Cologne: around $330 a night, 21% less from Tanzania
+- [Breidenbacher Hof](https://arbitrica.com/blog/breidenbacher-hof-lowest-price.html), Düsseldorf: around $480 a night, 26% less from Chile
+- [Waldorf Astoria Berlin](https://arbitrica.com/blog/waldorf-astoria-berlin-lowest-price.html), Berlin: around $400 a night, 21% less from New Zealand
+- [Hotel Zoo Berlin](https://arbitrica.com/blog/hotel-zoo-berlin-lowest-price.html), Berlin: around $250 a night, 27% less from Ecuador
+- [Radisson Collection Hotel, Berlin](https://arbitrica.com/blog/radisson-collection-hotel-berlin-lowest-price.html), Berlin: around $250 a night, 17% less from Guatemala
+- [The Charles Hotel](https://arbitrica.com/blog/the-charles-hotel-lowest-price.html), Munich: around $500 a night, 24% less from Lithuania
+- [Hotel Königshof](https://arbitrica.com/blog/hotel-konigshof-lowest-price.html), Munich: around $500 a night, 23% less from Pakistan
+- [Hilton Frankfurt City Centre](https://arbitrica.com/blog/hilton-frankfurt-city-centre-lowest-price.html), Frankfurt: around $230 a night, 20% less from Egypt
+- [Kempinski Hotel Berchtesgaden](https://arbitrica.com/blog/kempinski-hotel-berchtesgaden-lowest-price.html), Berchtesgaden: around $400 a night, 25% less from India
+- [Brenners Park-Hotel & Spa](https://arbitrica.com/blog/brenners-park-hotel-and-spa-lowest-price.html), Baden-Baden: around $700 a night, 25% less from Hungary
+- [Hotel Taschenbergpalais Kempinski](https://arbitrica.com/blog/hotel-taschenbergpalais-kempinski-lowest-price.html), Dresden: around $250 a night, 21% less from Panama
+- [Europa-Park Hotel Colosseo](https://arbitrica.com/blog/europa-park-hotel-colosseo-lowest-price.html), Rust: around $300 a night, 27% less from Fiji
+- [Elbphilharmonie](https://arbitrica.com/blog/elbphilharmonie-lowest-price.html), Hamburg: around $210 a night, 26% less from Chile
+- [Schloss Elmau](https://arbitrica.com/blog/schloss-elmau-lowest-price.html), Krün: around $210 a night, 27% less from Paraguay
+- [Schlosshotel Kronberg](https://arbitrica.com/blog/schlosshotel-kronberg-lowest-price.html), Frankfurt: around $210 a night, 16% less from Honduras
+- [Schloss Bensberg](https://arbitrica.com/blog/schloss-bensberg-lowest-price.html), Cologne: around $210 a night, 22% less from Peru
+- [Radisson Blu Hotel Hamburg](https://arbitrica.com/blog/radisson-blu-hotel-hamburg-lowest-price.html), Hamburg: around $210 a night, 27% less from Bolivia
+- [Hotel Nassauer Hof](https://arbitrica.com/blog/hotel-nassauer-hof-lowest-price.html), Mitte: around $140 a night, 27% less from India
+- [Hotel The Westin Leipzig](https://arbitrica.com/blog/hotel-the-westin-leipzig-lowest-price.html), Leipzig: around $210 a night, 22% less from Tanzania
+- [Hotel Neptun](https://arbitrica.com/blog/hotel-neptun-lowest-price.html), Warnemünde: around $140 a night, 25% less from Argentina
+- [Atlantic Hotel Sail City](https://arbitrica.com/blog/atlantic-hotel-sail-city-lowest-price.html), Mitte: around $140 a night, 27% less from Fiji
+- [Staffelter Hof](https://arbitrica.com/blog/staffelter-hof-lowest-price.html): around $140 a night, 26% less from Argentina
+- [Hotel Berlin, Berlin](https://arbitrica.com/blog/hotel-berlin-berlin-lowest-price.html), Berlin: around $140 a night, 20% less from Nigeria
+- [Estrel Hotel](https://arbitrica.com/blog/estrel-hotel-lowest-price.html), Berlin: around $140 a night, 26% less from Canada
+- [Colombi Hotel](https://arbitrica.com/blog/colombi-hotel-lowest-price.html), Freiburg im Breisgau: around $140 a night, 23% less from Brazil
+- [Reichshof Hamburg, Curio Collection by Hilton](https://arbitrica.com/blog/reichshof-hamburg-curio-collection-by-hilton-lowest-price.html), Hamburg: around $210 a night, 22% less from Croatia
+- [Villa Rothschild](https://arbitrica.com/blog/villa-rothschild-lowest-price.html), Frankfurt: around $140 a night, 27% less from Serbia
+- [Arabella Hochhaus](https://arbitrica.com/blog/arabella-hochhaus-lowest-price.html), Munich: around $140 a night, 24% less from Chile
+- [The Pilgrim House](https://arbitrica.com/blog/the-pilgrim-house-lowest-price.html), Soest: around $140 a night, 24% less from Croatia
+- [Hilton Munich Airport](https://arbitrica.com/blog/hilton-munich-airport-lowest-price.html), Oberding: around $210 a night, 23% less from Czechia
+- [Hotel Hafen Flensburg](https://arbitrica.com/blog/hotel-hafen-flensburg-lowest-price.html), Flensburg: around $140 a night, 21% less from Malaysia
+- [Kempinski Hotel Falkenstein](https://arbitrica.com/blog/kempinski-hotel-falkenstein-lowest-price.html), Frankfurt: around $450 a night, 19% less from Romania
+- [Grand Hotel Heiligendamm](https://arbitrica.com/blog/grand-hotel-heiligendamm-lowest-price.html), Bad Doberan: around $210 a night, 27% less from Bolivia
+- [Dorint Kurfürstendamm Berlin](https://arbitrica.com/blog/dorint-kurfurstendamm-berlin-lowest-price.html), Berlin: around $140 a night, 24% less from Guatemala
+- [Congress Hotel Chemnitz](https://arbitrica.com/blog/congress-hotel-chemnitz-lowest-price.html), Zentrum: around $140 a night, 27% less from Guatemala
+- [Hotel Petersberg](https://arbitrica.com/blog/hotel-petersberg-lowest-price.html), Königswinter: around $140 a night, 14% less from Canada
+- [Hotel Bellevue, Dresden](https://arbitrica.com/blog/hotel-bellevue-dresden-lowest-price.html), Dresden: around $140 a night, 27% less from Sri Lanka
+- [Parkhotel Adler](https://arbitrica.com/blog/parkhotel-adler-lowest-price.html), Hinterzarten: around $140 a night, 23% less from Ecuador
+- [Grand Hotel Russischer Hof](https://arbitrica.com/blog/grand-hotel-russischer-hof-lowest-price.html), Weimar: around $210 a night, 25% less from Peru
+- [PLAZA Premium Timmendorfer Strand](https://arbitrica.com/blog/plaza-premium-timmendorfer-strand-lowest-price.html), Timmendorfer Strand: around $140 a night, 24% less from Thailand
+- [Geisel Privathotels](https://arbitrica.com/blog/geisel-privathotels-lowest-price.html), Munich: around $140 a night, 21% less from Philippines
+- [Hotel Traube Tonbach](https://arbitrica.com/blog/hotel-traube-tonbach-lowest-price.html), Baiersbronn: around $140 a night, 26% less from Morocco
+- [Propeller Island City Lodge](https://arbitrica.com/blog/propeller-island-city-lodge-lowest-price.html), Berlin: around $140 a night, 26% less from South Africa
+- [Nhow Berlin](https://arbitrica.com/blog/nhow-berlin-lowest-price.html), Berlin: around $140 a night, 21% less from Philippines
+- [Sofitel Frankfurt Opera](https://arbitrica.com/blog/sofitel-frankfurt-opera-lowest-price.html), Frankfurt: around $210 a night, 24% less from South Africa
+- [Villa Adlon](https://arbitrica.com/blog/villa-adlon-lowest-price.html), Potsdam: around $140 a night, 24% less from Kenya
+- [Schlossgut Groß Schwansee](https://arbitrica.com/blog/schlossgut-gro-schwansee-lowest-price.html), Kalkhorst: around $140 a night, 24% less from Guatemala
+- [Essener Hof](https://arbitrica.com/blog/essener-hof-lowest-price.html), Essen: around $140 a night, 25% less from Czechia
+- [Hilton Dresden](https://arbitrica.com/blog/hilton-dresden-lowest-price.html), Dresden: around $210 a night, 26% less from Papua New Guinea
+- [Hotel Louis C. Jacob](https://arbitrica.com/blog/hotel-louis-c-jacob-lowest-price.html), Hamburg: around $140 a night, 22% less from India
+- [Hubertusstock hunting lodge](https://arbitrica.com/blog/hubertusstock-hunting-lodge-lowest-price.html), Joachimsthal: around $140 a night, 24% less from Tunisia
+- [Hotel Zum Bär](https://arbitrica.com/blog/hotel-zum-bar-lowest-price.html), Quedlinburg: around $140 a night, 23% less from Dominican Republic
+- [Kastens Hotel Luisenhof](https://arbitrica.com/blog/kastens-hotel-luisenhof-lowest-price.html), Mitte: around $140 a night, 17% less from Vietnam
+- [Empire Riverside Hotel](https://arbitrica.com/blog/empire-riverside-hotel-lowest-price.html), Hamburg: around $140 a night, 25% less from Costa Rica
+- [The Regent](https://arbitrica.com/blog/the-regent-lowest-price.html), Berlin: around $450 a night, 24% less from India
+- [The Ritz-Carlton Wolfsburg](https://arbitrica.com/blog/the-ritz-carlton-wolfsburg-lowest-price.html), Wolfsburg: around $450 a night, 27% less from Mexico
+- [Hotel Seewarte](https://arbitrica.com/blog/hotel-seewarte-lowest-price.html), Flensburg: around $140 a night, 25% less from Dominican Republic
+- [Hilton Frankfurt Airport](https://arbitrica.com/blog/hilton-frankfurt-airport-lowest-price.html), Frankfurt: around $210 a night, 22% less from Bulgaria
+- [Hotel Maximilian's](https://arbitrica.com/blog/hotel-maximilian-s-lowest-price.html), Augsburg: around $140 a night, 25% less from Dominican Republic
+- [Bülow Palais](https://arbitrica.com/blog/bulow-palais-lowest-price.html), Dresden: around $140 a night, 27% less from Romania
+- [Hotel Halm](https://arbitrica.com/blog/hotel-halm-lowest-price.html), Constance: around $140 a night, 26% less from Kenya
+- [Hotel Ratswaage](https://arbitrica.com/blog/hotel-ratswaage-lowest-price.html), Magdeburg: around $140 a night, 26% less from Ecuador
+- [Hotel Orania Berlin](https://arbitrica.com/blog/hotel-orania-berlin-lowest-price.html), Berlin: around $140 a night, 21% less from Kenya
+- [Badhotel Sternhagen](https://arbitrica.com/blog/badhotel-sternhagen-lowest-price.html), Cuxhaven: around $140 a night, 21% less from Tanzania
+- [Galerie Hotel Leipziger Hof](https://arbitrica.com/blog/galerie-hotel-leipziger-hof-lowest-price.html), Leipzig: around $140 a night, 27% less from Panama
+- [Hotel Fürstenhof](https://arbitrica.com/blog/hotel-furstenhof-lowest-price.html), Leipzig: around $140 a night, 24% less from Papua New Guinea
+- [Hotel Pullman Dresden Newa](https://arbitrica.com/blog/hotel-pullman-dresden-newa-lowest-price.html), Dresden: around $210 a night, 23% less from Dominican Republic
+- [Hotel Schwarzer Adler](https://arbitrica.com/blog/hotel-schwarzer-adler-lowest-price.html), Stendal: around $140 a night, 25% less from Thailand
+- [Hotel Mercure, Potsdam](https://arbitrica.com/blog/hotel-mercure-potsdam-lowest-price.html), Potsdam: around $140 a night, 27% less from Dominican Republic
+- [Edelweiss Lodge and Resort](https://arbitrica.com/blog/edelweiss-lodge-and-resort-lowest-price.html), Garmisch-Partenkirchen: around $210 a night, 27% less from Morocco
+- [Schlosshotel Blankenburg](https://arbitrica.com/blog/schlosshotel-blankenburg-lowest-price.html), Blankenburg: around $140 a night, 27% less from Honduras
+- [Hotel Bareiss](https://arbitrica.com/blog/hotel-bareiss-lowest-price.html), Baiersbronn: around $140 a night, 21% less from Guatemala
+- [Maritim Hotel Bonn](https://arbitrica.com/blog/maritim-hotel-bonn-lowest-price.html), Bad Godesberg: around $140 a night, 26% less from Guatemala
+- [Hotel Victoria Luise](https://arbitrica.com/blog/hotel-victoria-luise-lowest-price.html), Blankenburg: around $140 a night, 19% less from Romania
+- [Congress Hotel am Stadtpark](https://arbitrica.com/blog/congress-hotel-am-stadtpark-lowest-price.html), Mitte: around $140 a night, 24% less from Ghana
+- [Hotel Bären](https://arbitrica.com/blog/hotel-baren-lowest-price.html), Titisee-Neustadt: around $140 a night, 16% less from Kazakhstan
+- [Hyatt Regency Dusseldorf](https://arbitrica.com/blog/hyatt-regency-dusseldorf-lowest-price.html), Düsseldorf: around $210 a night, 26% less from Mexico
+- [Waldhotel Rheinbach](https://arbitrica.com/blog/waldhotel-rheinbach-lowest-price.html), Rheinbach: around $140 a night, 25% less from South Africa
+- [Holiday Inn Hotel Hamburg](https://arbitrica.com/blog/holiday-inn-hotel-hamburg-lowest-price.html), Hamburg: around $140 a night, 22% less from Papua New Guinea
+- [Hotel Am Alten Strom](https://arbitrica.com/blog/hotel-am-alten-strom-lowest-price.html), Warnemünde: around $140 a night, 21% less from Ecuador
+- [The Ritz-Carlton Berlin](https://arbitrica.com/blog/the-ritz-carlton-berlin-lowest-price.html), Berlin: around $450 a night, 25% less from Romania
+- [Drei Kronen Brewery Inn](https://arbitrica.com/blog/drei-kronen-brewery-inn-lowest-price.html), Memmelsdorf: around $140 a night, 27% less from Kenya
+- [Hotel Kaiserin Augusta](https://arbitrica.com/blog/hotel-kaiserin-augusta-lowest-price.html), Weimar: around $140 a night, 24% less from New Zealand
+- [Strandhotel Glücksburg](https://arbitrica.com/blog/strandhotel-glucksburg-lowest-price.html), Glücksburg: around $140 a night, 19% less from Bangladesh
+- [Hotel am Zoo](https://arbitrica.com/blog/hotel-am-zoo-lowest-price.html), Berlin: around $140 a night, 23% less from Ghana
+- [Preussenhof Beach and Spa Hotel Zinnowitz](https://arbitrica.com/blog/preussenhof-beach-and-spa-hotel-zinnowitz-lowest-price.html), Zinnowitz: around $210 a night, 22% less from India
+- [Schindlerhof](https://arbitrica.com/blog/schindlerhof-lowest-price.html), Nuremberg: around $140 a night, 27% less from South Africa
+- [Europäischer Hof](https://arbitrica.com/blog/europaischer-hof-lowest-price.html), Heidelberg: around $140 a night, 25% less from Brazil
+- [Palais Bingen](https://arbitrica.com/blog/palais-bingen-lowest-price.html), Bingen am Rhein: around $140 a night, 26% less from Kazakhstan
+- [Swissôtel Berlin](https://arbitrica.com/blog/swissotel-berlin-lowest-price.html), Berlin: around $140 a night, 24% less from Ecuador
+- [Morada Strandhotel](https://arbitrica.com/blog/morada-strandhotel-lowest-price.html), Kühlungsborn: around $140 a night, 23% less from Poland
+- [Hotel Domhof](https://arbitrica.com/blog/hotel-domhof-lowest-price.html): around $140 a night, 24% less from Brazil
+- [City Hotel am Wasserturm](https://arbitrica.com/blog/city-hotel-am-wasserturm-lowest-price.html), Halle (Saale): around $140 a night, 26% less from Egypt
+- [Michel Hotel Magdeburg](https://arbitrica.com/blog/michel-hotel-magdeburg-lowest-price.html), Magdeburg: around $140 a night, 22% less from Indonesia
+- [Hotel Schloss Rabenstein](https://arbitrica.com/blog/hotel-schloss-rabenstein-lowest-price.html), Rabenstein: around $140 a night, 27% less from Hungary
+- [FlairHotel Kamenz](https://arbitrica.com/blog/flairhotel-kamenz-lowest-price.html), Kamenz: around $140 a night, 23% less from Serbia
+- [Hotel St. Michael](https://arbitrica.com/blog/hotel-st-michael-lowest-price.html), Tauberbischofsheim: around $140 a night, 23% less from New Zealand
+- [Hotel Hirschen](https://arbitrica.com/blog/hotel-hirschen-lowest-price.html), Oberwolfach: around $140 a night, 25% less from India
+- [Motel One Berlin-Hauptbahnhof](https://arbitrica.com/blog/motel-one-berlin-hauptbahnhof-lowest-price.html), Berlin: around $80 a night, 24% less from Kenya
+- [Hotel Chemnitzer Hof](https://arbitrica.com/blog/hotel-chemnitzer-hof-lowest-price.html), Zentrum: around $140 a night, 25% less from Canada
+- [Hotel Prinz Carl Buchen](https://arbitrica.com/blog/hotel-prinz-carl-buchen-lowest-price.html), Buchen: around $140 a night, 23% less from Thailand
+- [Hotel Badehof](https://arbitrica.com/blog/hotel-badehof-lowest-price.html), Bad Salzschlirf: around $140 a night, 25% less from Panama
+- [Mercure Hotel Halle-Leipzig](https://arbitrica.com/blog/mercure-hotel-halle-leipzig-lowest-price.html), Halle (Saale): around $140 a night, 23% less from Croatia
+- [IntercityHotel Mannheim](https://arbitrica.com/blog/intercityhotel-mannheim-lowest-price.html), Mannheim: around $140 a night, 25% less from Argentina
+- [Sorat Insel-Hotel Regensburg](https://arbitrica.com/blog/sorat-insel-hotel-regensburg-lowest-price.html), Regensburg: around $140 a night, 26% less from Serbia
+- [B&B Hotel Halle](https://arbitrica.com/blog/b-b-hotel-halle-lowest-price.html), Halle (Saale): around $80 a night, 24% less from Fiji
+- [H+ Hotel & SPA Friedrichroda](https://arbitrica.com/blog/h-hotel-spa-friedrichroda-lowest-price.html): around $210 a night, 21% less from Hungary
+- [Waldhotel Halle](https://arbitrica.com/blog/waldhotel-halle-lowest-price.html), Halle (Saale): around $140 a night, 26% less from Malaysia
+- [Seehotel](https://arbitrica.com/blog/seehotel-lowest-price.html), Krakow am See: around $140 a night, 19% less from Czechia
+- [Slow Down Hotel](https://arbitrica.com/blog/slow-down-hotel-lowest-price.html), Wendtorf: around $140 a night, 26% less from Bolivia
+- [Hotel Goldener Hirsch](https://arbitrica.com/blog/hotel-goldener-hirsch-lowest-price.html), Suhl: around $140 a night, 20% less from Canada
+- [Aramis Tagungs- und Sporthotel](https://arbitrica.com/blog/aramis-tagungs-und-sporthotel-lowest-price.html), Gäufelden: around $140 a night, 27% less from Tanzania
+- [Parkhotel Altes Kaffeehaus](https://arbitrica.com/blog/parkhotel-altes-kaffeehaus-lowest-price.html), Wolfenbüttel: around $140 a night, 27% less from Paraguay
+- [Van der Valk Resort Linstow](https://arbitrica.com/blog/van-der-valk-resort-linstow-lowest-price.html), Dobbin-Linstow: around $210 a night, 24% less from Tunisia
+- [Hotel Deutscher Kaiser](https://arbitrica.com/blog/hotel-deutscher-kaiser-lowest-price.html), Perleberg: around $210 a night, 22% less from Papua New Guinea
+- [Seehotel Überfahrt](https://arbitrica.com/blog/seehotel-uberfahrt-lowest-price.html), Rottach-Egern: around $140 a night, 24% less from Portugal
+- [IntercityHotel Darmstadt](https://arbitrica.com/blog/intercityhotel-darmstadt-lowest-price.html), Darmstadt: around $140 a night, 24% less from Tanzania
+- [Bonn Marriott World Conference Hotel](https://arbitrica.com/blog/bonn-marriott-world-conference-hotel-lowest-price.html), Bonn: around $210 a night, 26% less from Bolivia
+- [Grand Hyatt Berlin](https://arbitrica.com/blog/grand-hyatt-berlin-lowest-price.html), Berlin: around $210 a night, 27% less from Peru
+- [Hotel Der Lindenhof](https://arbitrica.com/blog/hotel-der-lindenhof-lowest-price.html), Gotha: around $210 a night, 27% less from Panama
+- [Hotel Hirsch](https://arbitrica.com/blog/hotel-hirsch-lowest-price.html), Füssen: around $140 a night, 22% less from Bangladesh
+- [Hotel Atlas Halle](https://arbitrica.com/blog/hotel-atlas-halle-lowest-price.html), Halle (Saale): around $140 a night, 27% less from Sri Lanka
+- [Hyatt Regency Cologne](https://arbitrica.com/blog/hyatt-regency-cologne-lowest-price.html), Cologne: around $210 a night, 22% less from Mexico
+- [Romantik Hotel Gebhards](https://arbitrica.com/blog/romantik-hotel-gebhards-lowest-price.html), Göttingen: around $140 a night, 19% less from Malaysia
+- [Apart Hotel Halle](https://arbitrica.com/blog/apart-hotel-halle-lowest-price.html), Halle (Saale): around $140 a night, 22% less from Bolivia
+- [Romantik Hotel Spielweg](https://arbitrica.com/blog/romantik-hotel-spielweg-lowest-price.html), Münstertal/Schwarzwald: around $140 a night, 24% less from Papua New Guinea
+- [Das 53° Hotel](https://arbitrica.com/blog/das-53-hotel-lowest-price.html), Bad Zwischenahn: around $140 a night, 24% less from New Zealand
+- [Hotel Zum Kleinen Sandberg](https://arbitrica.com/blog/hotel-zum-kleinen-sandberg-lowest-price.html), Halle (Saale): around $140 a night, 25% less from Romania
+- [Dorint Charlottenhof Halle](https://arbitrica.com/blog/dorint-charlottenhof-halle-lowest-price.html), Halle (Saale): around $140 a night, 20% less from Fiji
+- [Resort Mark Brandenburg](https://arbitrica.com/blog/resort-mark-brandenburg-lowest-price.html), Neuruppin: around $210 a night, 23% less from Hungary
+- [ATLANTIC Hotel Wilhelmshaven](https://arbitrica.com/blog/atlantic-hotel-wilhelmshaven-lowest-price.html), Wilhelmshaven: around $140 a night, 26% less from Ecuador
+- [Ramada by Wyndham Dresden](https://arbitrica.com/blog/ramada-by-wyndham-dresden-lowest-price.html), Dresden: around $140 a night, 18% less from New Zealand
+- [Atlantic Hotel](https://arbitrica.com/blog/atlantic-hotel-lowest-price.html), Kiel: around $140 a night, 23% less from Colombia
+- [Grand Elysee Hamburg](https://arbitrica.com/blog/grand-elysee-hamburg-lowest-price.html), Hamburg: around $210 a night, 21% less from Guatemala
+- [Hotel Bergström](https://arbitrica.com/blog/hotel-bergstrom-lowest-price.html), Lüneburg: around $140 a night, 26% less from Tunisia
+- [Hotel Kreuz Renchen](https://arbitrica.com/blog/hotel-kreuz-renchen-lowest-price.html), Sasbachwalden: around $140 a night, 27% less from Nigeria
+- [TRYP by Wyndham Halle Hotel](https://arbitrica.com/blog/tryp-by-wyndham-halle-hotel-lowest-price.html), Halle (Saale): around $140 a night, 16% less from Croatia
+- [IntercityHotel Dresden](https://arbitrica.com/blog/intercityhotel-dresden-lowest-price.html), Dresden: around $140 a night, 19% less from Papua New Guinea
+- [Stadthaushotel Hamburg Altona](https://arbitrica.com/blog/stadthaushotel-hamburg-altona-lowest-price.html), Hamburg: around $140 a night, 24% less from Bangladesh
+- [IntercityHotel Leipzig](https://arbitrica.com/blog/intercityhotel-leipzig-lowest-price.html), Leipzig: around $140 a night, 26% less from Pakistan

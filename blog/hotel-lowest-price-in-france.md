@@ -1,0 +1,154 @@
+# Lowest hotel prices in France: 152 popular hotels
+
+- [Pullman Paris Tour Eiffel](https://arbitrica.com/blog/pullman-paris-tour-eiffel-lowest-price.html), Paris: around $420 a night, 31% less from Chile
+- [Novotel Paris Centre Tour Eiffel](https://arbitrica.com/blog/novotel-paris-centre-tour-eiffel-lowest-price.html), Paris: around $290 a night, 27% less from Morocco
+- [Hyatt Regency Paris Étoile](https://arbitrica.com/blog/hyatt-regency-paris-etoile-lowest-price.html), Paris: around $330 a night, 26% less from Canada
+- [Le Méridien Étoile](https://arbitrica.com/blog/le-meridien-etoile-lowest-price.html), Paris: around $300 a night, 26% less from Sri Lanka
+- [Paris Marriott Rive Gauche Hotel](https://arbitrica.com/blog/paris-marriott-rive-gauche-hotel-lowest-price.html), Paris: around $360 a night, 23% less from Honduras
+- [Disney Hotel New York – The Art of Marvel](https://arbitrica.com/blog/disney-hotel-new-york-the-art-of-marvel-lowest-price.html), Disneyland Paris: around $480 a night, 26% less from South Africa
+- [Disney's Hotel Cheyenne](https://arbitrica.com/blog/disneys-hotel-cheyenne-lowest-price.html), Disneyland Paris: around $330 a night, 24% less from Chile
+- [ibis Paris Gare de Lyon Diderot](https://arbitrica.com/blog/ibis-paris-gare-de-lyon-diderot-lowest-price.html), Paris: around $170 a night, 26% less from Ghana
+- [Novotel Paris Gare de Lyon](https://arbitrica.com/blog/novotel-paris-gare-de-lyon-lowest-price.html), Paris: around $260 a night, 25% less from Australia
+- [Holiday Inn Paris Gare de l'Est](https://arbitrica.com/blog/holiday-inn-paris-gare-de-lest-lowest-price.html), Paris: around $230 a night, 19% less from South Africa
+- [Hôtel Barrière Le Majestic Cannes](https://arbitrica.com/blog/hotel-barriere-le-majestic-cannes-lowest-price.html), Cannes: around $650 a night, 23% less from Thailand
+- [Hôtel Negresco](https://arbitrica.com/blog/hotel-negresco-lowest-price.html), Nice: around $450 a night, 24% less from Morocco
+- [Hyatt Regency Nice Palais de la Méditerranée](https://arbitrica.com/blog/hyatt-regency-nice-palais-de-la-mediterranee-lowest-price.html), Nice: around $420 a night, 24% less from Colombia
+- [Shangri-La Paris](https://arbitrica.com/blog/shangri-la-paris-lowest-price.html), Paris: around $1,300 a night, 26% less from Portugal
+- [Hôtel Plaza Athénée](https://arbitrica.com/blog/hotel-plaza-athenee-lowest-price.html), Paris: around $1,500 a night, 27% less from Kenya
+- [Pullman Paris Montparnasse](https://arbitrica.com/blog/pullman-paris-montparnasse-lowest-price.html), Paris: around $260 a night, 25% less from Bulgaria
+- [ibis Paris Tour Eiffel Cambronne 15ème](https://arbitrica.com/blog/ibis-paris-tour-eiffel-cambronne-15eme-lowest-price.html), Paris: around $170 a night, 23% less from Guatemala
+- [Disney's Newport Bay Club](https://arbitrica.com/blog/disneys-newport-bay-club-lowest-price.html), Disneyland Paris: around $350 a night, 25% less from New Zealand
+- [Disney's Sequoia Lodge](https://arbitrica.com/blog/disneys-sequoia-lodge-lowest-price.html), Disneyland Paris: around $300 a night, 17% less from Croatia
+- [Mercure Lyon Centre Château Perrache](https://arbitrica.com/blog/mercure-lyon-centre-chateau-perrache-lowest-price.html), Lyon: around $160 a night, 27% less from Colombia
+- [Hôtel Martinez Cannes](https://arbitrica.com/blog/hotel-martinez-cannes-lowest-price.html), Cannes: around $550 a night, 22% less from Fiji
+- [Le Meurice](https://arbitrica.com/blog/le-meurice-lowest-price.html), Paris: around $1,400 a night, 26% less from South Africa
+- [Hôtel Lutetia](https://arbitrica.com/blog/hotel-lutetia-lowest-price.html), Paris: around $1,000 a night, 14% less from Chile
+- [Pullman Paris Centre - Bercy](https://arbitrica.com/blog/pullman-paris-centre-bercy-lowest-price.html), Paris: around $230 a night, 26% less from Hungary
+- [Novotel Paris Les Halles](https://arbitrica.com/blog/novotel-paris-les-halles-lowest-price.html), Paris: around $260 a night, 25% less from Bolivia
+- [Le Royal Monceau Raffles Paris](https://arbitrica.com/blog/le-royal-monceau-raffles-paris-lowest-price.html), Paris: around $1,100 a night, 27% less from South Africa
+- [Disney's Hotel Santa Fe](https://arbitrica.com/blog/disneys-hotel-santa-fe-lowest-price.html), Disneyland Paris: around $200 a night, 27% less from Papua New Guinea
+- [Radisson Blu Hotel Nice](https://arbitrica.com/blog/radisson-blu-hotel-nice-lowest-price.html), Nice: around $250 a night, 15% less from Kazakhstan
+- [InterContinental Marseille - Hotel Dieu](https://arbitrica.com/blog/intercontinental-marseille-hotel-dieu-lowest-price.html), Marseille: around $330 a night, 25% less from Bangladesh
+- [Hôtel du Palais Biarritz](https://arbitrica.com/blog/hotel-du-palais-biarritz-lowest-price.html), Biarritz: around $900 a night, 24% less from Papua New Guinea
+- [Hôtel de Crillon](https://arbitrica.com/blog/hotel-de-crillon-lowest-price.html), Paris: around $610 a night, 25% less from Mexico
+- [The Peninsula Paris](https://arbitrica.com/blog/the-peninsula-paris-lowest-price.html), Paris: around $610 a night, 23% less from Brazil
+- [Hôtel George-V](https://arbitrica.com/blog/hotel-george-v-lowest-price.html), Paris: around $280 a night, 21% less from Portugal
+- [Hotel Napoleon](https://arbitrica.com/blog/hotel-napoleon-lowest-price.html), Paris: around $280 a night, 24% less from Paraguay
+- [Hôtel Le Bristol Paris](https://arbitrica.com/blog/hotel-le-bristol-paris-lowest-price.html), Paris: around $190 a night, 27% less from Argentina
+- [Hôtel de Vendôme](https://arbitrica.com/blog/hotel-de-vendome-lowest-price.html), Paris: around $190 a night, 15% less from Nigeria
+- [Hôtel Terminus](https://arbitrica.com/blog/hotel-terminus-lowest-price.html), Lyon: around $190 a night, 26% less from Peru
+- [Hôtel Raphael](https://arbitrica.com/blog/hotel-raphael-lowest-price.html), Paris: around $190 a night, 23% less from Indonesia
+- [Hôtel Martinez](https://arbitrica.com/blog/hotel-martinez-lowest-price.html), Cannes: around $190 a night, 27% less from Peru
+- [Hotel du Cap](https://arbitrica.com/blog/hotel-du-cap-lowest-price.html), Cannes: around $190 a night, 25% less from Malaysia
+- [L'Hôtel](https://arbitrica.com/blog/l-hotel-lowest-price.html), Paris: around $190 a night, 24% less from Australia
+- [Costes](https://arbitrica.com/blog/costes-lowest-price.html), Paris: around $190 a night, 20% less from Malaysia
+- [Hôtel Meliá Paris La Défense](https://arbitrica.com/blog/hotel-melia-paris-la-defense-lowest-price.html), Paris: around $190 a night, 26% less from Sri Lanka
+- [Mandarin Oriental Paris](https://arbitrica.com/blog/mandarin-oriental-paris-lowest-price.html), Paris: around $610 a night, 20% less from Costa Rica
+- [InterContinental Paris Le Grand](https://arbitrica.com/blog/intercontinental-paris-le-grand-lowest-price.html), Paris: around $280 a night, 18% less from Mexico
+- [Hôtel des 3 Collèges](https://arbitrica.com/blog/hotel-des-3-colleges-lowest-price.html), Paris: around $190 a night, 26% less from Portugal
+- [Hôtel Fouquet's Barrière](https://arbitrica.com/blog/hotel-fouquet-s-barriere-lowest-price.html), Paris: around $190 a night, 24% less from Peru
+- [Maison Souquet](https://arbitrica.com/blog/maison-souquet-lowest-price.html), Paris: around $190 a night, 27% less from Ukraine
+- [Domaine de la Bretesche](https://arbitrica.com/blog/domaine-de-la-bretesche-lowest-price.html), Loire-Atlantique: around $190 a night, 24% less from Hungary
+- [Hotel Arbez](https://arbitrica.com/blog/hotel-arbez-lowest-price.html), Saint-Cergue: around $190 a night, 18% less from Costa Rica
+- [The Westin Paris – Vendôme](https://arbitrica.com/blog/the-westin-paris-vendome-lowest-price.html), Paris: around $280 a night, 22% less from Czechia
+- [Monte-Carlo Beach](https://arbitrica.com/blog/monte-carlo-beach-lowest-price.html), Nice: around $190 a night, 27% less from Mexico
+- [Hôtel de Bourgtheroulde](https://arbitrica.com/blog/hotel-de-bourgtheroulde-lowest-price.html), Rouen: around $190 a night, 22% less from Costa Rica
+- [Hotel d'Europe](https://arbitrica.com/blog/hotel-d-europe-lowest-price.html), Avignon: around $190 a night, 13% less from Sri Lanka
+- [Grand-Hôtel du Cap-Ferrat](https://arbitrica.com/blog/grand-hotel-du-cap-ferrat-lowest-price.html), Nice: around $280 a night, 25% less from Fiji
+- [Hôtel du Louvre](https://arbitrica.com/blog/hotel-du-louvre-lowest-price.html), Paris: around $190 a night, 17% less from Romania
+- [Céramic Hôtel](https://arbitrica.com/blog/ceramic-hotel-lowest-price.html), Paris: around $190 a night, 24% less from Croatia
+- [Castille Paris](https://arbitrica.com/blog/castille-paris-lowest-price.html), Paris: around $190 a night, 27% less from Thailand
+- [Hôtel Byblos](https://arbitrica.com/blog/hotel-byblos-lowest-price.html), Saint-Tropez: around $190 a night, 22% less from Colombia
+- [Normandy Barrière](https://arbitrica.com/blog/normandy-barriere-lowest-price.html), Deauville: around $190 a night, 27% less from Papua New Guinea
+- [Hôtel Belles Rives](https://arbitrica.com/blog/hotel-belles-rives-lowest-price.html), Cannes: around $190 a night, 23% less from Kenya
+- [Imperial Palace, Annecy](https://arbitrica.com/blog/imperial-palace-annecy-lowest-price.html), Annecy: around $610 a night, 25% less from Papua New Guinea
+- [Majestic Hotel-Spa Champs-Elysées](https://arbitrica.com/blog/majestic-hotel-spa-champs-elysees-lowest-price.html), Paris: around $280 a night, 25% less from Bolivia
+- [Hilton Paris Opera](https://arbitrica.com/blog/hilton-paris-opera-lowest-price.html), Paris: around $280 a night, 27% less from Fiji
+- [Grand hôtel la Cloche](https://arbitrica.com/blog/grand-hotel-la-cloche-lowest-price.html), Dijon: around $280 a night, 27% less from Costa Rica
+- [La Réserve de Beaulieu & Spa](https://arbitrica.com/blog/la-reserve-de-beaulieu-spa-lowest-price.html), Nice: around $280 a night, 27% less from Dominican Republic
+- [Park Hyatt Paris-Vendôme](https://arbitrica.com/blog/park-hyatt-paris-vendome-lowest-price.html), Paris: around $610 a night, 23% less from Bolivia
+- [Hotel La Louisiane](https://arbitrica.com/blog/hotel-la-louisiane-lowest-price.html), Paris: around $190 a night, 23% less from Serbia
+- [Les Roches Rouges Hotel](https://arbitrica.com/blog/les-roches-rouges-hotel-lowest-price.html), Piana: around $190 a night, 25% less from Panama
+- [Hôtel Prince de Galles](https://arbitrica.com/blog/hotel-prince-de-galles-lowest-price.html), Paris: around $190 a night, 24% less from Brazil
+- [Disney Davy Crockett Ranch](https://arbitrica.com/blog/disney-davy-crockett-ranch-lowest-price.html), Bailly-Romainvilliers: around $190 a night, 24% less from Czechia
+- [Pershing Hall](https://arbitrica.com/blog/pershing-hall-lowest-price.html), Paris: around $190 a night, 27% less from Philippines
+- [Château de la Gaude](https://arbitrica.com/blog/chateau-de-la-gaude-lowest-price.html), Aix-en-Provence: around $190 a night, 24% less from Portugal
+- [Lux* Réunion](https://arbitrica.com/blog/lux-reunion-lowest-price.html), Saint-Paul: around $190 a night, 22% less from Mexico
+- [Hôtel Alfred Sommier](https://arbitrica.com/blog/hotel-alfred-sommier-lowest-price.html), Paris: around $190 a night, 21% less from Australia
+- [Saint James Paris](https://arbitrica.com/blog/saint-james-paris-lowest-price.html), Paris: around $190 a night, 26% less from Paraguay
+- [Château La Coste](https://arbitrica.com/blog/chateau-la-coste-lowest-price.html), Le Puy-Sainte-Réparade: around $190 a night, 22% less from Nigeria
+- [Hôtel Régina](https://arbitrica.com/blog/hotel-regina-lowest-price.html), Paris: around $190 a night, 24% less from Australia
+- [Château d'Étoges](https://arbitrica.com/blog/chateau-d-etoges-lowest-price.html), Étoges: around $190 a night, 26% less from Kenya
+- [Aigle Noir Hotel](https://arbitrica.com/blog/aigle-noir-hotel-lowest-price.html), Fontainebleau: around $190 a night, 24% less from Panama
+- [Hotel Pont Royal](https://arbitrica.com/blog/hotel-pont-royal-lowest-price.html), Paris: around $190 a night, 23% less from Colombia
+- [Banke Hotel](https://arbitrica.com/blog/banke-hotel-lowest-price.html), Paris: around $190 a night, 27% less from Romania
+- [Hotel Bellepierre](https://arbitrica.com/blog/hotel-bellepierre-lowest-price.html), Saint-Denis: around $190 a night, 22% less from Vietnam
+- [Hostellerie de la Sainte-Baume](https://arbitrica.com/blog/hostellerie-de-la-sainte-baume-lowest-price.html), Plan-d'Aups-Sainte-Baume: around $110 a night, 16% less from Brazil
+- [Hotel Carlton's](https://arbitrica.com/blog/hotel-carlton-s-lowest-price.html), Paris: around $190 a night, 22% less from Honduras
+- [Hotel du Collectionneur](https://arbitrica.com/blog/hotel-du-collectionneur-lowest-price.html), Paris: around $190 a night, 24% less from Brazil
+- [Grand hôtel du Montenvers](https://arbitrica.com/blog/grand-hotel-du-montenvers-lowest-price.html), Chamonix-Mont-Blanc: around $280 a night, 23% less from Morocco
+- [Grand Hotel Moderne](https://arbitrica.com/blog/grand-hotel-moderne-lowest-price.html), Lourdes: around $280 a night, 25% less from Brazil
+- [Grand Hotel de Cabourg](https://arbitrica.com/blog/grand-hotel-de-cabourg-lowest-price.html), Cabourg: around $280 a night, 27% less from Brazil
+- [Grand Hotel des Sablettes Plage, Curio Collection by Hilton](https://arbitrica.com/blog/grand-hotel-des-sablettes-plage-curio-collection-by-hilton-lowest-price.html), La Seyne-sur-Mer: around $280 a night, 27% less from Tanzania
+- [Grand Hôtel du Palais Royal](https://arbitrica.com/blog/grand-hotel-du-palais-royal-lowest-price.html), Paris: around $280 a night, 23% less from Serbia
+- [Trianon Palace Versailles](https://arbitrica.com/blog/trianon-palace-versailles-lowest-price.html), Paris: around $610 a night, 25% less from India
+- [hotel Boscolo Exedra Nice](https://arbitrica.com/blog/hotel-boscolo-exedra-nice-lowest-price.html), Nice: around $190 a night, 26% less from Hungary
+- [Victoria Palace Hôtel](https://arbitrica.com/blog/victoria-palace-hotel-lowest-price.html), Paris: around $610 a night, 27% less from Fiji
+- [JW Marriott Cannes](https://arbitrica.com/blog/jw-marriott-cannes-lowest-price.html), Cannes: around $280 a night, 25% less from Fiji
+- [Londres Hotel](https://arbitrica.com/blog/londres-hotel-lowest-price.html), Fontainebleau: around $190 a night, 27% less from Honduras
+- [Domaine du Mont d'Arbois](https://arbitrica.com/blog/domaine-du-mont-d-arbois-lowest-price.html), Megève: around $190 a night, 26% less from Sri Lanka
+- [Hôtel Lancaster](https://arbitrica.com/blog/hotel-lancaster-lowest-price.html), Paris: around $190 a night, 27% less from Thailand
+- [Adveniat Paris](https://arbitrica.com/blog/adveniat-paris-lowest-price.html), Paris: around $190 a night, 20% less from Fiji
+- [Le Saint-Alexis](https://arbitrica.com/blog/le-saint-alexis-lowest-price.html), Saint-Paul: around $190 a night, 21% less from Fiji
+- [Aime 2000](https://arbitrica.com/blog/aime-2000-lowest-price.html), Aime-la-Plagne: around $190 a night, 25% less from Fiji
+- [La Voile d'Or](https://arbitrica.com/blog/la-voile-d-or-lowest-price.html), Nice: around $190 a night, 27% less from Canada
+- [Hôtel Le Lotti](https://arbitrica.com/blog/hotel-le-lotti-lowest-price.html), Paris: around $190 a night, 27% less from Kazakhstan
+- [La Trémoille Paris](https://arbitrica.com/blog/la-tremoille-paris-lowest-price.html), Paris: around $190 a night, 24% less from Hungary
+- [Mondrian Cannes](https://arbitrica.com/blog/mondrian-cannes-lowest-price.html), Cannes: around $190 a night, 19% less from Papua New Guinea
+- [Château de l'Île](https://arbitrica.com/blog/chateau-de-l-ile-lowest-price.html), Ostwald: around $190 a night, 26% less from Egypt
+- [La Mère Poulard](https://arbitrica.com/blog/la-mere-poulard-lowest-price.html), Manche: around $190 a night, 23% less from Ukraine
+- [Cheval Blanc St-Tropez](https://arbitrica.com/blog/cheval-blanc-st-tropez-lowest-price.html), Saint-Tropez: around $610 a night, 25% less from Panama
+- [La Réserve Paris](https://arbitrica.com/blog/la-reserve-paris-lowest-price.html), Paris: around $190 a night, 22% less from Morocco
+- [Hôtel Rochester Champs-Élysées](https://arbitrica.com/blog/hotel-rochester-champs-elysees-lowest-price.html), Paris: around $190 a night, 18% less from Australia
+- [Château d'Ayres](https://arbitrica.com/blog/chateau-d-ayres-lowest-price.html), Meyrueis: around $190 a night, 22% less from Peru
+- [The Maybourne Riviera](https://arbitrica.com/blog/the-maybourne-riviera-lowest-price.html), Nice: around $190 a night, 26% less from Dominican Republic
+- [Château de Noizay](https://arbitrica.com/blog/chateau-de-noizay-lowest-price.html), Noizay: around $190 a night, 26% less from Honduras
+- [Valpré-Lyon](https://arbitrica.com/blog/valpre-lyon-lowest-price.html), Écully: around $190 a night, 20% less from Papua New Guinea
+- [Cheval Blanc St-Barth Isle de France](https://arbitrica.com/blog/cheval-blanc-st-barth-isle-de-france-lowest-price.html), Saint Barthélemy: around $610 a night, 23% less from Tanzania
+- [Château des comtes de Challes](https://arbitrica.com/blog/chateau-des-comtes-de-challes-lowest-price.html), Challes-les-Eaux: around $190 a night, 22% less from Ghana
+- [Hôtel Westminster](https://arbitrica.com/blog/hotel-westminster-lowest-price.html), Le Touquet-Paris-Plage: around $190 a night, 24% less from New Zealand
+- [Royal Barrière](https://arbitrica.com/blog/royal-barriere-lowest-price.html), Deauville: around $190 a night, 21% less from Guatemala
+- [Huatian Chinagora](https://arbitrica.com/blog/huatian-chinagora-lowest-price.html), Paris: around $190 a night, 22% less from Bolivia
+- [Mas de Malherbes](https://arbitrica.com/blog/mas-de-malherbes-lowest-price.html), Aimargues: around $190 a night, 27% less from Chile
+- [Hôtel de la Cité](https://arbitrica.com/blog/hotel-de-la-cite-lowest-price.html), Carcassonne: around $190 a night, 21% less from Kenya
+- [Burgundy Paris](https://arbitrica.com/blog/burgundy-paris-lowest-price.html), Paris: around $190 a night, 27% less from Morocco
+- [Hôtel Carlton Lille](https://arbitrica.com/blog/hotel-carlton-lille-lowest-price.html), Lille: around $190 a night, 26% less from Costa Rica
+- [Hôtel Marceillac](https://arbitrica.com/blog/hotel-marceillac-lowest-price.html), Castelsarrasin: around $190 a night, 21% less from Tanzania
+- [Cheval Blanc Paris](https://arbitrica.com/blog/cheval-blanc-paris-lowest-price.html), Paris: around $610 a night, 25% less from Egypt
+- [Blue Margouillat](https://arbitrica.com/blog/blue-margouillat-lowest-price.html), Saint-Leu: around $190 a night, 21% less from Costa Rica
+- [Hôtel Au Vieux Morvan](https://arbitrica.com/blog/hotel-au-vieux-morvan-lowest-price.html), Château-Chinon (Ville): around $190 a night, 27% less from Romania
+- [Hôtel du Mouton Blanc](https://arbitrica.com/blog/hotel-du-mouton-blanc-lowest-price.html), Le Mont Saint-Michel: around $190 a night, 24% less from Hungary
+- [Villa Angélique](https://arbitrica.com/blog/villa-angelique-lowest-price.html), Saint-Denis: around $190 a night, 22% less from India
+- [Hôtel Edouard 7](https://arbitrica.com/blog/hotel-edouard-7-lowest-price.html), Paris: around $190 a night, 25% less from Canada
+- [Hôtel Splendid Étoile](https://arbitrica.com/blog/hotel-splendid-etoile-lowest-price.html), Paris: around $190 a night, 27% less from New Zealand
+- [Relais des Cimes](https://arbitrica.com/blog/relais-des-cimes-lowest-price.html), Salazie: around $190 a night, 24% less from Bulgaria
+- [Hôtel Château Frontenac](https://arbitrica.com/blog/hotel-chateau-frontenac-lowest-price.html), Paris: around $190 a night, 16% less from Paraguay
+- [Hotel Jules César](https://arbitrica.com/blog/hotel-jules-cesar-lowest-price.html), Arles: around $190 a night, 27% less from Ghana
+- [Hotel Balzac Paris](https://arbitrica.com/blog/hotel-balzac-paris-lowest-price.html), Paris: around $190 a night, 25% less from Australia
+- [Novotel Paris Centre Gare Montparnasse](https://arbitrica.com/blog/novotel-paris-centre-gare-montparnasse-lowest-price.html), Paris: around $190 a night, 26% less from Kazakhstan
+- [InterContinental Paris - Champs-Elysées Etoile](https://arbitrica.com/blog/intercontinental-paris-champs-elysees-etoile-lowest-price.html), Paris: around $280 a night, 21% less from Mexico
+- [Hotel Explorers](https://arbitrica.com/blog/hotel-explorers-lowest-price.html), Magny-le-Hongre: around $190 a night, 27% less from Paraguay
+- [Van der Valk Hotel Paris CDG Airport](https://arbitrica.com/blog/van-der-valk-hotel-paris-cdg-airport-lowest-price.html), Paris: around $190 a night, 25% less from Fiji
+- [Le Grand Quartier](https://arbitrica.com/blog/le-grand-quartier-lowest-price.html), Paris: around $280 a night, 24% less from Romania
+- [Hotel Carlton Lyon - MGallery Hotel Collection](https://arbitrica.com/blog/hotel-carlton-lyon-mgallery-hotel-collection-lowest-price.html), Lyon: around $190 a night, 21% less from Argentina
+- [Sofitel Paris Le Faubourg](https://arbitrica.com/blog/sofitel-paris-le-faubourg-lowest-price.html), Paris: around $280 a night, 25% less from Ghana
+- [Renaissance Paris Arc de Triomphe Hotel](https://arbitrica.com/blog/renaissance-paris-arc-de-triomphe-hotel-lowest-price.html), Paris: around $280 a night, 18% less from Guatemala
+- [Sofitel Marseille Vieux-Port](https://arbitrica.com/blog/sofitel-marseille-vieux-port-lowest-price.html), Marseille: around $280 a night, 24% less from Ecuador
+- [Hyatt Paris Madeleine](https://arbitrica.com/blog/hyatt-paris-madeleine-lowest-price.html), Paris: around $280 a night, 22% less from Tanzania
+- [Grand Hotel Nord-Pinus](https://arbitrica.com/blog/grand-hotel-nord-pinus-lowest-price.html), Arles: around $280 a night, 25% less from Bulgaria
+- [Aletti Palace](https://arbitrica.com/blog/aletti-palace-lowest-price.html), Vichy: around $610 a night, 25% less from New Zealand
+- [Grand Hotel du Midi](https://arbitrica.com/blog/grand-hotel-du-midi-lowest-price.html), Montpellier: around $280 a night, 25% less from Fiji
+- [Palm Hotel & Spa](https://arbitrica.com/blog/palm-hotel-spa-lowest-price.html), Petite-Île: around $280 a night, 27% less from New Zealand
+- [Belmond La Samanna](https://arbitrica.com/blog/belmond-la-samanna-lowest-price.html), Saint-Martin: around $610 a night, 23% less from Papua New Guinea
+- [The Regent Bordeaux](https://arbitrica.com/blog/the-regent-bordeaux-lowest-price.html), Bordeaux: around $610 a night, 21% less from Ecuador
+- [Hotel Pergolèse](https://arbitrica.com/blog/hotel-pergolese-lowest-price.html), Paris: around $190 a night, 27% less from Pakistan

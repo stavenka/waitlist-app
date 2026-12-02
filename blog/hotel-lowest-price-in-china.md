@@ -1,0 +1,71 @@
+# Lowest hotel prices in China: 69 popular hotels
+
+- [MGM Macau](https://arbitrica.com/blog/mgm-macau-lowest-price.html), Macau: around $150 a night, 25% less from Guatemala
+- [Sheraton Huzhou Hot Spring Resort](https://arbitrica.com/blog/sheraton-huzhou-hot-spring-resort-lowest-price.html), Huzhou: around $150 a night, 22% less from Dominican Republic
+- [Sands Macao](https://arbitrica.com/blog/sands-macao-lowest-price.html): around $150 a night, 26% less from Guatemala
+- [Astor House Hotel](https://arbitrica.com/blog/astor-house-hotel-lowest-price.html), Shanghai: around $150 a night, 25% less from Lithuania
+- [Hotel Lisboa Macau](https://arbitrica.com/blog/hotel-lisboa-macau-lowest-price.html), Macau: around $150 a night, 27% less from Paraguay
+- [Beijing Hotel](https://arbitrica.com/blog/beijing-hotel-lowest-price.html), Dongcheng: around $150 a night, 27% less from Malaysia
+- [Peace Hotel](https://arbitrica.com/blog/peace-hotel-lowest-price.html), Waitan Subdistrict: around $150 a night, 27% less from Guatemala
+- [Minzu Hotel](https://arbitrica.com/blog/minzu-hotel-lowest-price.html), Jinrongjie Subdistrict: around $100 a night, 24% less from Brazil
+- [Wynn Palace](https://arbitrica.com/blog/wynn-palace-lowest-price.html), Macau: around $320 a night, 26% less from Ecuador
+- [Toy Story Hotel](https://arbitrica.com/blog/toy-story-hotel-lowest-price.html): around $100 a night, 23% less from Portugal
+- [The Londoner Macao](https://arbitrica.com/blog/the-londoner-macao-lowest-price.html), Macau: around $100 a night, 27% less from Canada
+- [The Parisian Macao](https://arbitrica.com/blog/the-parisian-macao-lowest-price.html), Macau: around $100 a night, 22% less from Brazil
+- [InterContinental Shanghai Wonderland](https://arbitrica.com/blog/intercontinental-shanghai-wonderland-lowest-price.html), Songjiang: around $150 a night, 23% less from Vietnam
+- [Langham Place Hotel](https://arbitrica.com/blog/langham-place-hotel-lowest-price.html), Yau Tsim Mong: around $320 a night, 25% less from Serbia
+- [Grand Hyatt Beijing](https://arbitrica.com/blog/grand-hyatt-beijing-lowest-price.html), Dongcheng: around $150 a night, 27% less from Philippines
+- [Altira Macau](https://arbitrica.com/blog/altira-macau-lowest-price.html), Macau: around $100 a night, 23% less from Kazakhstan
+- [JW Marriott Hotel Hong Kong](https://arbitrica.com/blog/jw-marriott-hotel-hong-kong-lowest-price.html), Hong Kong: around $150 a night, 23% less from Fiji
+- [L'Arc Casino](https://arbitrica.com/blog/l-arc-casino-lowest-price.html), Macau: around $150 a night, 27% less from Guatemala
+- [China World Hotel](https://arbitrica.com/blog/china-world-hotel-lowest-price.html), Jianwai Subdistrict: around $100 a night, 23% less from Chile
+- [The Garden Hotel, Guangzhou](https://arbitrica.com/blog/the-garden-hotel-guangzhou-lowest-price.html), Huale Subdistrict: around $100 a night, 29% less from Fiji
+- [Centre Hotel](https://arbitrica.com/blog/centre-hotel-lowest-price.html), Meiyuanxincun Subdistrict: around $100 a night, 27% less from Argentina
+- [The Mira Hong Kong](https://arbitrica.com/blog/the-mira-hong-kong-lowest-price.html), Yau Tsim Mong: around $100 a night, 27% less from Lithuania
+- [The Plaza Macao](https://arbitrica.com/blog/the-plaza-macao-lowest-price.html), Macau: around $100 a night, 20% less from Ghana
+- [Mandarin Oriental, Sanya](https://arbitrica.com/blog/mandarin-oriental-sanya-lowest-price.html), Hainan: around $320 a night, 25% less from Thailand
+- [Fairmont Beijing](https://arbitrica.com/blog/fairmont-beijing-lowest-price.html), Jianwai Subdistrict: around $320 a night, 24% less from Egypt
+- [Sheraton Macao](https://arbitrica.com/blog/sheraton-macao-lowest-price.html), Macau: around $150 a night, 22% less from Indonesia
+- [Panda Hotel](https://arbitrica.com/blog/panda-hotel-lowest-price.html), Tsuen Wan: around $100 a night, 24% less from Nigeria
+- [Grand Hyatt Shanghai](https://arbitrica.com/blog/grand-hyatt-shanghai-lowest-price.html), Lujiazui Subdistrict: around $150 a night, 27% less from Portugal
+- [Pacific Hotel Shanghai](https://arbitrica.com/blog/pacific-hotel-shanghai-lowest-price.html), Shanghai: around $100 a night, 27% less from Bangladesh
+- [Pousada Marina Infante](https://arbitrica.com/blog/pousada-marina-infante-lowest-price.html), Macau: around $100 a night, 22% less from Lithuania
+- [Mondrian Hong Kong](https://arbitrica.com/blog/mondrian-hong-kong-lowest-price.html), Yau Tsim Mong: around $100 a night, 20% less from Honduras
+- [Ponte 16](https://arbitrica.com/blog/ponte-16-lowest-price.html), Macau: around $100 a night, 26% less from Pakistan
+- [The PuLi Shanghai](https://arbitrica.com/blog/the-puli-shanghai-lowest-price.html): around $100 a night, 20% less from Brazil
+- [Hotel New Otani Chang Fu Gong](https://arbitrica.com/blog/hotel-new-otani-chang-fu-gong-lowest-price.html), Jianwai Subdistrict: around $100 a night, 16% less from Ecuador
+- [Grand Coloane Resort](https://arbitrica.com/blog/grand-coloane-resort-lowest-price.html), São Francisco Xavier: around $150 a night, 26% less from Nigeria
+- [St. Regis Macao](https://arbitrica.com/blog/st-regis-macao-lowest-price.html), Cotai: around $320 a night, 27% less from Egypt
+- [Crowne Plaza Shanghai Anting Golf](https://arbitrica.com/blog/crowne-plaza-shanghai-anting-golf-lowest-price.html), Shanghai: around $150 a night, 25% less from India
+- [Crowne Plaza Hong Kong Causeway Bay](https://arbitrica.com/blog/crowne-plaza-hong-kong-causeway-bay-lowest-price.html), Causeway Bay: around $150 a night, 26% less from Egypt
+- [JW Marriott Shanghai at Tomorrow Square](https://arbitrica.com/blog/jw-marriott-shanghai-at-tomorrow-square-lowest-price.html), Huangpu: around $150 a night, 26% less from Vietnam
+- [Sofitel Macau At Ponte 16](https://arbitrica.com/blog/sofitel-macau-at-ponte-16-lowest-price.html), Santo António: around $150 a night, 15% less from Kenya
+- [Pentahotel Hong Kong, Kowloon](https://arbitrica.com/blog/pentahotel-hong-kong-kowloon-lowest-price.html), Wong Tai Sin: around $100 a night, 25% less from Romania
+- [Novotel Citygate Hong Kong](https://arbitrica.com/blog/novotel-citygate-hong-kong-lowest-price.html), Islands: around $100 a night, 27% less from Portugal
+- [Holiday Inn Golden Mile](https://arbitrica.com/blog/holiday-inn-golden-mile-lowest-price.html), Hong Kong: around $100 a night, 19% less from Guatemala
+- [Waldorf Astoria Shanghai on the Bund](https://arbitrica.com/blog/waldorf-astoria-shanghai-on-the-bund-lowest-price.html), Huangpu: around $320 a night, 27% less from Brazil
+- [Hong Kong SkyCity](https://arbitrica.com/blog/hong-kong-skycity-lowest-price.html), Islands: around $100 a night, 25% less from Croatia
+- [Beijing International Hotel](https://arbitrica.com/blog/beijing-international-hotel-lowest-price.html), Jianguomen Subdistrict: around $100 a night, 20% less from Papua New Guinea
+- [JW Marriott Hotel Macau](https://arbitrica.com/blog/jw-marriott-hotel-macau-lowest-price.html): around $150 a night, 24% less from Romania
+- [Rosewood Hotel Group](https://arbitrica.com/blog/rosewood-hotel-group-lowest-price.html): around $320 a night, 25% less from Hungary
+- [Grandview Hotel](https://arbitrica.com/blog/grandview-hotel-lowest-price.html), Macau: around $320 a night, 22% less from Vietnam
+- [Rongjiang Hotel](https://arbitrica.com/blog/rongjiang-hotel-lowest-price.html), Rongcheng: around $100 a night, 25% less from Portugal
+- [The Westin Guangzhou](https://arbitrica.com/blog/the-westin-guangzhou-lowest-price.html), Guangzhou: around $150 a night, 27% less from Romania
+- [Park Hyatt Beijing](https://arbitrica.com/blog/park-hyatt-beijing-lowest-price.html), Jianwai Subdistrict: around $320 a night, 27% less from Paraguay
+- [St. Regis Shanghai Hotel](https://arbitrica.com/blog/st-regis-shanghai-hotel-lowest-price.html), Shanghai: around $320 a night, 26% less from India
+- [Regal Airport Hotel](https://arbitrica.com/blog/regal-airport-hotel-lowest-price.html), Islands: around $100 a night, 18% less from Paraguay
+- [Regal Kowloon Hotel](https://arbitrica.com/blog/regal-kowloon-hotel-lowest-price.html), Yau Tsim Mong: around $100 a night, 16% less from Egypt
+- [Shangri-La Hotel Shenzhen](https://arbitrica.com/blog/shangri-la-hotel-shenzhen-lowest-price.html), Nanhu Subdistrict: around $320 a night, 20% less from Nigeria
+- [North Star Continental Grand Hotel](https://arbitrica.com/blog/north-star-continental-grand-hotel-lowest-price.html), Yayuncun Subdistrict: around $150 a night, 22% less from Fiji
+- [Pantower International Hotel](https://arbitrica.com/blog/pantower-international-hotel-lowest-price.html), Sanbu Subdistrict: around $100 a night, 27% less from Poland
+- [The Great Wall Hotel Beijing](https://arbitrica.com/blog/the-great-wall-hotel-beijing-lowest-price.html), Maizidian Subdistrict: around $100 a night, 22% less from Ecuador
+- [Tangla Hotel Beijing](https://arbitrica.com/blog/tangla-hotel-beijing-lowest-price.html), Yuetan Subdistrict: around $100 a night, 25% less from Bangladesh
+- [Renaissance Beijing Wangfujing Hotel](https://arbitrica.com/blog/renaissance-beijing-wangfujing-hotel-lowest-price.html), Donghuamen Subdistrict: around $150 a night, 26% less from Kazakhstan
+- [Swissôtel Beijing](https://arbitrica.com/blog/swissotel-beijing-lowest-price.html), Dongzhimen Subdistrict: around $100 a night, 25% less from Argentina
+- [Pan Pacific Suzhou](https://arbitrica.com/blog/pan-pacific-suzhou-lowest-price.html), Suzhou: around $100 a night, 24% less from Serbia
+- [Mandarin Oriental Shanghai](https://arbitrica.com/blog/mandarin-oriental-shanghai-lowest-price.html), Pudong: around $320 a night, 27% less from Tanzania
+- [Crowne Plaza Macau](https://arbitrica.com/blog/crowne-plaza-macau-lowest-price.html), Macau: around $150 a night, 21% less from Panama
+- [YOHO Treasure Island Resorts World Hotel](https://arbitrica.com/blog/yoho-treasure-island-resorts-world-hotel-lowest-price.html), Macau: around $150 a night, 27% less from Papua New Guinea
+- [Crowne Plaza Beijing Wangfujing](https://arbitrica.com/blog/crowne-plaza-beijing-wangfujing-lowest-price.html), Dongcheng: around $150 a night, 19% less from South Africa
+- [Amitabha Hotel](https://arbitrica.com/blog/amitabha-hotel-lowest-price.html), Cangshan: around $100 a night, 20% less from Ecuador
+- [DoubleTree by Hilton Hotel Shanghai - Pudong](https://arbitrica.com/blog/doubletree-by-hilton-hotel-shanghai-pudong-lowest-price.html), Pudong: around $150 a night, 22% less from South Africa

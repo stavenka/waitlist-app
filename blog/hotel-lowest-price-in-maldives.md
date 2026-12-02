@@ -1,0 +1,22 @@
+# Lowest hotel prices in Maldives: 20 popular hotels
+
+- [Soneva Fushi](https://arbitrica.com/blog/soneva-fushi-lowest-price.html), Maldives: around $2,500 a night, 26% less from Vietnam
+- [Gili Lankanfushi](https://arbitrica.com/blog/gili-lankanfushi-lowest-price.html), Maldives: around $2,000 a night, 27% less from Croatia
+- [One&Only Reethi Rah](https://arbitrica.com/blog/one-and-only-reethi-rah-lowest-price.html), Maldives: around $2,500 a night, 25% less from Guatemala
+- [Four Seasons Resort Maldives at Landaa Giraavaru](https://arbitrica.com/blog/four-seasons-resort-maldives-at-landaa-giraavaru-lowest-price.html), Maldives: around $2,000 a night, 22% less from Fiji
+- [Four Seasons Resort Maldives at Kuda Huraa](https://arbitrica.com/blog/four-seasons-resort-maldives-at-kuda-huraa-lowest-price.html), Maldives: around $1,500 a night, 26% less from Egypt
+- [Conrad Maldives Rangali Island](https://arbitrica.com/blog/conrad-maldives-rangali-island-lowest-price.html), Maldives: around $1,500 a night, 27% less from Ecuador
+- [Waldorf Astoria Maldives Ithaafushi](https://arbitrica.com/blog/waldorf-astoria-maldives-ithaafushi-lowest-price.html), Maldives: around $2,500 a night, 21% less from Egypt
+- [Sun Siyam Iru Fushi](https://arbitrica.com/blog/sun-siyam-iru-fushi-lowest-price.html), Maldives: around $900 a night, 27% less from Sri Lanka
+- [Baros Maldives](https://arbitrica.com/blog/baros-maldives-lowest-price.html), Maldives: around $1,200 a night, 24% less from Papua New Guinea
+- [Kurumba Maldives](https://arbitrica.com/blog/kurumba-maldives-lowest-price.html), Maldives: around $500 a night, 27% less from Lithuania
+- [Centara Grand Island Resort & Spa Maldives](https://arbitrica.com/blog/centara-grand-island-resort-and-spa-maldives-lowest-price.html), Maldives: around $700 a night, 26% less from Egypt
+- [Adaaran Select Hudhuranfushi](https://arbitrica.com/blog/adaaran-select-hudhuranfushi-lowest-price.html), Maldives: around $400 a night, 24% less from Panama
+- [Hard Rock Hotel Maldives](https://arbitrica.com/blog/hard-rock-hotel-maldives-lowest-price.html), Maldives: around $600 a night, 25% less from Ghana
+- [Cinnamon Dhonveli Maldives](https://arbitrica.com/blog/cinnamon-dhonveli-maldives-lowest-price.html), Maldives: around $400 a night, 26% less from Paraguay
+- [Six Senses Laamu](https://arbitrica.com/blog/six-senses-laamu-lowest-price.html), Maldives: around $1,500 a night, 27% less from India
+- [The St. Regis Maldives Vommuli Resort](https://arbitrica.com/blog/the-st-regis-maldives-vommuli-resort-lowest-price.html), Maldives: around $2,000 a night, 25% less from Tunisia
+- [Anantara Veli Maldives Resort](https://arbitrica.com/blog/anantara-veli-maldives-resort-lowest-price.html), Maldives: around $900 a night, 24% less from Czechia
+- [Velassaru Maldives](https://arbitrica.com/blog/velassaru-maldives-lowest-price.html), Maldives: around $1,000 a night, 19% less from Guatemala
+- [JW Marriott Maldives Resort & Spa](https://arbitrica.com/blog/jw-marriott-maldives-resort-and-spa-lowest-price.html), Maldives: around $1,200 a night, 26% less from South Africa
+- [Sheraton Maldives Full Moon Resort & Spa](https://arbitrica.com/blog/sheraton-maldives-full-moon-resort-and-spa-lowest-price.html), Maldives: around $600 a night, 26% less from Paraguay
