@@ -328,6 +328,31 @@ function waitlistCredentials() {
 
 // Headers of the two columns added on 28-10-2026, written once per server start if the cells are empty.
 let extraHeadersChecked = false;
+// Sign-ups that values.append wrote from a later column (02-12-2026: the email landed in E, not A): moved back to A..M,
+// and the cells they took to the right of M cleared. A row counts only when A..D are empty and an email sits in B..E
+// with the sign-up's date right after it, so a row the team filled by hand is never touched.
+async function repairShiftedRows(sheets, sheetName) {
+  try {
+    const got = await sheets.spreadsheets.values.get({ spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!A:Q` });
+    const rows = got.data.values || [];
+    const data = [];
+    rows.forEach((r, i) => {
+      if (i === 0 || String(r[0] || '').trim()) return;
+      const at = [1, 2, 3, 4].find(c => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(r[c] || '').trim()) && /^\d{4}-\d{2}-\d{2}T/.test(String(r[c + 1] || '')));
+      if (at === undefined || r.slice(0, at).some(v => String(v || '').trim())) return;
+      const moved = r.slice(at, at + 13);
+      while (moved.length < 13) moved.push('');
+      const rest = r.slice(at + 13);
+      const out = moved.concat(new Array(4).fill(''));
+      rest.forEach((v, k) => { if (13 + k < 17 && String(v || '').trim()) out[13 + k] = ''; });
+      data.push({ range: `'${sheetName}'!A${i + 1}:Q${i + 1}`, values: [out] });
+    });
+    if (!data.length) return;
+    await sheets.spreadsheets.values.batchUpdate({ spreadsheetId: SPREADSHEET_ID, requestBody: { valueInputOption: 'RAW', data } });
+    console.log('[waitlist] moved', data.length, 'shifted sign-up row(s) back to column A');
+  } catch (e) { console.error('[waitlist] shifted-row repair failed:', e.message); }
+}
+
 async function ensureExtraHeaders(sheets, sheetName) {
   if (extraHeadersChecked) return;
   extraHeadersChecked = true;
@@ -460,11 +485,16 @@ app.post('/api/waitlist', async (req, res) => {
     const preferred = [SHEET_NAME, 'Waitlist', 'Sheet1'].filter(Boolean);
     const sheetName = preferred.find(t => sheetTitles.includes(t)) || sheetTitles[0];
 
-    const appendRes = await sheets.spreadsheets.values.append({
+    // The row is written at an explicit A..M range below the last used row (the user, 02-12-2026): values.append guessed
+    // the "table" from the sheet's layout and on 02-12-2026 began writing sign-ups from column E, not A.
+    await repairShiftedRows(sheets, sheetName);
+    const used = await sheets.spreadsheets.values.get({ spreadsheetId: SPREADSHEET_ID, range: `'${sheetName}'!A:Q` });
+    const nextRow = ((used.data.values || []).length) + 1;
+    const appendRes = { data: { updates: { updatedRange: `'${sheetName}'!A${nextRow}:M${nextRow}` } } };
+    await sheets.spreadsheets.values.update({
       spreadsheetId: SPREADSHEET_ID,
-      range: `'${sheetName}'!A:M`,
+      range: `'${sheetName}'!A${nextRow}:M${nextRow}`,
       valueInputOption: 'USER_ENTERED',
-      insertDataOption: 'INSERT_ROWS',
       requestBody: { values: [row] },
     });
 
