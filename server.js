@@ -228,7 +228,7 @@ app.get('/c/:tag/:dest', (req, res) => {
 // ── robots.txt ──
 app.get('/robots.txt', (req, res) => {
   res.type('text/plain');
-  res.send('User-agent: *\nAllow: /\nDisallow: /research/files/\nSitemap: https://arbitrica.com/sitemap.xml\n');
+  res.send('User-agent: *\nAllow: /\nDisallow: /research/files/\nSitemap: https://arbitrica.com/sitemap.xml\nSitemap: https://arbitrica.com/sitemap-hotels.xml\n');
 });
 
 // ── SEO: redirect /index.html → / to avoid duplicate content ──
@@ -697,7 +697,8 @@ app.listen(PORT, async () => {
   }
 });
 
-const INDEXNOW_KEY = '40673e15be9d875fb58af388e98ce574';
+// New key (02-12-2026): Bing answered 403 UserForbiddedToAccessSite for the old key 40673e15...; the old key file stays live.
+const INDEXNOW_KEY = '6383c6aba462a8f68574517ea455b06b';
 function pingIndexNow() {
   let xml = '';
   try { xml = fs.readFileSync(path.join(__dirname, 'sitemap.xml'), 'utf8'); } catch (e) { return console.error('IndexNow: no sitemap'); }
