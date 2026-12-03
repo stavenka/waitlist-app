@@ -403,7 +403,7 @@ let extInstalled=false,pendingNew=null;const INSTALL_LINE="For the **world's low
 async function newHotel(cont,hotel){state='start';pending=null;busy=true;document.body.classList.add('nofield');
   // From the find/recommend reply (the user, 29-11-2026): a new block, two lines, and "Enter hotel search details" first
   if(cont){await say(typeof cont==='string'?cont:"Enter details for your hotel search — and I'll start checking from 195 countries");await sleep(500);await say("Search on any other website — and I'll appear after you choose your room",{logo:false});await sleep(500);busy=false;
-    return chips([["Enter hotel search details",()=>manualNew(true)],["Search on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
+    return chips([["Enter your hotel details",()=>manualNew(true)],["Check your hotel on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
   // A hotel already named ("New search for Savoy Hotel"): the line names it (the user, 29-11-2026)
   // The line and the two buttons (the user, 03-12-2026): "Enter … details" first, "Check … on another website" second.
   await say(hotel?L("You can enter details for {0} yourself or just find it on any other website like Booking.com or Expedia (I wake up after you [u]choose your room[/u] there)",hotel):"You can enter your hotel details yourself or just find your hotel on any other website like Booking.com or Expedia (I wake up after you [u]choose your room[/u] there)");busy=false;
