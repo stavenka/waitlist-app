@@ -409,7 +409,7 @@ async function newHotel(cont,hotel){state='start';pending=null;busy=true;documen
   // A hotel already named ("New search for Savoy Hotel"): the line names it (the user, 29-11-2026)
   // The line and the two buttons (the user, 03-12-2026): "Enter … details" first, "Check … on another website" second.
   await say(hotel?L("You can enter details for {0} yourself or just view {0} on **any other website** like Booking.com (there I'll wake up on the page after you [u]choose your room[/u])",hotel):"You can enter your hotel details yourself or just view your hotel on **any other website** like Booking.com (there I'll wake up on the page after you [u]choose your room[/u])");busy=false;
-  chips([[hotel?L("Enter {0} details yourself",hotel):"Enter details yourself",()=>manualNew(true)],[hotel?L("View {0} on another website",hotel):"View your hotel on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
+  chips([[hotel?L("Enter {0} details yourself",hotel):"Enter details yourself",()=>manualNew(true,!!hotel)],[hotel?L("View {0} on another website",hotel):"View your hotel on another website",()=>{if(extInstalled)return searchLinks();installPrompt(INSTALL_LINE,'new')}]])}
 let newManual=false;
 function myCurrency(){const l=(navigator.language||'en-US');const r=(l.split('-')[1]||'').toUpperCase();
   const by={GB:'GBP',US:'USD',CA:'CAD',CH:'CHF',AU:'AUD',NZ:'NZD',IN:'INR',JP:'JPY',BR:'BRL',MX:'MXN',SE:'SEK',NO:'NOK',DK:'DKK',PL:'PLN',CZ:'CZK',HU:'HUF',TR:'TRY',AE:'AED',SG:'SGD',HK:'HKD',ZA:'ZAR',IL:'ILS',KR:'KRW',TH:'THB',MY:'MYR',ID:'IDR',PH:'PHP',SA:'SAR',CN:'CNY'};
@@ -436,8 +436,9 @@ async function step2Form(inner,go,onGo){busy=true;const m=await say("Great, let 
     if(onGo(v,segv,f.querySelector('.err'))===false)return;f.querySelectorAll('input,select,button').forEach(x=>x.disabled=true);f.style.opacity='.6'};
   (m.querySelector('.b')||m).appendChild(f);const mm=(m.closest&&m.closest('.msg'))||m;mm.style.scrollMarginTop='90px';setTimeout(()=>mm.scrollIntoView({behavior:'smooth',block:'start'}),120);busy=false;return f}
 const SEGIN=k=>'<div class="seg" data-k="'+k+'"><button type="button" data-v="Included">Included</button><button type="button" data-v="Not included">Not included</button></div>';
-async function manualNew(back){busy=true;state='manual';document.body.classList.add('nofield');
-  const m=await say("Enter the details of your hotel search:");
+async function manualNew(back,named){busy=true;state='manual';document.body.classList.add('nofield');
+  // After "Enter {hotel} details yourself": just "Enter the details" (the user, 03-12-2026)
+  const m=await say(named?"Enter the details":"Enter the details of your hotel search:");
   const f=step1Form('e.g. Hilton '+(searchCity?searchCity.replace(/[<"&]/g,''):'Paris Opera'),async s1=>{(m.querySelector('.b')||m).querySelectorAll('.chips,.links,.ordiv').forEach(x=>x.remove());
     const n=s1.adults,lp='Lowest-priced for\u00a0'+n+'\u00a0guest'+(n>1?'s':'');
     // Room (the user, 28-11 and 30-11-2026): the lowest-priced room for the guests, or a specific room chosen from the hotel's room list
