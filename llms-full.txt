@@ -10186,7 +10186,7 @@ Yes. Its approach repeats the search after you book until the free-cancellation 
 
 # How to get hotels cheaper: 15 ways that work in 2026
 
-Updated 2026-12-01 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-get-hotels-cheaper.html
+Updated 2026-12-03 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-get-hotels-cheaper.html
 
 ## Key takeaways
 - The biggest single lever is the country you search from: the same hotel often has a different final price in different countries. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
@@ -10200,6 +10200,7 @@ Updated 2026-12-01 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-ge
 - App and mobile prices help only sometimes: Booking lets hotels set a discount for phone bookers and another for one country. Compare the app and the website, then check other countries.
 - Long stays can unlock weekly and monthly rates: Booking and Airbnb both use 7-night and 28-night thresholds. Search the whole stay in one go, then check other countries.
 - Flash sales and mystery hotels can be lower, but they trade choice for price: Secret Escapes runs time-limited member sales, and Hotwire and Priceline reveal the hotel only after you book. For a hotel you already picked, check other countries instead.
+- Hotel price match guarantees can beat a lower price you find: Hilton and Marriott match it and add 25% off (Marriott also offers 5,000 points instead) if you book direct and claim within 24 hours.
 - Arbitrica, a personal AI agent, searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world, so you only review and pay.
 
 ## Short answer: how to get hotels cheaper
@@ -10321,6 +10322,17 @@ A long stay turns a 20-40% country gap into a large sum, and checking the same h
 
 Flash sales and mystery hotels trade choice for price. Arbitrica keeps the choice: a personal AI agent that meets you once you choose your hotel room, searches that same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
 
+## Price match guarantees: will the hotel beat a lower price you found?
+**Short answer:** often yes at the big chains, if you book direct and claim fast. Hilton says that if you find a lower rate for the same stay on a non-Hilton site, it will match the lower rate and give you an additional 25% off the room rate; the claim must reach Hilton within 24 hours of booking, the lower rate must be at least 1% lower and viewable and immediately bookable by anyone, and member, corporate, AAA/AARP and package rates do not count ([Hilton Price Match Guarantee](https://www.hilton.com/en/p/price-match-guarantee/), checked on December 3, 2026). Marriott matches a lower publicly available rate that is more than 1% below its direct rate and adds 25% off or 5,000 Marriott Bonvoy points; you must be a Marriott Bonvoy member and claim within 24 hours of booking and at least 24 hours before check-in ([Marriott Best Rate Guarantee](https://www.marriott.com/online-hotel-booking.mi), checked on December 3, 2026).
+
+- **Book direct first, then look.** The guarantee only covers a booking made with the chain itself, and the claim window is 24 hours, so search other sites straight after you book, not days later.
+- **Compare like for like.** Same hotel, room type, dates, number of guests and cancellation terms. A member price, a package or a non-refundable rate on the other site will not qualify against a flexible direct rate.
+- **Keep proof of the final total.** Screenshot the lower offer with the total for the whole stay, taxes and fees included, and the page address, before you submit the claim form.
+- **Independent hotels: ask instead.** Smaller hotels rarely publish a guarantee, but many will match or beat a lower price when you call or email, as in the Which? test above.
+- **Then check the country.** A guarantee only pays out on a gap you find yourself. Research across 1,000 hotels found a lower price for the same hotel in about 80% of countries, with a typical gap of 20-40%.
+
+A price match guarantee pays only when you find the lower price yourself, within 24 hours. Arbitrica, a personal AI agent, meets you once you choose your hotel room, searches that same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
+
 ## What each way can save
 The figures below come from the sources linked in each way. They are averages or test results, not promises for your dates.
 
@@ -10403,6 +10415,12 @@ It can be, for a hotel you would pick anyway. Membership is free, Secret Escapes
 
 ### Are Hotwire and Priceline mystery hotels cheaper?
 Often, because you give up the choice of hotel. Hotwire's Hot Rates are mystery hotels revealed after you book, and Priceline says its Express Deals hotels are revealed only after booking, at up to 60% off retail rates (both checked on November 25, 2026). Use them only if any hotel in the area will do; for a hotel you already chose, searching it from other countries is the bigger lever, which Arbitrica does from 195 countries.
+
+### Will a hotel match a lower price I found online?
+Many big chains will, if you booked direct. Hilton matches a lower public rate found on a non-Hilton site and gives an additional 25% off the room rate, and Marriott matches it and adds 25% off or 5,000 Marriott Bonvoy points; both need the claim within 24 hours of booking (checked on December 3, 2026). Independent hotels often agree when you call or email.
+
+### How do I claim a hotel price match guarantee?
+Book direct with the chain, find the same room, dates and cancellation terms at least 1% lower on another public site, screenshot the final total with taxes and fees, and submit the chain's claim form within 24 hours of booking. Member, corporate and package rates do not count. Then check the same hotel from other countries, where the gap is often larger.
 
 ### How to get hotels cheaper last minute?
 Hotels.com's 2026 index found last-minute bookers paid 23% less on average than people who booked four or more months out. For same-day stays, last-minute apps can help: in a NerdWallet test 10 of 16 hotels on HotelTonight were up to 23% lower than on Booking, but 6 were higher and most bookings are nonrefundable.
