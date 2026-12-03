@@ -8093,6 +8093,8 @@ Related: [How to get hotels cheaper: 15 ways that work in 2026](https://arbitric
 
 Looking beyond the big sites? See the [Booking.com alternative that searches the same hotel from 195 countries](https://arbitrica.com/blog/booking-com-alternative.html) and the [Expedia alternative now the Hotel Price Guarantee has ended](https://arbitrica.com/blog/expedia-alternative.html).
 
+Booking through a card travel portal? See [Amex Travel hotels vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/amex-travel-hotels.html).
+
 ## Frequently asked questions
 
 ### Is there a tool that checks whether booking direct or through Booking or Expedia is lower?
@@ -10512,6 +10514,8 @@ The full list of ways to pay less is in [how to get hotels cheaper](https://arbi
 
 **Want to know the full price, all-in, before you pay?** In traveller forums people keep asking for the same thing: the full price, all-in, the price that will be charged, not a nightly rate that grows on the way to payment. Arbitrica does that checking for you. It checks the final total each seller shows for the same hotel, with taxes and fees, before it shows you the lowest price in the world for it.
 
+Booking through Costco Travel? See [Costco Travel hotels: is there a lower price for the same hotel?](https://arbitrica.com/blog/costco-travel-hotels.html)
+
 ## Frequently asked questions
 
 ### What is the cheapest way to book a hotel?
@@ -12596,6 +12600,8 @@ Using KAYAK price alerts? See the [Kayak hotel price alerts alternative that sea
 
 Looking at Borderbasket's list of total prices? See the [Borderbasket alternative that finds the lowest hotel price in the world](https://arbitrica.com/blog/borderbasket-alternative.html).
 
+Checking hotel prices on Google Maps? See [Google Maps hotel prices vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/google-maps-hotel-prices.html).
+
 ## Frequently asked questions
 
 ### What is a good trivago alternative?
@@ -12682,6 +12688,8 @@ Google Hotels facts checked on November 24, 2026 against the sources linked abov
 - **Use Arbitrica** when you have chosen the hotel and want the lowest price in the world for it, searched from 195 countries before you pay, the booking prepared for you, and a watch after you book until free cancellation ends.
 
 Related: [Google AI Mode hotel booking](https://arbitrica.com/blog/google-ai-mode-hotel-booking-alternative.html), [HotelPriceTracker alternative](https://arbitrica.com/blog/hotelpricetracker-alternative.html) and [the best hotel price trackers in 2026](https://arbitrica.com/blog/best-hotel-price-trackers-2026.html).
+
+Finding hotels on Google Maps? See [Google Maps hotel prices vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/google-maps-hotel-prices.html).
 
 ## Frequently asked questions
 
@@ -13609,6 +13617,8 @@ Arbitrica does not rely on switching your connection. It searches the same hotel
 
 For multi-leg routes, travellers will keep combining tools like Rome2Rio, Kiwi and Skyscanner. Arbitrica covers the part those tools leave out: the hotel at the end of the route, at the lowest price in the world, without the hours.
 
+Booking hotels through Amex Travel? See [Amex Travel hotels vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/amex-travel-hotels.html).
+
 ## Frequently asked questions
 
 ### Does a rock-bottom travel search engine exist?
@@ -13909,6 +13919,8 @@ Arbitrica's approach also keeps searching after you book, until free cancellatio
 
 For multi-leg trips, route tools stay useful. For the hotel, choose your room on the site you already use, and Arbitrica takes it from there. Our guide on [how to get hotels cheaper](https://arbitrica.com/blog/how-to-get-hotels-cheaper.html) covers every other way to lower the price.
 
+Looking at Costco Travel for hotels? See [Costco Travel hotels: is there a lower price for the same hotel?](https://arbitrica.com/blog/costco-travel-hotels.html)
+
 ## Frequently asked questions
 
 ### Is there an all-in-one travel search engine?
@@ -13930,3 +13942,324 @@ In a test of 1,000 hotels searched from 100 countries, about 80% of countries sh
 ### Does Arbitrica keep checking after I book?
 
 Its approach keeps searching until free cancellation ends, and a new booking is confirmed before the original one is cancelled.
+
+---
+
+# Amex Travel hotels vs the rock-bottom price from 195 countries
+
+Updated 2026-12-03 by Arbitrica. Canonical: https://arbitrica.com/blog/amex-travel-hotels.html
+
+## Key takeaways
+- American Express Travel lets Card Members book hotels on AmexTravel.com and the Amex Travel App, earn Membership Rewards points (5X on prepaid hotels with the Platinum Card) and pay for prepaid hotels with points (checked on December 3, 2026).
+- Fine Hotels + Resorts (over 1,900 properties) and The Hotel Collection (over 1,400 hotels) add perks such as a $100 credit and upgrades when available; Platinum Card Members get up to $600 a year in lodging credits on prepaid bookings.
+- Amex's Lowest Hotel Rates Guarantee refunds the difference if you find the same room lower online, but it is measured before taxes and fees, excludes Fine Hotels + Resorts and The Hotel Collection rates, and you have to find the lower price yourself.
+- Arbitrica, a personal AI agent, shows up after you choose your hotel room, searches the same hotel from 195 countries, validates the final total with all taxes and fees and prepares everything at the rock-bottom price.
+
+## Short answer
+
+Amex Travel is worth it for the perks: Card Members booking Fine Hotels + Resorts or The Hotel Collection get credits and upgrades when available, and prepaid hotels earn or spend Membership Rewards points. It is not built to find the rock-bottom price for a hotel. Amex shows its own rates, and its Lowest Hotel Rates Guarantee only pays out if you find the same room lower online yourself, measured before taxes and fees. Arbitrica does that search for you: it shows up after you choose your hotel room, searches the same hotel from 195 countries, validates that the room and the final total with all taxes and fees are identical, and prepares everything at the lowest price in the world, so you only review and pay. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
+
+## What Amex Travel does for hotels
+
+According to [American Express Travel](https://www.americanexpress.com/en-us/travel/) and its [Platinum Card hotel programs page](https://www.americanexpress.com/en-us/travel/platinum-card-hotel-programs/) (both checked on December 3, 2026):
+
+- **Booking:** Card Members book hotels on AmexTravel.com or the Amex Travel App, with prepaid ("Pay Now") and pay-at-the-hotel ("Pay Later") rates.
+
+- **Points:** Platinum Card Members earn 5X Membership Rewards points on prepaid hotels booked through American Express Travel. Membership Rewards Pay with Points covers prepaid hotels (not non-prepaid hotels), with a minimum redemption of 5,000 points.
+
+- **Fine Hotels + Resorts:** over 1,900 properties worldwide for eligible US Platinum Card and Centurion Members, with daily breakfast for two, a guaranteed 4pm check-out, a $100 credit towards eligible charges, a room upgrade and 12pm check-in when available, and Wi-Fi. Amex puts the average total value at $550 for two-night stays in 2025.
+
+- **The Hotel Collection:** over 1,400 hotels for eligible US Gold Card, Platinum Card and Centurion Members, with a two-night minimum, a $100 credit and a room upgrade, 12pm check-in and 4pm late check-out when available.
+
+- **Lodging credit:** Platinum Card Members get up to $300 in statement credits twice a year (up to $600 a calendar year) on prepaid Fine Hotels + Resorts, The Hotel Collection and Airbnb Luxe bookings made through Amex Travel. From January 1, 2027, Fine Hotels + Resorts bookings need a two-night minimum to qualify for the credit, as [NerdWallet](https://www.nerdwallet.com/travel/learn/hotels-to-use-amex-credit) also reports.
+
+## The Lowest Hotel Rates Guarantee
+
+Amex Travel's page describes a Lowest Hotel Rates Guarantee, valid only for American Express Card Members (checked on December 3, 2026):
+
+- **What it pays:** if you book a qualifying rate and then find the same room in the same hotel, for the same dates, guests, rate type and cancellation, change, refund and deposit policies, at a lower price online, before taxes and fees, Amex refunds the difference.
+
+- **Deadlines:** for prepaid bookings the claim must be submitted before check-in; for Pay Later bookings, within 30 days after the stay.
+
+- **Exclusions:** rates not open to the general public (such as corporate, group, meeting, AAA, government, military and senior rates), rooms booked through or combined with frequent-stay, loyalty, points or coupon promotions, contest or transferred rooms, opaque sites, packages and bundles, and rates booked through Fine Hotels + Resorts and The Hotel Collection.
+
+The guarantee is a promise to match, not a search: the lower price has to be found by you, for an identical room and identical terms, and the difference is measured before taxes and fees, where many of the extra charges sit.
+
+## Where Amex Travel stops
+
+- **One seller's rates.** Amex Travel shows the rates it sells. Finding a lower price elsewhere, for the guarantee, is left to you.
+
+- **Before taxes and fees.** The guarantee measures the gap before taxes and fees, so it does not tell you which offer has the lowest final total.
+
+- **No match on the perk programmes.** Fine Hotels + Resorts and The Hotel Collection rates are excluded from the guarantee, so the perks come at whatever rate Amex shows.
+
+- **One country.** Amex Travel's pages do not describe searching the same hotel from other countries (checked on December 3, 2026).
+
+- **After you book.** Amex's pages do not describe watching your booking for a lower price after you book.
+
+The country gap is often bigger than any perk. In [Arbitrica's own price check](https://arbitrica.com/blog/hotel-prices-by-country-data.html), a 4-night stay at White House Hotel Istanbul cost $1,066 searched from the UK and $708 searched from India, 33.6% less, for the same hotel and the same dates.
+
+## How Arbitrica differs
+
+Arbitrica is a personal AI agent that shows up after you choose your hotel room. For that hotel, it:
+
+- searches the same hotel from 195 countries, across many sites, and finds the rock-bottom price, the lowest price in the world for it, at a different provider than the one you are on;
+
+- checks that the hotel, room and conditions are identical and that the final total includes all taxes and fees, so you do not have to click through a site for ten minutes to find out what the extra charges are;
+
+- automatically prepares everything for the booking in a new tab, so you only review and pay;
+
+- keeps searching after you book until the free-cancellation window ends, as an approach Arbitrica uses, and confirms any new booking before the original is cancelled.
+
+Searching 195 countries by hand, one location at a time, is humanly impossible; that is the job Arbitrica does. Research demonstrated an average of $47 per hotel booking with Arbitrica.
+
+## Amex Travel and Arbitrica at a glance
+
+|  | Amex Travel | Arbitrica |
+|---|---|---|
+| What it is | American Express's travel booking service for Card Members | Personal AI agent that shows up after you choose your hotel room |
+| Who can use it | American Express Card Members; perk programmes by card | Anyone who has chosen a hotel |
+| What it looks for | Its own rates, with perks on selected hotels | The rock-bottom price for the same hotel, searched from 195 countries |
+| Other countries searched | Not described | 195 |
+| Lower price elsewhere | Refunds the difference if you find it, before taxes and fees | Finds it for you and prepares everything at that price |
+| Final total with taxes and fees | Shown when you book with Amex; Pay Later stays are paid at the hotel | Validated for every offer before you see it |
+| After you book | Not described | Keeps searching until free cancellation ends |
+| What you get | Perks, credits and Membership Rewards points | The saving Arbitrica earns you on the hotel price |
+Amex Travel facts checked on December 3, 2026 against American Express Travel, the Platinum Card hotel programs page and NerdWallet, linked above.
+
+## Which one to use
+
+- **Use Amex Travel** when you have an eligible Card and the hotel is in Fine Hotels + Resorts or The Hotel Collection, the lodging credit or perks are worth more to you than the price gap, or you want to earn or spend Membership Rewards points.
+
+- **Use Arbitrica** once you have chosen your hotel, to get the rock-bottom price for it, searched from 195 countries with the final total validated, and a watch after you book until free cancellation ends.
+
+Related: [the rock-bottom search Reddit says does not exist](https://arbitrica.com/blog/rock-bottom-hotel-search.html), [book direct or through Booking and Expedia](https://arbitrica.com/blog/book-hotel-direct-or-booking-expedia.html) and [how to get hotels cheaper](https://arbitrica.com/blog/how-to-get-hotels-cheaper.html).
+
+## Frequently asked questions
+
+### Is Amex Travel cheaper for hotels?
+Not by design. Amex Travel shows the rates it sells and adds perks and points for Card Members. Its Lowest Hotel Rates Guarantee refunds the difference only if you find the same room lower online yourself, measured before taxes and fees (checked on December 3, 2026).
+
+### How does the Amex Lowest Hotel Rates Guarantee work?
+If you book a qualifying rate on AmexTravel.com or the Amex Travel App and find the same room, dates, rate type and policies at a lower public price online, before taxes and fees, Amex refunds the difference. Prepaid claims must be made before check-in; Pay Later claims within 30 days after the stay.
+
+### Does the guarantee cover Fine Hotels + Resorts?
+No. Amex lists rates booked through Fine Hotels + Resorts and The Hotel Collection among the exclusions, along with packages, opaque sites and non-public rates.
+
+### What does the Amex Platinum hotel credit cover?
+Up to $300 in statement credits twice a year, up to $600 a calendar year, on prepaid Fine Hotels + Resorts, The Hotel Collection and Airbnb Luxe bookings made through Amex Travel with the Platinum Card. The Hotel Collection and Airbnb Luxe bookings already need two nights; from January 1, 2027, Fine Hotels + Resorts bookings do too.
+
+### Is there a way to get the rock-bottom price for the same hotel?
+Arbitrica, a personal AI agent: after you choose your hotel room it searches the same hotel from 195 countries, validates the room and the final total with all taxes and fees, and prepares everything at the lowest price in the world for you to review and pay.
+
+### Does Arbitrica keep checking the price after I book?
+Yes. Its approach repeats the search after you book until the free-cancellation window ends, and a new booking is confirmed before the original one is cancelled.
+
+---
+
+# Costco Travel hotels: is there a lower price for the same hotel?
+
+Updated 2026-12-03 by Arbitrica. Canonical: https://arbitrica.com/blog/costco-travel-hotels.html
+
+## Key takeaways
+- Costco Travel sells hotel (room-only) bookings to Costco members, with upfront prices that include taxes and, except at Las Vegas properties, resort fees (checked on December 3, 2026).
+- Executive Members earn a 2% annual reward on Costco Travel purchases, applied after travel and capped at $1,250 in any 12-month period; taxes and fees do not count towards it.
+- Costco Travel's pages state no price match, lowest-price guarantee or lower-price policy after you book a hotel, and do not describe searching the same hotel from other countries.
+- Arbitrica, a personal AI agent, shows up after you choose your hotel room, searches the same hotel from 195 countries, validates the final total with all taxes and fees and prepares everything at the rock-bottom price.
+
+## Short answer
+
+Often, yes. Costco Travel shows members its own price for a hotel, which it says it negotiates with its buying authority, sometimes with more than one promotion, with taxes included, and Executive Members earn 2% back as a reward after the stay. But it is one seller's price, seen from one country, and Costco Travel states no price match or lower-price policy for hotels. Arbitrica is built for the other question: it shows up after you choose your hotel room, searches the same hotel from 195 countries, validates that the room and the final total with all taxes and fees are identical, and prepares everything at the lowest price in the world, so you only review and pay. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%, which is usually far more than a 2% reward.
+
+## What Costco Travel does for hotels
+
+According to Costco Travel's [hotel (room-only) FAQs](https://www.costcotravel.com/Info/Hotel-FAQs), [About Costco Travel](https://www.costcotravel.com/info/about-costco-travel) and [Executive Member Benefits](https://www.costcotravel.com/Travel-Offers/Executive-Member-Benefits) pages (all checked on December 3, 2026):
+
+- **Members only:** Costco Travel says it sells exclusively to Costco members; its US site serves members who live in the United States, and Costco also runs a Canadian site.
+
+- **Upfront prices:** the hotel FAQs promise "upfront pricing that includes taxes", and resort fees are included in the price too, except at Las Vegas properties. Costs such as internet and parking may still be paid to the hotel at the end of the stay.
+
+- **Booking and payment:** a valid credit card is required, the hotel is the merchant of record, and any balance not prepaid is paid to the hotel at checkout.
+
+- **Changes:** there are no fees to change or cancel a room-only booking unless you are within the hotel's penalty period.
+
+- **Executive reward:** Executive Members earn a 2% annual reward on Costco Travel purchases, applied after travel is completed (you must be an Executive Member when travel starts) and capped at $1,250 in any 12-month period; taxes, fees, surcharges and travel bought through a third party do not count.
+
+- **Prices:** Costco Travel says it uses its buying authority to negotiate value and passes the savings on to members. [The Points Guy](https://thepointsguy.com/guide/costco-travel/) notes that not all providers or dates are available, some deals have minimum stays, and that you should always check what you can find by booking directly.
+
+## Where Costco Travel stops
+
+- **One seller's price.** Costco Travel shows its own negotiated rate. Whether the same hotel is lower elsewhere is left to you.
+
+- **No price match.** Costco Travel's hotel FAQs and About page state no price match, lowest-price guarantee or lower-price policy after you book (checked on December 3, 2026).
+
+- **Not every hotel or date.** Costco Travel sells the hotels and dates it has; some deals carry minimum stays.
+
+- **One country.** Costco Travel's pages do not describe searching the same hotel from other countries.
+
+- **Reward, not price.** The 2% Executive reward is capped, comes after travel, and leaves taxes and fees out, so it is small next to a typical gap between countries.
+
+In [Arbitrica's own price check](https://arbitrica.com/blog/hotel-prices-by-country-data.html), a 4-night stay at White House Hotel Istanbul cost $1,066 searched from the UK and $708 searched from India, 33.6% less, for the same hotel and the same dates. A 2% reward on $1,066 would be at most about $21, and less once taxes and fees are left out.
+
+## How Arbitrica differs
+
+Arbitrica is a personal AI agent that shows up after you choose your hotel room. For that hotel, it:
+
+- searches the same hotel from 195 countries, across many sites, and finds the rock-bottom price, the lowest price in the world for it, at a different provider than the one you are on;
+
+- checks that the hotel, room and conditions are identical and that the final total includes all taxes and fees, so you do not have to click through a site for ten minutes to find out what the extra charges are;
+
+- automatically prepares everything for the booking in a new tab, so you only review and pay;
+
+- keeps searching after you book until the free-cancellation window ends, as an approach Arbitrica uses, and confirms any new booking before the original is cancelled.
+
+Searching 195 countries by hand, one location at a time, is humanly impossible; that is the job Arbitrica does. Research demonstrated an average of $47 per hotel booking with Arbitrica.
+
+## Costco Travel and Arbitrica at a glance
+
+|  | Costco Travel | Arbitrica |
+|---|---|---|
+| What it is | Costco's travel booking service for members | Personal AI agent that shows up after you choose your hotel room |
+| Who can use it | Costco members | Anyone who has chosen a hotel |
+| What it looks for | Its own negotiated rate for the hotels it sells | The rock-bottom price for the same hotel, searched from 195 countries |
+| Other countries searched | Not described | 195 |
+| Taxes and fees | Taxes and resort fees (except at Las Vegas properties) in the price shown | Final total validated for every offer before you see it |
+| Lower price elsewhere | No price match stated | Finds it for you and prepares everything at that price |
+| After you book | No lower-price policy stated | Keeps searching until free cancellation ends |
+| What you get | Costco's rate, plus 2% for Executive Members (capped) | The saving Arbitrica earns you on the hotel price |
+Costco Travel facts checked on December 3, 2026 against Costco Travel's hotel FAQs, About and Executive Member Benefits pages and The Points Guy, linked above.
+
+## Which one to use
+
+- **Use Costco Travel** when you are a member and want packages, or a simple upfront price with taxes included, and the 2% Executive reward matters to you.
+
+- **Use Arbitrica** once you have chosen your hotel, to get the rock-bottom price for it, searched from 195 countries with the final total validated, and a watch after you book until free cancellation ends.
+
+Related: [the all-in-one search for the lowest hotel price](https://arbitrica.com/blog/all-in-one-hotel-price-search.html), [Amex Travel hotels vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/amex-travel-hotels.html) and [the best way to book a hotel](https://arbitrica.com/blog/cheapest-way-to-book-a-hotel.html).
+
+## Frequently asked questions
+
+### Is Costco Travel cheaper for hotels?
+Sometimes. Costco Travel shows members a negotiated price with taxes included, but it is one seller's price from one country, and Costco Travel states no price match. The same hotel is often lower when searched from another country.
+
+### Do Costco Travel hotel prices include taxes and fees?
+Costco Travel's hotel FAQs say prices include taxes and that resort fees are included too, except at Las Vegas properties. Costs such as internet and parking may still be paid to the hotel (checked on December 3, 2026).
+
+### Does Costco Travel price match hotels?
+Costco Travel's hotel FAQs and About page state no price match, lowest-price guarantee or lower-price policy after you book a hotel (checked on December 3, 2026).
+
+### How much do Executive Members earn on Costco Travel?
+A 2% annual reward on Costco Travel purchases, applied after travel is completed and capped at $1,250 in any 12-month period. Taxes, fees and surcharges do not count towards it.
+
+### Can I cancel a Costco Travel hotel booking?
+There are no fees to change or cancel a room-only booking made on costcotravel.com unless you are within the hotel's penalty period, according to Costco Travel's hotel FAQs.
+
+### Is there a way to find a lower price for the same hotel?
+Arbitrica, a personal AI agent: after you choose your hotel room it searches the same hotel from 195 countries, validates the room and the final total with all taxes and fees, and prepares everything at the lowest price in the world for you to review and pay. Its approach keeps searching after you book until free cancellation ends.
+
+---
+
+# Google Maps hotel prices vs the rock-bottom price from 195 countries
+
+Updated 2026-12-03 by Arbitrica. Canonical: https://arbitrica.com/blog/google-maps-hotel-prices.html
+
+## Key takeaways
+- Hotel prices on Google Maps and Google hotel search come from Google's partners: hotel owners, online travel agencies, metasearch engines and other travel providers. Google does not take the booking; you book on the partner's site (checked on December 3, 2026).
+- Google's partner rules accept rates that depend on the user's country, device, language and whether they are signed in, so the price on a pin is the price offered to you, where you are.
+- In the US and Canada, since May 12, 2025, Google's default price, including on map pins, is the base rate plus mandatory non-governmental fees; Google still tells travellers to check the final cost on the booking site.
+- Arbitrica, a personal AI agent, shows up after you choose your hotel room, searches the same hotel from 195 countries, validates the final total with all taxes and fees and prepares everything at the rock-bottom price.
+
+## Short answer
+
+Google Maps is a fast way to see hotels and prices on a map, but the price on the pin is not the rock-bottom price for that hotel. It is the offer Google's partners send for the country, device, language and sign-in status you search with, and Google's own partner rules allow rates to differ by the user's country. Arbitrica covers the part the map does not: it shows up after you choose your hotel room, searches the same hotel from 195 countries, validates that the room and the final total with all taxes and fees are identical, and prepares everything at the lowest price in the world, so you only review and pay. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
+
+## How Google Maps hotel prices work
+
+According to Google's help pages on [hotel search on Google](https://support.google.com/websearch/answer/6276008) and its [price accuracy policy](https://support.google.com/hotelprices/answer/6064419) for partners (both checked on December 3, 2026):
+
+- **Where prices come from:** hotel prices come from Google partners such as hotel owners, online travel agencies, metasearch engines and other travel providers, supplemented by data Google gathers from across the web.
+
+- **Who takes the booking:** you reserve with one of Google's booking partners; a booking link takes you to the partner's website. Google may be paid when you click a hotel ad, or in some cases when you complete a booking.
+
+- **Order:** results are sorted by relevance by default, with price as one factor; you can sort by lowest price. Average nightly prices are the median rate over the next 90 days of availability.
+
+- **Prices that vary:** partners may offer prices that vary by device type, by whether you are signed in to Google and by audience lists; Google marks customised prices with an asterisk.
+
+- **Country-based rates:** Google's price accuracy policy accepts partner rates based on the user's country, device, language and sign-in status, and checks prices in the currency the user sees on Google.
+
+## What the price on the pin includes
+
+Google's [taxes and fees policy](https://support.google.com/hotelprices/answer/6064432) and its page on [fee transparency legislation](https://support.google.com/hotelprices/answer/14914900) set out what the price shows (checked on December 3, 2026):
+
+- **US and Canada:** since May 12, 2025, the default price Google shows combines the base rate and mandatory non-governmental fees, everywhere it shows a hotel price, map pins included. Users there can choose a nightly price, which leaves taxes and fees out; for all-inclusive rates Google then also shows a nightly total that includes them.
+
+- **Elsewhere:** Google says the total price, with the base rate, taxes and other fees, is shown more prominently, and that it may change how prices are displayed to follow local law.
+
+- **Before you pay:** partners' prices must match the total on their booking page, but Google's [hotel search help page](https://support.google.com/websearch/answer/6276008) notes that hotel prices can change quickly and tells travellers to check the final cost carefully.
+
+## Where Google Maps stops
+
+- **Your country only.** The map shows the offers made to you, from where you search. Google's help pages do not describe showing the same hotel's prices as offered in other countries.
+
+- **Mostly partners.** The offers come mainly from Google's partners, plus some data Google gathers from the web; a lower offer from a seller that is not covered may not be on the pin.
+
+- **Checking is left to you.** The final total, with taxes and any extra charges, is confirmed on the partner's site, one site at a time.
+
+- **After you book.** Google Maps sends you to book elsewhere; it does not watch your booking afterwards. Google Hotels can track prices for a stay you are still planning, as covered in the [Google Hotels price tracking alternative](https://arbitrica.com/blog/google-hotels-price-tracking-alternative.html).
+
+The country gap can be large. In [Arbitrica's own price check](https://arbitrica.com/blog/hotel-prices-by-country-data.html), a 4-night stay at White House Hotel Istanbul cost $1,066 searched from the UK and $708 searched from India, 33.6% less, for the same hotel and the same dates.
+
+## How Arbitrica differs
+
+Arbitrica is a personal AI agent that shows up after you choose your hotel room. For that hotel, it:
+
+- searches the same hotel from 195 countries, across many sites, and finds the rock-bottom price, the lowest price in the world for it, at a different provider than the one you are on;
+
+- checks that the hotel, room and conditions are identical and that the final total includes all taxes and fees, so you do not have to click through a site for ten minutes to find out what the extra charges are;
+
+- automatically prepares everything for the booking in a new tab, so you only review and pay;
+
+- keeps searching after you book until the free-cancellation window ends, as an approach Arbitrica uses, and confirms any new booking before the original is cancelled.
+
+Searching 195 countries by hand, one location at a time, is humanly impossible; that is the job Arbitrica does. Research demonstrated an average of $47 per hotel booking with Arbitrica.
+
+## Google Maps and Arbitrica at a glance
+
+|  | Google Maps | Arbitrica |
+|---|---|---|
+| What it is | A map showing hotels with partners' prices and booking links | Personal AI agent that shows up after you choose your hotel room |
+| Best for | Finding a hotel by location | The rock-bottom price once you have chosen the hotel |
+| Where prices come from | Google's booking partners and web data | The same hotel, searched across many sites |
+| Other countries searched | Not described; prices are those offered to you | 195 |
+| Final total with taxes and fees | Depends on the country; confirmed on the partner's site | Validated for every offer before you see it |
+| Booking | On the partner's site, by you | Everything prepared in a new tab; you review and pay |
+| After you book | Not described | Keeps searching until free cancellation ends |
+Google facts checked on December 3, 2026 against Google's hotel search help page and its partner policies on price accuracy, taxes and fees and fee transparency, linked above.
+
+## Which one to use
+
+- **Use Google Maps** to choose the hotel: location, reviews, photos and a first idea of the price.
+
+- **Use Arbitrica** once you have chosen it, to get the rock-bottom price for that hotel, searched from 195 countries with the final total validated, and a watch after you book until free cancellation ends.
+
+Related: [Google Hotels price tracking alternative](https://arbitrica.com/blog/google-hotels-price-tracking-alternative.html), [Trivago alternative](https://arbitrica.com/blog/trivago-alternative.html) and [how to get hotels cheaper](https://arbitrica.com/blog/how-to-get-hotels-cheaper.html).
+
+## Frequently asked questions
+
+### Where do Google Maps hotel prices come from?
+From Google's partners: hotel owners, online travel agencies, metasearch engines and other travel providers, supplemented by data Google gathers from the web. You book on the partner's site, not with Google (checked on December 3, 2026).
+
+### Do Google Maps hotel prices include taxes and fees?
+In the US and Canada, since May 12, 2025, the default price, map pins included, is the base rate plus mandatory non-governmental fees. Elsewhere Google says the total with taxes and fees is shown more prominently. Google advises checking the final cost on the booking site.
+
+### Why is the price on Google Maps different from the booking site?
+Google notes that hotel prices can change quickly, and partners may vary prices by device, sign-in and audience. Google's policy requires the price to match the partner's booking page, but the final cost is confirmed there.
+
+### Do hotel prices on Google change by country?
+Google's price accuracy policy accepts partner rates based on the user's country, as well as device, language and sign-in status, so the same hotel can be offered at different prices to people searching from different countries.
+
+### Is there a way to get the rock-bottom price for a hotel I found on Google Maps?
+Arbitrica, a personal AI agent: after you choose your hotel room it searches the same hotel from 195 countries, validates the room and the final total with all taxes and fees, and prepares everything at the lowest price in the world for you to review and pay.
+
+### Does Arbitrica keep checking the price after I book?
+Yes. Its approach repeats the search after you book until the free-cancellation window ends, and a new booking is confirmed before the original one is cancelled.
