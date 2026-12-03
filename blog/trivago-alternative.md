@@ -71,6 +71,8 @@ Using KAYAK price alerts? See the [Kayak hotel price alerts alternative that sea
 
 Looking at Borderbasket's list of total prices? See the [Borderbasket alternative that finds the lowest hotel price in the world](https://arbitrica.com/blog/borderbasket-alternative.html).
 
+Checking hotel prices on Google Maps? See [Google Maps hotel prices vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/google-maps-hotel-prices.html).
+
 ## Frequently asked questions
 
 ### What is a good trivago alternative?

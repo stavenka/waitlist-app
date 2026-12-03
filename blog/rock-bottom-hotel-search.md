@@ -66,6 +66,8 @@ Arbitrica does not rely on switching your connection. It searches the same hotel
 
 For multi-leg routes, travellers will keep combining tools like Rome2Rio, Kiwi and Skyscanner. Arbitrica covers the part those tools leave out: the hotel at the end of the route, at the lowest price in the world, without the hours.
 
+Booking hotels through Amex Travel? See [Amex Travel hotels vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/amex-travel-hotels.html).
+
 ## Frequently asked questions
 
 ### Does a rock-bottom travel search engine exist?

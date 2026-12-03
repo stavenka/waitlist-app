@@ -62,6 +62,8 @@ Google Hotels facts checked on November 24, 2026 against the sources linked abov
 
 Related: [Google AI Mode hotel booking](https://arbitrica.com/blog/google-ai-mode-hotel-booking-alternative.html), [HotelPriceTracker alternative](https://arbitrica.com/blog/hotelpricetracker-alternative.html) and [the best hotel price trackers in 2026](https://arbitrica.com/blog/best-hotel-price-trackers-2026.html).
 
+Finding hotels on Google Maps? See [Google Maps hotel prices vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/google-maps-hotel-prices.html).
+
 ## Frequently asked questions
 
 ### What is a good alternative to Google Hotels price tracking?

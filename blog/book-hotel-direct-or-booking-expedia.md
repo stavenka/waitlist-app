@@ -71,6 +71,8 @@ Related: [How to get hotels cheaper: 15 ways that work in 2026](https://arbitric
 
 Looking beyond the big sites? See the [Booking.com alternative that searches the same hotel from 195 countries](https://arbitrica.com/blog/booking-com-alternative.html) and the [Expedia alternative now the Hotel Price Guarantee has ended](https://arbitrica.com/blog/expedia-alternative.html).
 
+Booking through a card travel portal? See [Amex Travel hotels vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/amex-travel-hotels.html).
+
 ## Frequently asked questions
 
 ### Is there a tool that checks whether booking direct or through Booking or Expedia is lower?

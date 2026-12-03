@@ -44,6 +44,8 @@ The full list of ways to pay less is in [how to get hotels cheaper](https://arbi
 
 **Want to know the full price, all-in, before you pay?** In traveller forums people keep asking for the same thing: the full price, all-in, the price that will be charged, not a nightly rate that grows on the way to payment. Arbitrica does that checking for you. It checks the final total each seller shows for the same hotel, with taxes and fees, before it shows you the lowest price in the world for it.
 
+Booking through Costco Travel? See [Costco Travel hotels: is there a lower price for the same hotel?](https://arbitrica.com/blog/costco-travel-hotels.html)
+
 ## Frequently asked questions
 
 ### What is the cheapest way to book a hotel?

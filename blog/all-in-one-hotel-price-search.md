@@ -57,6 +57,8 @@ Arbitrica's approach also keeps searching after you book, until free cancellatio
 
 For multi-leg trips, route tools stay useful. For the hotel, choose your room on the site you already use, and Arbitrica takes it from there. Our guide on [how to get hotels cheaper](https://arbitrica.com/blog/how-to-get-hotels-cheaper.html) covers every other way to lower the price.
 
+Looking at Costco Travel for hotels? See [Costco Travel hotels: is there a lower price for the same hotel?](https://arbitrica.com/blog/costco-travel-hotels.html)
+
 ## Frequently asked questions
 
 ### Is there an all-in-one travel search engine?
