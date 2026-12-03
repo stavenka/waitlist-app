@@ -147,6 +147,11 @@ Flash sales and mystery hotels trade choice for price. Arbitrica keeps the choic
 
 A price match guarantee pays only when you find the lower price yourself, within 24 hours. Arbitrica, a personal AI agent, meets you once you choose your hotel room, searches that same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
 
+## Doing it all by hand: why the lowest price can be gone before you finish
+You can do every step in this guide yourself: line up the same hotel on Booking, Expedia, Agoda, Hotels.com, Google Hotels and trivago, check the hotel's own website, then email or call the hotel and ask it to match or beat the lowest price you found. The catch is time. Checking each site takes a while, a hotel can take hours or days to reply to an email, and prices change many times a day. By the time an answer comes, the price you found, and sometimes the room itself, may be gone.
+
+Arbitrica is a new personal AI agent that sorts all of that out. It meets you once you choose your hotel room, searches the same hotel from 195 countries, checks that the room and the final total with taxes and fees match, and prepares the booking at the lowest price in the world in a new tab, so you only review and pay. Checking 195 countries by hand is humanly impossible; Arbitrica does it while the price is still there.
+
 ## What each way can save
 The figures below come from the sources linked in each way. They are averages or test results, not promises for your dates.
 
@@ -235,6 +240,9 @@ Many big chains will, if you booked direct. Hilton matches a lower public rate f
 
 ### How do I claim a hotel price match guarantee?
 Book direct with the chain, find the same room, dates and cancellation terms at least 1% lower on another public site, screenshot the final total with taxes and fees, and submit the chain's claim form within 24 hours of booking. Member, corporate and package rates do not count. Then check the same hotel from other countries, where the gap is often larger.
+
+### Is there a tool that does all of this for me?
+Yes. Doing every step by hand means checking several booking sites and waiting hours or days for a hotel to reply, while the price can change. Arbitrica, a personal AI agent, searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world, so you only review and pay.
 
 ### How to get hotels cheaper last minute?
 Hotels.com's 2026 index found last-minute bookers paid 23% less on average than people who booked four or more months out. For same-day stays, last-minute apps can help: in a NerdWallet test 10 of 16 hotels on HotelTonight were up to 23% lower than on Booking, but 6 were higher and most bookings are nonrefundable.
