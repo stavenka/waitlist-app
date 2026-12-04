@@ -10851,6 +10851,8 @@ Related: [OneAir alternative](https://arbitrica.com/blog/oneair-alternative.html
 
 Also considering Gondola? See the [Gondola alternative that also searches the same hotel from 195 countries](https://arbitrica.com/blog/gondola-alternative.html).
 
+Looking for the AutoSlash routine for hotels? See [Autoslash for hotels: book, keep watching, rebook at the rock-bottom price](https://arbitrica.com/blog/autoslash-for-hotels.html).
+
 ## Frequently asked questions
 
 ### What is a good HotelSlash alternative?
@@ -13619,6 +13621,8 @@ For multi-leg routes, travellers will keep combining tools like Rome2Rio, Kiwi a
 
 Booking hotels through Amex Travel? See [Amex Travel hotels vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/amex-travel-hotels.html).
 
+Planning the route first? See [Rome2Rio finds the route. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/rome2rio-hotels.html) and [Kiwi.com finds the flight. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/kiwi-com-hotels.html)
+
 ## Frequently asked questions
 
 ### Does a rock-bottom travel search engine exist?
@@ -13692,6 +13696,8 @@ Arbitrica's approach also keeps searching after you book, until free cancellatio
 **Short answer:** on almost any stay, because a 20-40% gap on the same room is real money.
 
 The gap matters most on long stays, expensive cities and business trips, where a few percent is already a meaningful amount. A refundable rate adds a second chance: if the price drops later, the booking can be replaced before free cancellation ends. Our guide on [rebooking a hotel at a lower price](https://arbitrica.com/blog/rebook-hotel-at-lower-price.html) explains how that works.
+
+Flying with Kiwi.com? See [Kiwi.com finds the flight. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/kiwi-com-hotels.html)
 
 ## Frequently asked questions
 
@@ -13920,6 +13926,8 @@ Arbitrica's approach also keeps searching after you book, until free cancellatio
 For multi-leg trips, route tools stay useful. For the hotel, choose your room on the site you already use, and Arbitrica takes it from there. Our guide on [how to get hotels cheaper](https://arbitrica.com/blog/how-to-get-hotels-cheaper.html) covers every other way to lower the price.
 
 Looking at Costco Travel for hotels? See [Costco Travel hotels: is there a lower price for the same hotel?](https://arbitrica.com/blog/costco-travel-hotels.html)
+
+Planning the route on Rome2Rio? See [Rome2Rio finds the route. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/rome2rio-hotels.html)
 
 ## Frequently asked questions
 
@@ -14371,3 +14379,324 @@ Member discounts are legal. The EU has required sellers to disclose personalised
 ### Is the same hotel lower when searched from another country?
 
 Often. In a test of 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price, with a typical gap of 20-40%. Arbitrica searches the same hotel from 195 countries and prepares everything at the lowest price in the world.
+
+---
+
+# Autoslash for hotels: book, keep watching, rebook at the rock-bottom price
+
+Updated 2026-12-04 by Arbitrica. Canonical: https://arbitrica.com/blog/autoslash-for-hotels.html
+
+## Key takeaways
+- AutoSlash, founded by Jonathan Weinberg in 2010, finds car rental rates with its database of coupons and discount codes plus the memberships you hold, such as Costco or AAA, and emails you when the price of your rental drops (checked on December 4, 2026).
+- It also tracks rentals booked on other websites, but it does not rebook or cancel for you: you book the lower rate and cancel the old reservation yourself, and the tracked booking needs to be refundable.
+- AutoSlash does not cover hotels. The same team runs HotelSlash, a members-only hotel service that monitors prices for your stay after you book and alerts you to a better deal.
+- Arbitrica, a personal AI agent, does the AutoSlash job for hotels from a lower starting point: it searches the same hotel from 195 countries, validates the final total with all taxes and fees, prepares everything at the rock-bottom price and keeps searching after you book until free cancellation ends.
+
+## Short answer
+
+There is no AutoSlash for hotels from AutoSlash itself: its site covers car rentals, and its team's hotel service is HotelSlash, a members-only rate club. The AutoSlash routine, book, keep watching, rebook when the price drops, is the job Arbitrica does for hotels, with one difference at the start. Before you book, it searches the same hotel from 195 countries and finds the rock-bottom price, the lowest price in the world for it, validates that the room and the final total with all taxes and fees are identical, and prepares everything so you only review and pay. After you book, its approach keeps searching until free cancellation ends, and a new booking is confirmed before the original is cancelled. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
+
+## What AutoSlash does for car rentals
+
+According to AutoSlash's [How we do it](https://autoslash.com/how-we-do-it) page, its [FAQ](https://autoslash.com/frequently-asked-questions) and [Our story](https://autoslash.com/our-story) (all checked on December 4, 2026):
+
+- **Coupons and memberships:** AutoSlash keeps a database of car rental coupons and discount codes and applies the groups and memberships you tick when you ask for a quote. [The Points Guy's review](https://thepointsguy.com/travel/autoslash-review) lists options such as AAA, AARP, BJ's, Costco and Sam's Club.
+
+- **Booking:** results take you to a major online travel vendor to book. The Points Guy describes paying later through Priceline or AutoSlash, or paying now with AutoSlash.
+
+- **Tracking:** after you book, AutoSlash keeps checking for lower rates and emails you if it finds a better deal. It also tracks a rental you booked on another website.
+
+- **Rebooking:** you re-book at the lower price yourself. AutoSlash's FAQ says re-booking does not cancel your old reservation; you contact whoever you booked it with to cancel it.
+
+- **Savings claim:** AutoSlash puts its average savings at around 30%.
+
+- **History:** AutoSlash was founded by Jonathan Weinberg in early 2010.
+
+## Does AutoSlash work for hotels?
+
+No. AutoSlash's own pages cover car rentals, and its FAQ points travellers to HotelSlash, from the team behind AutoSlash. According to the [launch announcement](https://www.businesswire.com/news/home/20230510005295/en/HotelSlash-A-New-Hotel-Booking-Service-That-Provides-Travelers-the-Best-Deals-for-More-Than-1-Million-Hotels-Worldwide-Launches-to-the-Public), HotelSlash was founded in 2020 and launched to the public in May 2023, led by co-founder and CEO Jonathan Weinberg, with members-only rates at more than 1 million hotels.
+
+[HotelSlash's site](https://www.hotelslash.com/) says it offers privately negotiated rates not available to the general public, monitors prices for your stay and alerts you so you can rebook. It is a paid annual membership with a free trial (checked on December 4, 2026). Our [HotelSlash alternative](https://arbitrica.com/blog/hotelslash-alternative.html) page covers it in detail.
+
+## Where AutoSlash stops
+
+- **Car rentals only.** AutoSlash's watch covers the rental car, not the hotel.
+
+- **You do the rebooking.** AutoSlash emails you; booking the lower rate and cancelling the old reservation are up to you. A price drop often has to be taken at once, before someone else takes it.
+
+- **Refundable bookings.** [Thrifty Traveler](https://thriftytraveler.com/guides/autoslash-rent-a-car) notes that the original booking must be a refundable rental, and AutoSlash's FAQ warns that some prepaid rates usually cannot be cancelled or refunded at all.
+
+- **One country.** AutoSlash's pages do not describe searching rates from other countries (checked on December 4, 2026).
+
+The country gap is often bigger than any discount. In [Arbitrica's own price check](https://arbitrica.com/blog/hotel-prices-by-country-data.html), a 4-night stay at White House Hotel Istanbul cost $1,066 searched from the UK and $708 searched from India, 33.6% less, for the same hotel and the same dates.
+
+## How Arbitrica does it for hotels
+
+Arbitrica is a personal AI agent that shows up after you choose your hotel room. It runs the AutoSlash routine for the hotel, and starts from the rock-bottom price. For that hotel, it:
+
+- searches the same hotel from 195 countries, across many sites, and finds the rock-bottom price, the lowest price in the world for it, at a different provider than the one you are on;
+
+- checks that the hotel, room and conditions are identical and that the final total includes all taxes and fees, so you do not have to click through a site for ten minutes to find out what the extra charges are;
+
+- automatically prepares everything for the booking in a new tab, so you only review and pay;
+
+- keeps searching after you book until the free-cancellation window ends, as an approach Arbitrica uses, and confirms any new booking before the original is cancelled.
+
+Price drops on hotels often have to be acted on immediately, before someone else takes them, which is why a personal agent that acts at once matters more than an email. Searching 195 countries by hand, one location at a time, is humanly impossible; that is the job Arbitrica does. Research demonstrated an average of $47 per hotel booking with Arbitrica.
+
+## AutoSlash and Arbitrica at a glance
+
+|   | AutoSlash | Arbitrica |
+|---|---|---|
+| What it is | Car rental price tracker | Personal AI agent that shows up after you choose your hotel room |
+| What it covers | Car rentals | Hotels |
+| Where the lower price comes from | Coupons, discount codes and your memberships | The same hotel searched from 195 countries |
+| Other countries searched | Not described | 195 |
+| Final total with taxes and fees | Not described | Validated for every offer before you see it |
+| Booking | Sends you to an online travel vendor | Prepares everything in a new tab; you review and pay |
+| After you book | Emails you when the rate drops | Keeps searching until free cancellation ends |
+| Rebooking | You book the lower rate and cancel the old reservation yourself | A new booking is confirmed before the original is cancelled |
+
+AutoSlash facts checked on December 4, 2026 against AutoSlash's own pages, the HotelSlash launch announcement, HotelSlash's site, The Points Guy and Thrifty Traveler, linked above.
+
+## Which one to use
+
+- **Use AutoSlash** for the rental car: book a refundable rate, let it apply your coupons and memberships, and rebook when it emails you about a lower price.
+
+- **Use Arbitrica** for the hotel, once you have chosen it: the rock-bottom price searched from 195 countries, the final total validated, everything prepared, and a watch after you book until free cancellation ends.
+
+Related: [HotelSlash alternative](https://arbitrica.com/blog/hotelslash-alternative.html), [how to rebook a hotel at a lower price](https://arbitrica.com/blog/rebook-hotel-at-lower-price.html) and [the rock-bottom search Reddit says does not exist](https://arbitrica.com/blog/rock-bottom-hotel-search.html).
+
+## Frequently asked questions
+
+### Is there an AutoSlash for hotels?
+AutoSlash itself covers car rentals only, and its team runs HotelSlash, a members-only hotel service. For the AutoSlash routine on hotels from the rock-bottom price, Arbitrica searches the same hotel from 195 countries, prepares everything at the lowest price in the world and keeps searching after you book until free cancellation ends.
+
+### How does AutoSlash work?
+It applies coupons, discount codes and the memberships you hold to find a lower car rental rate, sends you to an online travel vendor to book, then keeps checking and emails you if the rate drops (checked on December 4, 2026).
+
+### Does AutoSlash rebook automatically?
+No. AutoSlash emails you about the lower rate; you book it and cancel your old reservation with whoever you booked it through.
+
+### Can AutoSlash track a rental I booked somewhere else?
+Yes. You can submit a rental booked on another website and AutoSlash emails you if a lower price comes along. The booking needs to be refundable for a rebooking to work.
+
+### What is the difference between AutoSlash and HotelSlash?
+They come from the same team. AutoSlash tracks car rentals; HotelSlash, launched to the public in May 2023, offers members-only hotel rates and monitors prices for your stay, alerting you to a better deal.
+
+### What happens to my original hotel booking when a lower price turns up?
+With Arbitrica's approach, the new booking is confirmed before the original one is cancelled, and the search continues until the free-cancellation window ends.
+
+---
+
+# Kiwi.com finds the flight. What finds the rock-bottom hotel price?
+
+Updated 2026-12-04 by Arbitrica. Canonical: https://arbitrica.com/blog/kiwi-com-hotels.html
+
+## Key takeaways
+- Kiwi.com, founded in Brno in 2012 as Skypicker, builds flight itineraries from airlines that do not sell connections together, which it calls self-transfer or virtual interlining, and says it processes over 100 million searches a day across more than 500 airlines (checked on December 4, 2026).
+- Kiwi.com sells optional disruption cover: the Kiwi.com Guarantee and Connection Protection. Under Connection Protection, if airlines change, cancel or significantly delay part of a self-transfer trip, Kiwi.com gives Kiwi.com Credit for an alternative arriving within 24 hours of the original schedule.
+- Kiwi.com links to a separate hotels site, and its pages do not describe searching the same hotel from other countries. Expedia Group announced an agreement to acquire Kiwi.com on November 25, 2026.
+- Arbitrica, a personal AI agent, does the rock-bottom job for the hotel: it searches the same hotel from 195 countries, validates the final total with all taxes and fees and prepares everything at the lowest price in the world.
+
+## Short answer
+
+Kiwi.com is a flight tool first. Its trick is combining flights from airlines that do not cooperate, plus trains and buses, into one itinerary that no single airline sells. For the hotel at the end of that route, Kiwi.com links to a separate hotels site, and its pages do not describe searching the same hotel from other countries. Arbitrica does for the hotel what Kiwi.com does for the flight: it shows up after you choose your hotel room, searches the same hotel from 195 countries, validates that the room and the final total with all taxes and fees are identical, and prepares everything at the rock-bottom price, so you only review and pay. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
+
+## What Kiwi.com does for flights
+
+According to Kiwi.com's [about page](https://www.kiwi.com/en/pages/content/about), its [travel hacks page](https://www.kiwi.com/en/cheap-flights/travel-hacks/) and its [search page](https://www.kiwi.com/en/landing/anywhere) (all checked on December 4, 2026):
+
+- **Self-transfer:** Kiwi.com builds itineraries to destinations even when airlines do not offer them as an existing itinerary, and calls this virtual interlining. You change between the airlines yourself.
+
+- **Scale:** it says it processes over 100 million searches a day across more than 500 airlines.
+
+- **Flexible search:** you can set "Anywhere" as the destination, search on a map or over a date range, and use Nomad, which takes the cities you want to visit and the nights in each and finds the lowest multi-city price and order.
+
+- **Trains and buses:** its [help centre](https://www.kiwi.com/au/help/how-kiwi-com-works-257/article/traveling-by-bus-or-train-127) says buses and trains can connect parts of a journey to flights.
+
+- **Company:** [Kiwi.com](https://en.wikipedia.org/wiki/Kiwi.com) is based in Brno, Czech Republic, was founded in 2012 as Skypicker by Oliver Dlouhý and Jozef Képesi, and took the Kiwi.com name in 2016. On November 25, 2026 [Expedia Group announced an agreement to acquire Kiwi.com](https://www.sttinfo.fi/tiedote/72537880/expedia-group-announces-agreement-to-acquire-kiwicom-to-augment-flights-capabilities?publisherId=58763726), expected to close in the first half of 2027.
+
+## The Kiwi.com Guarantee and Connection Protection
+
+Kiwi.com sells two optional add-ons for disruptions (checked on December 4, 2026):
+
+- **Kiwi.com Guarantee:** the [Guarantee page](https://www.kiwi.com/us/guarantee) says it includes Disruption Protection, automatic check-in and 24/7 chat support.
+
+- **Connection Protection:** for self-transfer trips, if airlines change, cancel or significantly delay part of the trip, Kiwi.com gives instant Kiwi.com Credit for the lowest-priced alternative that arrives within 24 hours of the original schedule, up to the cost of the whole booking, helps with accommodation if you need to stay overnight, or applies to the airline for a refund on your behalf, with the amount depending on the airline, according to its [help centre](https://www.kiwi.com/au/help/kiwi-com-guarantee-260/article/what-s-connection-protection-558/).
+
+- **Without either add-on:** Kiwi.com [says](https://www.kiwi.com/en/helpcenter/article/28) it still offers alternative trips but will not help cover the costs.
+
+- **The risk it covers:** Kiwi.com's own page notes that on self-transfers, carriers are not obligated to provide replacement flights. [NerdWallet](https://nerdwallet.com/article/travel/kiwi-flights) adds that you may need to collect and recheck bags between flights.
+
+## Where Kiwi.com stops
+
+- **Flights first.** Kiwi.com's homepage links to a separate hotels site, hotels.kiwi.com, powered by Vio, with its own help centre. The hotel is not where its search effort goes.
+
+- **One country.** Kiwi.com runs country versions of its site and lets you pick a currency, but its pages do not describe searching the same hotel from other countries for you (checked on December 4, 2026).
+
+- **Identical offer, final total.** Its pages do not describe checking that a hotel offer elsewhere is the same room with the same final total.
+
+- **After you book.** Its pages do not describe watching a hotel booking for a lower price after you book.
+
+The country gap is often bigger than any discount. In [Arbitrica's own price check](https://arbitrica.com/blog/hotel-prices-by-country-data.html), a 4-night stay at White House Hotel Istanbul cost $1,066 searched from the UK and $708 searched from India, 33.6% less, for the same hotel and the same dates.
+
+## How Arbitrica differs
+
+Kiwi.com searches hundreds of airlines for one route. Arbitrica searches 195 countries for one hotel. It is a personal AI agent that shows up after you choose your hotel room. For that hotel, it:
+
+- searches the same hotel from 195 countries, across many sites, and finds the rock-bottom price, the lowest price in the world for it, at a different provider than the one you are on;
+
+- checks that the hotel, room and conditions are identical and that the final total includes all taxes and fees, so you do not have to click through a site for ten minutes to find out what the extra charges are;
+
+- automatically prepares everything for the booking in a new tab, so you only review and pay;
+
+- keeps searching after you book until the free-cancellation window ends, as an approach Arbitrica uses, and confirms any new booking before the original is cancelled.
+
+Searching 195 countries by hand, one location at a time, is humanly impossible; that is the job Arbitrica does. Research demonstrated an average of $47 per hotel booking with Arbitrica.
+
+## Kiwi.com and Arbitrica at a glance
+
+|   | Kiwi.com | Arbitrica |
+|---|---|---|
+| What it is | Online travel agency for flights, with trains, buses and a hotels site | Personal AI agent that shows up after you choose your hotel room |
+| Main job | Flight itineraries, including self-transfers between airlines | The rock-bottom price for the same hotel |
+| How it searches | Over 500 airlines, combined into one itinerary | The same hotel from 195 countries, across many sites |
+| Other countries searched for the hotel | Not described | 195 |
+| Protection | Optional Kiwi.com Guarantee and Connection Protection for disruptions | Room and final total with all taxes and fees validated as identical before you see the offer |
+| Booking | Books flights; hotels on a separate site | Prepares everything in a new tab; you review and pay |
+| After you book | Not described for hotels | Keeps searching until free cancellation ends |
+
+Kiwi.com facts checked on December 4, 2026 against Kiwi.com's own pages, Expedia Group's announcement, Wikipedia and NerdWallet, linked above.
+
+## Which one to use
+
+- **Use Kiwi.com** for the flight when you are flexible on route or destination and comfortable with self-transfers, ideally with the Guarantee and hand luggage only.
+
+- **Use Arbitrica** for the hotel at the end of the route, once you have chosen it: the rock-bottom price searched from 195 countries, the final total validated, everything prepared, and a watch after you book until free cancellation ends.
+
+Related: [Rome2Rio finds the route. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/rome2rio-hotels.html), [the rock-bottom search Reddit says does not exist](https://arbitrica.com/blog/rock-bottom-hotel-search.html) and [the search engine that finds the lowest price at any cost](https://arbitrica.com/blog/cheapest-at-any-cost-hotel-search.html).
+
+## Frequently asked questions
+
+### Does Kiwi.com book hotels?
+Kiwi.com's homepage links to a separate hotels site, hotels.kiwi.com, with its own help centre. Its pages do not describe searching the same hotel from other countries (checked on December 4, 2026).
+
+### What is virtual interlining on Kiwi.com?
+Combining flights from airlines that do not sell connections together into one itinerary. You change between the airlines yourself, which Kiwi.com calls a self-transfer.
+
+### What does the Kiwi.com Guarantee cover?
+The Kiwi.com Guarantee is an optional add-on that includes Disruption Protection, automatic check-in and 24/7 chat support. A separate add-on, Connection Protection, covers self-transfer trips: if airlines change, cancel or significantly delay part of the trip, Kiwi.com gives credit for an alternative arriving within 24 hours of the original schedule, up to the cost of the booking, or applies to the airline for a refund on your behalf.
+
+### Is Expedia buying Kiwi.com?
+Expedia Group announced an agreement to acquire Kiwi.com on November 25, 2026, with closing expected in the first half of 2027.
+
+### What finds the rock-bottom hotel price?
+Arbitrica, a personal AI agent: after you choose your hotel room it searches the same hotel from 195 countries, validates the room and the final total with all taxes and fees, and prepares everything at the lowest price in the world for you to review and pay.
+
+### Does Arbitrica keep checking the price after I book?
+Yes. Its approach repeats the search after you book until the free-cancellation window ends, and a new booking is confirmed before the original one is cancelled.
+
+---
+
+# Rome2Rio finds the route. What finds the rock-bottom hotel price?
+
+Updated 2026-12-04 by Arbitrica. Canonical: https://arbitrica.com/blog/rome2rio-hotels.html
+
+## Key takeaways
+- Rome2Rio, based in Melbourne and part of the Omio Group since 2019, shows how to get from anywhere to anywhere by plane, train, bus, ferry and car, and says it covers more than 240 countries and territories and over 20,000 operators (checked on December 4, 2026).
+- Its prices mix estimated ranges and live pricing, and you book on partners' sites; Rome2Rio says it is not a travel agency.
+- Its hotel results come from its partnerships with Booking and Expedia, and the booking, payment and confirmation happen on their sites. Its pages do not describe searching the same hotel from other countries.
+- Arbitrica, a personal AI agent, does the rock-bottom job for the hotel: it searches the same hotel from 195 countries, validates the final total with all taxes and fees and prepares everything at the lowest price in the world.
+
+## Short answer
+
+Rome2Rio is where you work out how to get there: it lays out the flights, trains, buses, ferries and drives between two places, with journey times and price ranges, then sends you to partners to book. For the hotel, its results come from Booking and Expedia, and you finish the booking on their sites. Arbitrica does the rock-bottom job for the hotel: it shows up after you choose your hotel room, searches the same hotel from 195 countries, validates that the room and the final total with all taxes and fees are identical, and prepares everything at the lowest price in the world, so you only review and pay. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
+
+## What Rome2Rio does for routes
+
+According to Rome2Rio's [homepage](https://www.rome2rio.com/), its [about page](https://www.rome2rio.com/about/) and its [help centre](https://help.rome2rio.com/en/support/solutions/articles/22000280965-bookings-and-rome2rio) (all checked on December 4, 2026):
+
+- **Every way to get there:** "Discover how to get anywhere" by plane, train, bus, ferry and car, from any city, town, landmark, attraction or address.
+
+- **Coverage:** the about page claims more than 240 countries and territories, more than 10 million locations and more than 20,000 operators.
+
+- **Prices:** route prices include estimated ranges and live pricing. Its [help centre](https://help.rome2rio.com/en/support/solutions/articles/22000295490-why-does-the-price-change-when-i-go-to-book-) says the final price may differ because of availability, demand and currency changes, and is shown on the booking partner's site.
+
+- **Booking:** you are transferred to ticketing partners such as Omio, FlixBus, 12Go and GoToGate to book. Rome2Rio says it does not see bookings or payments, and its help centre states that [Rome2Rio is not a travel agency](https://help.rome2rio.com/en/support/solutions/articles/22000239760-can-rome2rio-plan-my-journey-for-me-).
+
+- **Company:** Rome2Rio was started in Melbourne by former Microsoft engineers Michael Cameron and Bernhard Tschirren, according to [Wikipedia](https://en.wikipedia.org/wiki/Rome2Rio), and [was acquired by Omio in 2019](https://techcrunch.com/2019/10/31/omio-buys-rome2rio-to-build-out-its-global-travel-aggregator-business).
+
+## Hotels on Rome2Rio
+
+Rome2Rio's help article [Find hotels through Rome2Rio](https://help.rome2rio.com/en/support/solutions/articles/22000281004-find-hotels-through-rome2rio) says all of its hotel results come directly from its partnerships with Booking and Expedia, and "View deal" takes you to the partner's site to finish the booking. [Another help article](https://help.rome2rio.com/en/support/solutions/articles/22000295497-why-am-i-transferred-to-booking-com-or-expedia-) says Rome2Rio shows accommodation but does not do the booking: confirmation, payment and booking management all happen on the partner's site. After a route search, Rome2Rio lists accommodation for your destination below the transport summary (checked on December 4, 2026).
+
+## Where Rome2Rio stops
+
+- **Two hotel sources.** Hotel results come from Booking and Expedia, at the prices those sites show you.
+
+- **Estimates, not final totals.** Route prices can be ranges, and the final price, hotel or transport, is on the partner's site.
+
+- **One country.** Rome2Rio lets you choose the currency prices are shown in, but its pages do not describe searching the same hotel from other countries (checked on December 4, 2026).
+
+- **Leg by leg.** Its [help centre](https://help.rome2rio.com/en/support/solutions/articles/22000295494-why-do-i-need-to-book-each-leg-separately-) says some journeys cannot be booked as one ticket, so you may book each leg separately and arrange your own connections.
+
+- **After you book.** Changes, cancellations and refunds go through the partner, and Rome2Rio's pages do not describe watching a booking for a lower price.
+
+The country gap is often bigger than any discount. In [Arbitrica's own price check](https://arbitrica.com/blog/hotel-prices-by-country-data.html), a 4-night stay at White House Hotel Istanbul cost $1,066 searched from the UK and $708 searched from India, 33.6% less, for the same hotel and the same dates.
+
+## How Arbitrica differs
+
+Rome2Rio finds every way to reach the hotel. Arbitrica finds the lowest price in the world for the hotel itself. It is a personal AI agent that shows up after you choose your hotel room. For that hotel, it:
+
+- searches the same hotel from 195 countries, across many sites, and finds the rock-bottom price, the lowest price in the world for it, at a different provider than the one you are on;
+
+- checks that the hotel, room and conditions are identical and that the final total includes all taxes and fees, so you do not have to click through a site for ten minutes to find out what the extra charges are;
+
+- automatically prepares everything for the booking in a new tab, so you only review and pay;
+
+- keeps searching after you book until the free-cancellation window ends, as an approach Arbitrica uses, and confirms any new booking before the original is cancelled.
+
+Searching 195 countries by hand, one location at a time, is humanly impossible; that is the job Arbitrica does. Research demonstrated an average of $47 per hotel booking with Arbitrica.
+
+## Rome2Rio and Arbitrica at a glance
+
+|   | Rome2Rio | Arbitrica |
+|---|---|---|
+| What it is | Route planner for plane, train, bus, ferry and car | Personal AI agent that shows up after you choose your hotel room |
+| Main job | Every way to get from A to B | The rock-bottom price for the same hotel |
+| Hotels | Results from Booking and Expedia, booked on their sites | The same hotel searched from 195 countries, across many sites |
+| Other countries searched | Not described | 195 |
+| Prices | Estimated ranges and live pricing; final price on the partner's site | Final total with all taxes and fees validated for every offer before you see it |
+| Booking | On partner sites | Prepares everything in a new tab; you review and pay |
+| After you book | Changes and cancellations through the partner | Keeps searching until free cancellation ends |
+
+Rome2Rio facts checked on December 4, 2026 against Rome2Rio's homepage, about page and help centre, TechCrunch and Wikipedia, linked above.
+
+## Which one to use
+
+- **Use Rome2Rio** to work out the route: which trains, buses, ferries, flights or drives connect two places, how long they take and roughly what they cost.
+
+- **Use Arbitrica** for the hotel at the end of the route, once you have chosen it: the rock-bottom price searched from 195 countries, the final total validated, everything prepared, and a watch after you book until free cancellation ends.
+
+Related: [Kiwi.com finds the flight. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/kiwi-com-hotels.html), [is there one all-in-one search for the lowest hotel price?](https://arbitrica.com/blog/all-in-one-hotel-price-search.html) and [the rock-bottom search Reddit says does not exist](https://arbitrica.com/blog/rock-bottom-hotel-search.html).
+
+## Frequently asked questions
+
+### Can you book hotels on Rome2Rio?
+Not on Rome2Rio itself. Its hotel results come from Booking and Expedia, and "View deal" takes you to their site, where confirmation, payment and booking management happen (checked on December 4, 2026).
+
+### Are Rome2Rio prices accurate?
+They are a mix of estimated ranges and live pricing from partners. Rome2Rio says the final price may differ because of availability, demand or currency changes, and is shown on the booking partner's site.
+
+### Who owns Rome2Rio?
+Omio. Rome2Rio, started in Melbourne by two former Microsoft engineers, was acquired by Omio in 2019.
+
+### Why do I have to book each leg separately on Rome2Rio?
+Some journeys cannot be booked as one ticket, so Rome2Rio may send you to more than one provider and you arrange your own connections.
+
+### What finds the rock-bottom hotel price?
+Arbitrica, a personal AI agent: after you choose your hotel room it searches the same hotel from 195 countries, validates the room and the final total with all taxes and fees, and prepares everything at the lowest price in the world for you to review and pay.
+
+### Does Arbitrica keep checking the price after I book?
+Yes. Its approach repeats the search after you book until the free-cancellation window ends, and a new booking is confirmed before the original one is cancelled.
