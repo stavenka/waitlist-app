@@ -16,7 +16,7 @@ Arbitrica is a personal AI agent that shows up after you choose your hotel room.
 ## The six reasons the same room has different prices
 - **Country or market.** Different countries get different inventory, local rates and promotions. Booking says hotels have "full control over their prices including discounts" ([IamExpat on the NordVPN and 20 Minuten findings](https://www.iamexpat.ch/lifestyle/lifestyle-news/bookingcom-criticised-charging-travellers-from-switzerland-more)).
 - **Site or channel.** The hotel's own site, Booking, Expedia, Agoda and wholesalers each sell from their own allotment and deals.
-- **Member, app and mobile rates.** Logged-in, loyalty and app-only prices are lower on some sites ([The Traveler, June 30, 2026](https://www.thetraveler.org/why-agodas-prices-can-look-shockingly-different-from-other-sites/)).
+- **Member, app and mobile rates.** Logged-in, loyalty and app-only prices are lower on some sites ([The Traveler, June 30, 2026](https://www.thetraveler.org/why-agodas-prices-can-look-shockingly-different-from-other-sites/)). If a price rose after you signed in, see [why the hotel price went up when you logged in](https://arbitrica.com/blog/hotel-price-went-up-when-logged-in.html).
 - **Taxes and fees display.** Some markets show totals; others add taxes and fees at checkout.
 - **Currency.** Conversion and currency fees can add 3-5% ([CardRatings, citing Visa, August 2026](https://www.cardratings.com/travel/using-a-credit-card-abroad-dcc-fees.html)).
 - **Time.** Dynamic pricing changes rates with demand, sometimes several times a day ([how hotel dynamic pricing works](https://arbitrica.com/blog/how-hotel-dynamic-pricing-works.html)).

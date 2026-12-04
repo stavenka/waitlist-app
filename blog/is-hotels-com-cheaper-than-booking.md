@@ -71,7 +71,7 @@ Doing this by hand means a VPN, one country at a time, and a careful check that 
 
 **Short answer:** line up the same room with the same cancellation terms on both sites, signed in, and judge by the final total.
 
-1. **Sign in on both sites:** Genius discounts and Expedia Group member prices only show when you are signed in.
+1. **Sign in on both sites:** Genius discounts and Expedia Group member prices only show when you are signed in. If the price goes up after you sign in, see [why the hotel price went up when you logged in](https://arbitrica.com/blog/hotel-price-went-up-when-logged-in.html).
 2. **Match the room and the terms:** Same room type, same board (room only or breakfast), and the same cancellation policy. A non-refundable rate is not the same offer as a refundable one.
 3. **Look at the final total:** In the US, an FTC rule in force since May 12, 2025 requires hotels and booking sites to show the total with all mandatory fees upfront, although government taxes can still be shown separately. Go to the last page before payment on each site.
 4. **Check the hotel's own site:** In the EU, Booking has been bound by the Digital Markets Act since November 14, 2024, and the European Commission says hotels are free to set their prices on and off Booking, including on their own websites. Our guide on [booking direct or through Booking or Expedia](https://arbitrica.com/blog/book-hotel-direct-or-booking-expedia.html) covers when direct wins.
