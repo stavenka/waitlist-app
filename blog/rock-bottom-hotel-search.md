@@ -68,6 +68,8 @@ For multi-leg routes, travellers will keep combining tools like Rome2Rio, Kiwi a
 
 Booking hotels through Amex Travel? See [Amex Travel hotels vs the rock-bottom price from 195 countries](https://arbitrica.com/blog/amex-travel-hotels.html).
 
+Planning the route first? See [Rome2Rio finds the route. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/rome2rio-hotels.html) and [Kiwi.com finds the flight. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/kiwi-com-hotels.html)
+
 ## Frequently asked questions
 
 ### Does a rock-bottom travel search engine exist?

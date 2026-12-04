@@ -59,6 +59,8 @@ For multi-leg trips, route tools stay useful. For the hotel, choose your room on
 
 Looking at Costco Travel for hotels? See [Costco Travel hotels: is there a lower price for the same hotel?](https://arbitrica.com/blog/costco-travel-hotels.html)
 
+Planning the route on Rome2Rio? See [Rome2Rio finds the route. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/rome2rio-hotels.html)
+
 ## Frequently asked questions
 
 ### Is there an all-in-one travel search engine?

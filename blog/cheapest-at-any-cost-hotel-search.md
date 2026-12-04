@@ -54,6 +54,8 @@ Arbitrica's approach also keeps searching after you book, until free cancellatio
 
 The gap matters most on long stays, expensive cities and business trips, where a few percent is already a meaningful amount. A refundable rate adds a second chance: if the price drops later, the booking can be replaced before free cancellation ends. Our guide on [rebooking a hotel at a lower price](https://arbitrica.com/blog/rebook-hotel-at-lower-price.html) explains how that works.
 
+Flying with Kiwi.com? See [Kiwi.com finds the flight. What finds the rock-bottom hotel price?](https://arbitrica.com/blog/kiwi-com-hotels.html)
+
 ## Frequently asked questions
 
 ### Does a cheapest-at-any-cost search engine exist?

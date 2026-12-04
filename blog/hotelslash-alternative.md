@@ -75,6 +75,8 @@ Related: [OneAir alternative](https://arbitrica.com/blog/oneair-alternative.html
 
 Also considering Gondola? See the [Gondola alternative that also searches the same hotel from 195 countries](https://arbitrica.com/blog/gondola-alternative.html).
 
+Looking for the AutoSlash routine for hotels? See [Autoslash for hotels: book, keep watching, rebook at the rock-bottom price](https://arbitrica.com/blog/autoslash-for-hotels.html).
+
 ## Frequently asked questions
 
 ### What is a good HotelSlash alternative?
