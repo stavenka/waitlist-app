@@ -1,4 +1,4 @@
-# Lowest hotel prices in Dominican Republic: 23 popular hotels
+# Lowest hotel prices in Dominican Republic: 29 popular hotels
 
 - [Hard Rock Hotel & Casino Punta Cana](https://arbitrica.com/blog/hard-rock-hotel-and-casino-punta-cana-lowest-price.html), Punta Cana: around $400 a night, 20% less from Guatemala
 - [Excellence Punta Cana](https://arbitrica.com/blog/excellence-punta-cana-lowest-price.html), Punta Cana: around $500 a night, 25% less from Australia
@@ -23,3 +23,9 @@
 - [Casa de Campo, Dominican Republic](https://arbitrica.com/blog/casa-de-campo-dominican-republic-lowest-price.html), La Romana: around $120 a night, 27% less from Croatia
 - [Now Larimar Resort](https://arbitrica.com/blog/now-larimar-resort-lowest-price.html), Punta Cana: around $180 a night, 23% less from Ecuador
 - [Puntacana Resort & Club](https://arbitrica.com/blog/puntacana-resort-club-lowest-price.html), Punta Cana: around $180 a night, 27% less from Bangladesh
+- [Hotel Best Serenade Resort](https://arbitrica.com/blog/hotel-best-serenade-resort-lowest-price.html), Punta Cana: around $180 a night, 26% less from Ukraine
+- [Iberostar Waves Costa Dorada](https://arbitrica.com/blog/iberostar-waves-costa-dorada-lowest-price.html), Luperon pto pta: around $120 a night, 26% less from Tunisia
+- [Hotel Riu Palace Macao](https://arbitrica.com/blog/hotel-riu-palace-macao-lowest-price.html), Punta Cana: around $380 a night, 26% less from Lithuania
+- [Majestic Mirage Punta Cana - All-Suite Resort](https://arbitrica.com/blog/majestic-mirage-punta-cana-all-suite-resort-lowest-price.html), Punta Cana: around $180 a night, 22% less from Tunisia
+- [Hotel Riu Bambu](https://arbitrica.com/blog/hotel-riu-bambu-lowest-price.html), Punta Cana: around $120 a night, 20% less from Papua New Guinea
+- [Hotel Riu Republica](https://arbitrica.com/blog/hotel-riu-republica-lowest-price.html), Punta Cana: around $120 a night, 26% less from Kazakhstan

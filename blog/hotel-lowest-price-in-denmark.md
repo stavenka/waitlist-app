@@ -1,4 +1,4 @@
-# Lowest hotel prices in Denmark: 69 popular hotels
+# Lowest hotel prices in Denmark: 102 popular hotels
 
 - [Radisson Collection Royal Hotel](https://arbitrica.com/blog/radisson-collection-royal-hotel-lowest-price.html), Copenhagen: around $280 a night, 22% less from Tunisia
 - [Bella Sky Hotel](https://arbitrica.com/blog/bella-sky-hotel-lowest-price.html), Copenhagen: around $280 a night, 26% less from Pakistan
@@ -69,3 +69,36 @@
 - [Hotel Hesselet](https://arbitrica.com/blog/hotel-hesselet-lowest-price.html), Nyborg: around $190 a night, 27% less from Ghana
 - [Hotel Kirstine](https://arbitrica.com/blog/hotel-kirstine-lowest-price.html), Næstved: around $190 a night, 27% less from Croatia
 - [Ansager Hotel](https://arbitrica.com/blog/ansager-hotel-lowest-price.html), Varde: around $190 a night, 17% less from Honduras
+- [Hotel Skibelund Krat](https://arbitrica.com/blog/hotel-skibelund-krat-lowest-price.html), Vejen: around $190 a night, 23% less from Fiji
+- [Sandvig Strandhotel](https://arbitrica.com/blog/sandvig-strandhotel-lowest-price.html), Bornholm regional: around $190 a night, 27% less from Bangladesh
+- [Hotel Dagmar](https://arbitrica.com/blog/hotel-dagmar-lowest-price.html), Esbjerg: around $190 a night, 26% less from Croatia
+- [CPH Hotel](https://arbitrica.com/blog/cph-hotel-lowest-price.html), Copenhagen: around $190 a night, 26% less from Kenya
+- [Hotel Knudsens Gaard](https://arbitrica.com/blog/hotel-knudsens-gaard-lowest-price.html), Odense: around $190 a night, 22% less from Tunisia
+- [Enjoy Resorts Marina Fiskenæs](https://arbitrica.com/blog/enjoy-resorts-marina-fiskens-lowest-price.html), Sønderborg: around $280 a night, 25% less from Tunisia
+- [Hotel Villa Provence](https://arbitrica.com/blog/hotel-villa-provence-lowest-price.html), Aarhus: around $190 a night, 24% less from Papua New Guinea
+- [Hotel Pejsegaarden](https://arbitrica.com/blog/hotel-pejsegaarden-lowest-price.html), Horsens: around $190 a night, 25% less from Philippines
+- [Hostrups Hotel](https://arbitrica.com/blog/hostrups-hotel-lowest-price.html), Tønder: around $190 a night, 21% less from Australia
+- [Radisson SAS HC Andersen Hotel](https://arbitrica.com/blog/radisson-sas-hc-andersen-hotel-lowest-price.html), Odense: around $190 a night, 22% less from Romania
+- [Skallerup Seaside Resort](https://arbitrica.com/blog/skallerup-seaside-resort-lowest-price.html), Hjørring: around $280 a night, 22% less from Serbia
+- [Hotel Christian IV](https://arbitrica.com/blog/hotel-christian-iv-lowest-price.html), Copenhagen: around $190 a night, 22% less from Panama
+- [Tambohus Kro & Badehotel](https://arbitrica.com/blog/tambohus-kro-badehotel-lowest-price.html), Struer: around $190 a night, 25% less from Honduras
+- [Wakeup Copenhagen, Carsten Niebuhrs Gade](https://arbitrica.com/blog/wakeup-copenhagen-carsten-niebuhrs-gade-lowest-price.html), Copenhagen: around $190 a night, 26% less from Argentina
+- [Hohenwarte](https://arbitrica.com/blog/hohenwarte-lowest-price.html), Tønder: around $190 a night, 23% less from Argentina
+- [Comwell Hvide Hus Aalborg](https://arbitrica.com/blog/comwell-hvide-hus-aalborg-lowest-price.html), Aalborg: around $190 a night, 24% less from Ecuador
+- [Himmerland Golf Klub](https://arbitrica.com/blog/himmerland-golf-klub-lowest-price.html), Vesthimmerland: around $190 a night, 20% less from Fiji
+- [Villa Copenhagen](https://arbitrica.com/blog/villa-copenhagen-lowest-price.html), Copenhagen: around $190 a night, 27% less from Paraguay
+- [Wakeup Copenhagen, Borgergade](https://arbitrica.com/blog/wakeup-copenhagen-borgergade-lowest-price.html), Copenhagen: around $190 a night, 24% less from Fiji
+- [Gammel Skivehus](https://arbitrica.com/blog/gammel-skivehus-lowest-price.html), Skive: around $190 a night, 23% less from New Zealand
+- [Hotel Skanderborghus](https://arbitrica.com/blog/hotel-skanderborghus-lowest-price.html), Skanderborg: around $190 a night, 26% less from Poland
+- [Melsted Badehotel](https://arbitrica.com/blog/melsted-badehotel-lowest-price.html), Bornholm regional: around $190 a night, 25% less from Mexico
+- [Skagen Hotel](https://arbitrica.com/blog/skagen-hotel-lowest-price.html), Frederikshavn: around $190 a night, 27% less from Dominican Republic
+- [Go Hotel Ansgar](https://arbitrica.com/blog/go-hotel-ansgar-lowest-price.html), Copenhagen: around $190 a night, 26% less from Papua New Guinea
+- [Himmerland Golf & Spa Resort](https://arbitrica.com/blog/himmerland-golf-spa-resort-lowest-price.html): around $280 a night, 25% less from Ecuador
+- [Cab Inn](https://arbitrica.com/blog/cab-inn-lowest-price.html), Aarhus: around $190 a night, 23% less from Peru
+- [Frederiksdal Sinatur Hotel & Konference](https://arbitrica.com/blog/frederiksdal-sinatur-hotel-konference-lowest-price.html), Copenhagen: around $190 a night, 25% less from Ukraine
+- [Foldens Hotel](https://arbitrica.com/blog/foldens-hotel-lowest-price.html), Frederikshavn: around $190 a night, 13% less from Brazil
+- [Living Suites](https://arbitrica.com/blog/living-suites-lowest-price.html), Copenhagen: around $190 a night, 25% less from Malaysia
+- [Havnehotellet](https://arbitrica.com/blog/havnehotellet-lowest-price.html), Aarhus: around $190 a night, 26% less from Chile
+- [Coco Hotel](https://arbitrica.com/blog/coco-hotel-lowest-price.html), Copenhagen: around $190 a night, 17% less from Serbia
+- [Hotel Løven](https://arbitrica.com/blog/hotel-lven-lowest-price.html), Copenhagen: around $190 a night, 26% less from Canada
+- [Skagen Harbour Hotel](https://arbitrica.com/blog/skagen-harbour-hotel-lowest-price.html), Frederikshavn: around $190 a night, 25% less from Kazakhstan

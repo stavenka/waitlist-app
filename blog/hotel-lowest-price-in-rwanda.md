@@ -1,5 +1,26 @@
-# Lowest hotel prices in Rwanda: 3 popular hotels
+# Lowest hotel prices in Rwanda: 24 popular hotels
 
 - [Hôtel des Mille Collines](https://arbitrica.com/blog/hotel-des-mille-collines-lowest-price.html), Kigali: around $180 a night, 21% less from Honduras
 - [Hotel Mater Boni Consilii](https://arbitrica.com/blog/hotel-mater-boni-consilii-lowest-price.html), Butare: around $120 a night, 24% less from Bangladesh
 - [Home Saint Jean Hotel](https://arbitrica.com/blog/home-saint-jean-hotel-lowest-price.html), Karongi district: around $120 a night, 26% less from New Zealand
+- [Ubumwe Grande Hotel](https://arbitrica.com/blog/ubumwe-grande-hotel-lowest-price.html), Kigali: around $180 a night, 21% less from Bolivia
+- [Lebanon Hotel](https://arbitrica.com/blog/lebanon-hotel-lowest-price.html), Kigali: around $120 a night, 17% less from Tunisia
+- [Palast Rock Hotel](https://arbitrica.com/blog/palast-rock-hotel-lowest-price.html), Eastern Province: around $120 a night, 24% less from Fiji
+- [Radisson Blu Hotel & Convention Centre Kigali](https://arbitrica.com/blog/radisson-blu-hotel-convention-centre-kigali-lowest-price.html), Kigali: around $180 a night, 26% less from Panama
+- [Sainte Famille Hotel](https://arbitrica.com/blog/sainte-famille-hotel-lowest-price.html), Kigali: around $120 a night, 22% less from Guatemala
+- [Inzu Lodge](https://arbitrica.com/blog/inzu-lodge-lowest-price.html), Rubavu: around $120 a night, 24% less from Nigeria
+- [Gorillas Golf Hotel](https://arbitrica.com/blog/gorillas-golf-hotel-lowest-price.html), Kigali: around $120 a night, 13% less from Morocco
+- [The Garden Place Hotel](https://arbitrica.com/blog/the-garden-place-hotel-lowest-price.html), Western Province: around $120 a night, 25% less from Sri Lanka
+- [Lemigo Hotel](https://arbitrica.com/blog/lemigo-hotel-lowest-price.html), Kigali: around $120 a night, 23% less from Guatemala
+- [The Country Inn Hotel](https://arbitrica.com/blog/the-country-inn-hotel-lowest-price.html), Kigali: around $120 a night, 27% less from Indonesia
+- [The Retreat by Heaven Hotel](https://arbitrica.com/blog/the-retreat-by-heaven-hotel-lowest-price.html), Kigali: around $120 a night, 24% less from Vietnam
+- [Zaria Court Kigali, Tapestry Collection by Hilton](https://arbitrica.com/blog/zaria-court-kigali-tapestry-collection-by-hilton-lowest-price.html), Kigali: around $180 a night, 18% less from Guatemala
+- [Kivu Paradis Resort](https://arbitrica.com/blog/kivu-paradis-resort-lowest-price.html), Western Province: around $180 a night, 27% less from Chile
+- [Hotel Chez Lando](https://arbitrica.com/blog/hotel-chez-lando-lowest-price.html), Kigali: around $120 a night, 25% less from Colombia
+- [Grand Legacy Hotel](https://arbitrica.com/blog/grand-legacy-hotel-lowest-price.html), Kigali: around $180 a night, 19% less from Canada
+- [Ruhondo Beach Resort](https://arbitrica.com/blog/ruhondo-beach-resort-lowest-price.html), Ruhengeri: around $180 a night, 25% less from Morocco
+- [Park Inn by Radisson Kigali](https://arbitrica.com/blog/park-inn-by-radisson-kigali-lowest-price.html), Kigali: around $120 a night, 18% less from Tunisia
+- [Anthurium Residential Hotel](https://arbitrica.com/blog/anthurium-residential-hotel-lowest-price.html), Kigali: around $120 a night, 19% less from Guatemala
+- [The Court Boutique Hotel](https://arbitrica.com/blog/the-court-boutique-hotel-lowest-price.html), Kigali: around $120 a night, 27% less from Pakistan
+- [Kigaliview Hotel and Apartments](https://arbitrica.com/blog/kigaliview-hotel-and-apartments-lowest-price.html), Kigali: around $380 a night, 23% less from Papua New Guinea
+- [Lake Kivu Serena Hotel](https://arbitrica.com/blog/lake-kivu-serena-hotel-lowest-price.html), Gisenyi: around $120 a night, 23% less from Fiji

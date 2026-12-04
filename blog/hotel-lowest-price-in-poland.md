@@ -1,4 +1,4 @@
-# Lowest hotel prices in Poland: 43 popular hotels
+# Lowest hotel prices in Poland: 86 popular hotels
 
 - [Hotel Bristol, a Luxury Collection Hotel, Warsaw](https://arbitrica.com/blog/hotel-bristol-a-luxury-collection-hotel-warsaw-lowest-price.html), Warsaw: around $250 a night, 24% less from Australia
 - [Raffles Europejski Warsaw](https://arbitrica.com/blog/raffles-europejski-warsaw-lowest-price.html), Warsaw: around $400 a night, 22% less from Portugal
@@ -43,3 +43,46 @@
 - [Hotel Lival](https://arbitrica.com/blog/hotel-lival-lowest-price.html), Gdańsk: around $90 a night, 24% less from Fiji
 - [B&B Hotel Warszawa-Okęcie](https://arbitrica.com/blog/b-b-hotel-warszawa-okecie-lowest-price.html), Włochy: around $50 a night, 26% less from Papua New Guinea
 - [Hotel Mercure Warszawa Centrum](https://arbitrica.com/blog/hotel-mercure-warszawa-centrum-lowest-price.html), Śródmieście: around $90 a night, 26% less from Indonesia
+- [Grandhotel Tiffi](https://arbitrica.com/blog/grandhotel-tiffi-lowest-price.html), Iława: around $140 a night, 21% less from Tanzania
+- [Grand Ascot Hotel](https://arbitrica.com/blog/grand-ascot-hotel-lowest-price.html), Kraków: around $140 a night, 23% less from Thailand
+- [Arche Hotel Krakowska](https://arbitrica.com/blog/arche-hotel-krakowska-lowest-price.html), Włochy: around $90 a night, 26% less from Honduras
+- [Sound Garden Hotel Warsaw](https://arbitrica.com/blog/sound-garden-hotel-warsaw-lowest-price.html), Włochy: around $90 a night, 23% less from Australia
+- [NYX Hotel Warsaw by Leonardo Hotels](https://arbitrica.com/blog/nyx-hotel-warsaw-by-leonardo-hotels-lowest-price.html), Wola: around $90 a night, 22% less from Australia
+- [Courtyard by Marriott Warsaw Airport](https://arbitrica.com/blog/courtyard-by-marriott-warsaw-airport-lowest-price.html), Włochy: around $140 a night, 20% less from Australia
+- [Hit Hotel](https://arbitrica.com/blog/hit-hotel-lowest-price.html), Praga-Północ: around $90 a night, 24% less from Morocco
+- [Hotel Zamkowy Młyn](https://arbitrica.com/blog/hotel-zamkowy-myn-lowest-price.html), Krapkowice: around $90 a night, 24% less from Fiji
+- [Crowne Plaza Warsaw - The Hub](https://arbitrica.com/blog/crowne-plaza-warsaw-the-hub-lowest-price.html), Warsaw: around $140 a night, 27% less from Brazil
+- [Ibis Warszawa Ostrobramska](https://arbitrica.com/blog/ibis-warszawa-ostrobramska-lowest-price.html), Praga-Południe: around $50 a night, 17% less from Australia
+- [Qubus Hotel in Katowice](https://arbitrica.com/blog/qubus-hotel-in-katowice-lowest-price.html), Katowice: around $90 a night, 27% less from New Zealand
+- [Sangate Hotel Airport](https://arbitrica.com/blog/sangate-hotel-airport-lowest-price.html), Włochy: around $90 a night, 27% less from Egypt
+- [B&B Hotel Rzeszów Centrum](https://arbitrica.com/blog/b-b-hotel-rzeszow-centrum-lowest-price.html), Rzeszów: around $50 a night, 22% less from Indonesia
+- [Arche Hotel Geologiczna](https://arbitrica.com/blog/arche-hotel-geologiczna-lowest-price.html), Włochy: around $90 a night, 25% less from Fiji
+- [Mercure Hotel Warszawa Airport](https://arbitrica.com/blog/mercure-hotel-warszawa-airport-lowest-price.html), Włochy: around $90 a night, 25% less from Vietnam
+- [Koszary Arche Hotel](https://arbitrica.com/blog/koszary-arche-hotel-lowest-price.html), Góra Kalwaria: around $90 a night, 27% less from New Zealand
+- [Hotel Rzeszów](https://arbitrica.com/blog/hotel-rzeszow-lowest-price.html), Rzeszów: around $90 a night, 16% less from South Africa
+- [Arche Hotel Puławska Residence](https://arbitrica.com/blog/arche-hotel-puawska-residence-lowest-price.html), Ursynów: around $90 a night, 25% less from Serbia
+- [Oxygen Residence](https://arbitrica.com/blog/oxygen-residence-lowest-price.html), Wola: around $90 a night, 23% less from Tanzania
+- [Ikar](https://arbitrica.com/blog/ikar-lowest-price.html), Ursynów: around $90 a night, 25% less from Sri Lanka
+- [Chopin Boutique B&B](https://arbitrica.com/blog/chopin-boutique-b-b-lowest-price.html): around $90 a night, 25% less from Canada
+- [Villa Baltica](https://arbitrica.com/blog/villa-baltica-lowest-price.html), Gdańsk: around $90 a night, 26% less from Egypt
+- [Dom Marynarza in Gdynia](https://arbitrica.com/blog/dom-marynarza-in-gdynia-lowest-price.html), Gdynia: around $90 a night, 27% less from Bolivia
+- [1 Konstytucji 3 Maja Square in Pionki](https://arbitrica.com/blog/1-konstytucji-3-maja-square-in-pionki-lowest-price.html), Pionki: around $90 a night, 25% less from Argentina
+- [Hotel Mona Lisa Wellness & SPA](https://arbitrica.com/blog/hotel-mona-lisa-wellness-spa-lowest-price.html), Kołobrzeg: around $140 a night, 23% less from Philippines
+- [Brancon Hotel](https://arbitrica.com/blog/brancon-hotel-lowest-price.html), Babimost: around $90 a night, 27% less from India
+- [Laura Spa](https://arbitrica.com/blog/laura-spa-lowest-price.html), Łagów: around $140 a night, 25% less from Mexico
+- [Hampton by Hilton Warsaw Airport](https://arbitrica.com/blog/hampton-by-hilton-warsaw-airport-lowest-price.html), Warsaw: around $50 a night, 24% less from Brazil
+- [Hotel Dziki Potok](https://arbitrica.com/blog/hotel-dziki-potok-lowest-price.html), Karpacz: around $90 a night, 27% less from Philippines
+- [Hampton by Hilton Poznan Old Town](https://arbitrica.com/blog/hampton-by-hilton-poznan-old-town-lowest-price.html), Poznań: around $50 a night, 22% less from Ukraine
+- [DoubleTree by Hilton Hotel & Conference Centre Warsaw](https://arbitrica.com/blog/doubletree-by-hilton-hotel-conference-centre-warsaw-lowest-price.html), Warsaw: around $140 a night, 25% less from Fiji
+- [Hilton Garden Inn Krakow](https://arbitrica.com/blog/hilton-garden-inn-krakow-lowest-price.html), Kraków: around $140 a night, 18% less from Croatia
+- [Hyatt Place Krakow](https://arbitrica.com/blog/hyatt-place-krakow-lowest-price.html), Kraków: around $140 a night, 25% less from South Africa
+- [Hampton by Hilton Krakow Airport](https://arbitrica.com/blog/hampton-by-hilton-krakow-airport-lowest-price.html), Kraków: around $50 a night, 20% less from Mexico
+- [Hampton by Hilton Kalisz](https://arbitrica.com/blog/hampton-by-hilton-kalisz-lowest-price.html), Kalisz: around $50 a night, 22% less from Papua New Guinea
+- [Spark by Hilton Pobierowo](https://arbitrica.com/blog/spark-by-hilton-pobierowo-lowest-price.html), Pobierowo: around $140 a night, 23% less from Vietnam
+- [Hotel Sen](https://arbitrica.com/blog/hotel-sen-lowest-price.html), Świebodzin: around $90 a night, 17% less from Bangladesh
+- [ApartHotel](https://arbitrica.com/blog/aparthotel-lowest-price.html), Żary: around $90 a night, 22% less from Malaysia
+- [Hampton by Hilton Olsztyn](https://arbitrica.com/blog/hampton-by-hilton-olsztyn-lowest-price.html), Olsztyn: around $50 a night, 26% less from Costa Rica
+- [Hotel Orle](https://arbitrica.com/blog/hotel-orle-lowest-price.html): around $90 a night, 27% less from Indonesia
+- [Hotel Vabank](https://arbitrica.com/blog/hotel-vabank-lowest-price.html), Golub-Dobrzyń: around $90 a night, 20% less from Vietnam
+- [Hotel Górski Raj](https://arbitrica.com/blog/hotel-gorski-raj-lowest-price.html), Poręba Wielka: around $90 a night, 24% less from Egypt
+- [Hotel Centrum Malbork](https://arbitrica.com/blog/hotel-centrum-malbork-lowest-price.html), Malbork: around $90 a night, 27% less from Nigeria

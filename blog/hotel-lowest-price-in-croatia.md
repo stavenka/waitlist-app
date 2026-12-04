@@ -1,4 +1,4 @@
-# Lowest hotel prices in Croatia: 33 popular hotels
+# Lowest hotel prices in Croatia: 47 popular hotels
 
 - [Hotel Excelsior Dubrovnik](https://arbitrica.com/blog/hotel-excelsior-dubrovnik-lowest-price.html), Dubrovnik: around $600 a night, 24% less from Philippines
 - [Rixos Premium Dubrovnik](https://arbitrica.com/blog/rixos-premium-dubrovnik-lowest-price.html), Dubrovnik: around $350 a night, 22% less from Pakistan
@@ -33,3 +33,17 @@
 - [Hotel Kvarner](https://arbitrica.com/blog/hotel-kvarner-lowest-price.html), Opatija: around $210 a night, 15% less from Nigeria
 - [Haludovo Palace Hotel](https://arbitrica.com/blog/haludovo-palace-hotel-lowest-price.html), Malinska – Dubašnica: around $450 a night, 18% less from Colombia
 - [Dubrovnik Hotel](https://arbitrica.com/blog/dubrovnik-hotel-lowest-price.html), Donji grad: around $140 a night, 25% less from Poland
+- [Motel "Plitvice"](https://arbitrica.com/blog/motel-plitvice-lowest-price.html), Zagreb: around $80 a night, 22% less from Lithuania
+- [Panorama Zagreb Hotel](https://arbitrica.com/blog/panorama-zagreb-hotel-lowest-price.html), Zagreb: around $140 a night, 25% less from Bulgaria
+- [Bluesun Hotel Alga](https://arbitrica.com/blog/bluesun-hotel-alga-lowest-price.html), Tučepi: around $140 a night, 26% less from Ghana
+- [Hilton Rijeka Costabella Beach Resort & Spa](https://arbitrica.com/blog/hilton-rijeka-costabella-beach-resort-spa-lowest-price.html), Rijeka: around $210 a night, 25% less from Ukraine
+- [Bluesun Hotel Neptun](https://arbitrica.com/blog/bluesun-hotel-neptun-lowest-price.html), Tučepi: around $140 a night, 24% less from Romania
+- [Bluesun Hotel Marina](https://arbitrica.com/blog/bluesun-hotel-marina-lowest-price.html), Brela: around $140 a night, 24% less from Mexico
+- [Sealeven Hotel & Residences](https://arbitrica.com/blog/sealeven-hotel-residences-lowest-price.html), Primorje-Gorski Kotar: around $140 a night, 22% less from Papua New Guinea
+- [Bluesun Hotel Elaphusa](https://arbitrica.com/blog/bluesun-hotel-elaphusa-lowest-price.html), Split-Dalmatia: around $140 a night, 24% less from Ecuador
+- [Keight Hotel Opatija, Curio Collection by Hilton](https://arbitrica.com/blog/keight-hotel-opatija-curio-collection-by-hilton-lowest-price.html): around $210 a night, 23% less from Romania
+- [Hyatt Regency Zadar](https://arbitrica.com/blog/hyatt-regency-zadar-lowest-price.html), Zadar: around $210 a night, 27% less from Ukraine
+- [Hilton Garden Inn Zagreb - Radnicka](https://arbitrica.com/blog/hilton-garden-inn-zagreb-radnicka-lowest-price.html), Zagreb: around $210 a night, 17% less from Ecuador
+- [Bluesun Hotel Borak](https://arbitrica.com/blog/bluesun-hotel-borak-lowest-price.html), Split-Dalmatia: around $140 a night, 25% less from Honduras
+- [Hotel Sky Beach](https://arbitrica.com/blog/hotel-sky-beach-lowest-price.html), Poljica: around $140 a night, 26% less from Costa Rica
+- [Bluesun Hotel Berulia](https://arbitrica.com/blog/bluesun-hotel-berulia-lowest-price.html), Brela: around $140 a night, 23% less from Papua New Guinea

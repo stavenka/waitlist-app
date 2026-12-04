@@ -1,4 +1,4 @@
-# Lowest hotel prices in Iran: 11 popular hotels
+# Lowest hotel prices in Iran: 20 popular hotels
 
 - [Abbasi Hotel](https://arbitrica.com/blog/abbasi-hotel-lowest-price.html), Isfahan: around $180 a night, 25% less from Poland
 - [Dariush Grand Hotel](https://arbitrica.com/blog/dariush-grand-hotel-lowest-price.html), Kish: around $180 a night, 25% less from Portugal
@@ -11,3 +11,12 @@
 - [El-Goli Pars Hotel](https://arbitrica.com/blog/el-goli-pars-hotel-lowest-price.html), Tabriz: around $120 a night, 25% less from Bulgaria
 - [Laleh International Hotel](https://arbitrica.com/blog/laleh-international-hotel-lowest-price.html), District 6: around $120 a night, 22% less from Australia
 - [Shiraz Grand Hotel](https://arbitrica.com/blog/shiraz-grand-hotel-lowest-price.html), Shiraz: around $180 a night, 24% less from Costa Rica
+- [Ferdowsi International Grand Hotel](https://arbitrica.com/blog/ferdowsi-international-grand-hotel-lowest-price.html), District 12: around $180 a night, 27% less from Costa Rica
+- [Amir Kabir Hotel](https://arbitrica.com/blog/amir-kabir-hotel-lowest-price.html), Arak: around $120 a night, 26% less from Guatemala
+- [Dad Hotel](https://arbitrica.com/blog/dad-hotel-lowest-price.html), Yazd: around $120 a night, 27% less from Costa Rica
+- [Negarestan Hotel](https://arbitrica.com/blog/negarestan-hotel-lowest-price.html), Kashan: around $120 a night, 19% less from Egypt
+- [Zagros Hotel](https://arbitrica.com/blog/zagros-hotel-lowest-price.html), Khvansar: around $120 a night, 24% less from Philippines
+- [Tehran Grand Hotel 2](https://arbitrica.com/blog/tehran-grand-hotel-2-lowest-price.html), District 6: around $180 a night, 21% less from Kazakhstan
+- [Pardisan Hotel](https://arbitrica.com/blog/pardisan-hotel-lowest-price.html), District 9: around $120 a night, 23% less from Papua New Guinea
+- [Aramis Hotel Tehran](https://arbitrica.com/blog/aramis-hotel-tehran-lowest-price.html), District 6: around $120 a night, 26% less from Tunisia
+- [Tehran Grand Hotel 1](https://arbitrica.com/blog/tehran-grand-hotel-1-lowest-price.html), District 6: around $180 a night, 25% less from Mexico

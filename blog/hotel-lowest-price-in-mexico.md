@@ -1,4 +1,4 @@
-# Lowest hotel prices in Mexico: 34 popular hotels
+# Lowest hotel prices in Mexico: 74 popular hotels
 
 - [Hotel Xcaret México](https://arbitrica.com/blog/hotel-xcaret-mexico-lowest-price.html), Playa del Carmen: around $900 a night, 22% less from Australia
 - [Hyatt Ziva Cancún](https://arbitrica.com/blog/hyatt-ziva-cancun-lowest-price.html), Cancún: around $620 a night, 24% less from Czechia
@@ -34,3 +34,43 @@
 - [Grand Hotel Tijuana](https://arbitrica.com/blog/grand-hotel-tijuana-lowest-price.html), Tijuana: around $210 a night, 25% less from Costa Rica
 - [Hotel Geneve Mexico City](https://arbitrica.com/blog/hotel-geneve-mexico-city-lowest-price.html): around $140 a night, 19% less from Papua New Guinea
 - [Hotel Caesars](https://arbitrica.com/blog/hotel-caesars-lowest-price.html), Tijuana: around $210 a night, 25% less from Sri Lanka
+- [Brick Hotel](https://arbitrica.com/blog/brick-hotel-lowest-price.html), Cuauhtémoc: around $140 a night, 27% less from Honduras
+- [Belmond Casa de Sierra Nevada](https://arbitrica.com/blog/belmond-casa-de-sierra-nevada-lowest-price.html): around $450 a night, 27% less from Honduras
+- [Las Casas B+B Boutique Hotel, Spa & Restaurante Cuernavaca](https://arbitrica.com/blog/las-casas-b-b-boutique-hotel-spa-restaurante-cuernavaca-lowest-price.html), Cuernavaca: around $210 a night, 25% less from Papua New Guinea
+- [Majestic Mirage Costa Mujeres - All-Suite Resort](https://arbitrica.com/blog/majestic-mirage-costa-mujeres-all-suite-resort-lowest-price.html), Quintana Roo: around $210 a night, 20% less from Ghana
+- [Grand Decameron Los Cabos, A Trademark All Inclusive Resort](https://arbitrica.com/blog/grand-decameron-los-cabos-a-trademark-all-inclusive-resort-lowest-price.html), Baja California Sur: around $210 a night, 24% less from Costa Rica
+- [Iberostar Selection Playa Mita](https://arbitrica.com/blog/iberostar-selection-playa-mita-lowest-price.html), Nayarit: around $140 a night, 24% less from Fiji
+- [Hotel Riu Vallarta](https://arbitrica.com/blog/hotel-riu-vallarta-lowest-price.html), Nuevo Nayarit: around $140 a night, 27% less from Fiji
+- [Iberostar Waves Quetzal](https://arbitrica.com/blog/iberostar-waves-quetzal-lowest-price.html), Quintana Roo: around $140 a night, 21% less from Ecuador
+- [JOIA Paraíso by Iberostar](https://arbitrica.com/blog/joia-paraiso-by-iberostar-lowest-price.html), Quintana Roo: around $140 a night, 22% less from Dominican Republic
+- [Iberostar Waves Cozumel](https://arbitrica.com/blog/iberostar-waves-cozumel-lowest-price.html), Quintana Roo: around $140 a night, 27% less from India
+- [Iberostar Selection Paraíso Lindo](https://arbitrica.com/blog/iberostar-selection-paraiso-lindo-lowest-price.html), Quintana Roo: around $140 a night, 24% less from Australia
+- [Hotel B Urban Xaman](https://arbitrica.com/blog/hotel-b-urban-xaman-lowest-price.html), Mexico: around $450 a night, 27% less from Papua New Guinea
+- [Hotel Riu Cancun](https://arbitrica.com/blog/hotel-riu-cancun-lowest-price.html), Hotel Zone: around $140 a night, 13% less from Costa Rica
+- [Hotel Riu Lupita](https://arbitrica.com/blog/hotel-riu-lupita-lowest-price.html), Playa del Carmen: around $140 a night, 27% less from Bolivia
+- [Iberostar Waves Paraiso del Mar](https://arbitrica.com/blog/iberostar-waves-paraiso-del-mar-lowest-price.html), Quintana Roo: around $140 a night, 24% less from India
+- [Hotel Riu Yucatan](https://arbitrica.com/blog/hotel-riu-yucatan-lowest-price.html), Playa del Carmen: around $140 a night, 18% less from New Zealand
+- [Hotel Riu Caribe](https://arbitrica.com/blog/hotel-riu-caribe-lowest-price.html), Hotel Zone: around $140 a night, 27% less from Paraguay
+- [Decameron La Marina, Ramada All Inclusive Resort](https://arbitrica.com/blog/decameron-la-marina-ramada-all-inclusive-resort-lowest-price.html), Nayarit: around $210 a night, 24% less from India
+- [Hotel Riu Flamingos](https://arbitrica.com/blog/hotel-riu-flamingos-lowest-price.html), Nuevo Nayarit: around $140 a night, 27% less from Honduras
+- [Hotel B Unique Cozumel](https://arbitrica.com/blog/hotel-b-unique-cozumel-lowest-price.html), San Miguel de Cozumel: around $140 a night, 23% less from Argentina
+- [Hotel Riu Palace Baja California](https://arbitrica.com/blog/hotel-riu-palace-baja-california-lowest-price.html), Cabo San Lucas: around $450 a night, 26% less from Czechia
+- [Hidden Beach Resort](https://arbitrica.com/blog/hidden-beach-resort-lowest-price.html), Playa del Carmen: around $210 a night, 19% less from Fiji
+- [Decameron Isla Coral, Ramada All Inclusive Resort](https://arbitrica.com/blog/decameron-isla-coral-ramada-all-inclusive-resort-lowest-price.html), Nayarit: around $210 a night, 26% less from Bulgaria
+- [Hotel Posada del Mar](https://arbitrica.com/blog/hotel-posada-del-mar-lowest-price.html), Isla Mujeres: around $140 a night, 23% less from Kenya
+- [Moon Palace Golf & Spa](https://arbitrica.com/blog/moon-palace-golf-spa-lowest-price.html), Riviera Maya: around $450 a night, 21% less from Egypt
+- [Hotel NYX Cancun](https://arbitrica.com/blog/hotel-nyx-cancun-lowest-price.html), Hotel Zone: around $140 a night, 24% less from Morocco
+- [Hotel Maya Caribe Faranda](https://arbitrica.com/blog/hotel-maya-caribe-faranda-lowest-price.html), Cancun: around $140 a night, 26% less from Hungary
+- [Playa Grande Resort & Grand Spa](https://arbitrica.com/blog/playa-grande-resort-grand-spa-lowest-price.html), Cabo San Lucas: around $210 a night, 27% less from Nigeria
+- [Decameron Los Cocos, Ramada All Inclusive Resort](https://arbitrica.com/blog/decameron-los-cocos-ramada-all-inclusive-resort-lowest-price.html), Nayarit: around $210 a night, 20% less from Dominican Republic
+- [Hotel B Cozumel](https://arbitrica.com/blog/hotel-b-cozumel-lowest-price.html), San Miguel de Cozumel: around $140 a night, 26% less from Argentina
+- [Grand Solmar Land's End Resort & Spa](https://arbitrica.com/blog/grand-solmar-land-s-end-resort-spa-lowest-price.html), Cabo San Lucas: around $210 a night, 25% less from Nigeria
+- [Hotel Fontan Reforma](https://arbitrica.com/blog/hotel-fontan-reforma-lowest-price.html), Mexico: around $140 a night, 22% less from Colombia
+- [Generations Riviera Maya Resort](https://arbitrica.com/blog/generations-riviera-maya-resort-lowest-price.html), Cancun: around $210 a night, 24% less from Malaysia
+- [El Dorado Seaside Suites](https://arbitrica.com/blog/el-dorado-seaside-suites-lowest-price.html), Puerto Aventuras: around $140 a night, 22% less from Hungary
+- [Hotel Riu Palace Quintana Roo](https://arbitrica.com/blog/hotel-riu-palace-quintana-roo-lowest-price.html), Quintana Roo: around $450 a night, 26% less from Guatemala
+- [Las Casas B+B Boutique Hotel](https://arbitrica.com/blog/las-casas-b-b-boutique-hotel-lowest-price.html), Cuernavaca: around $140 a night, 26% less from Dominican Republic
+- [Hotel Riu Dunamar](https://arbitrica.com/blog/hotel-riu-dunamar-lowest-price.html), Quintana Roo: around $140 a night, 26% less from New Zealand
+- [Hotel Riu Palace Mexico](https://arbitrica.com/blog/hotel-riu-palace-mexico-lowest-price.html), Playa del Carmen: around $450 a night, 27% less from Ukraine
+- [Hotel Dos Playas Faranda](https://arbitrica.com/blog/hotel-dos-playas-faranda-lowest-price.html), Cancun: around $140 a night, 25% less from Bangladesh
+- [Hotel Riu Ventura](https://arbitrica.com/blog/hotel-riu-ventura-lowest-price.html), Hotel Zone: around $140 a night, 19% less from South Africa

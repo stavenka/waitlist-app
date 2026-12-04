@@ -1,4 +1,4 @@
-# Lowest hotel prices in Belgium: 6 popular hotels
+# Lowest hotel prices in Belgium: 26 popular hotels
 
 - [The Hotel Brussels](https://arbitrica.com/blog/the-hotel-brussels-lowest-price.html), Brussels: around $150 a night, 21% less from Mexico
 - [Espérance Taverne & Hotel](https://arbitrica.com/blog/esperance-taverne-hotel-lowest-price.html), Brussels: around $150 a night, 27% less from New Zealand
@@ -6,3 +6,23 @@
 - [Hotel Damier](https://arbitrica.com/blog/hotel-damier-lowest-price.html), Kortrijk: around $150 a night, 21% less from South Africa
 - [Botanic Sanctuary Antwerp](https://arbitrica.com/blog/botanic-sanctuary-antwerp-lowest-price.html), Flemish Community: around $150 a night, 24% less from Peru
 - [Leonardo Hotel Antwerpen](https://arbitrica.com/blog/leonardo-hotel-antwerpen-lowest-price.html), Antwerp: around $150 a night, 26% less from Tanzania
+- [Hyllit Hotel Antwerp](https://arbitrica.com/blog/hyllit-hotel-antwerp-lowest-price.html), Antwerp: around $150 a night, 25% less from Argentina
+- [De Keyser Hotel](https://arbitrica.com/blog/de-keyser-hotel-lowest-price.html), Antwerp: around $150 a night, 26% less from Peru
+- [Poswick House](https://arbitrica.com/blog/poswick-house-lowest-price.html), Riemst: around $150 a night, 26% less from Czechia
+- [Van der Valk Hotel Drongen Gent](https://arbitrica.com/blog/van-der-valk-hotel-drongen-gent-lowest-price.html), Ghent: around $150 a night, 18% less from Tunisia
+- [Hilton Garden Inn Brussels Airport](https://arbitrica.com/blog/hilton-garden-inn-brussels-airport-lowest-price.html), Brussels: around $220 a night, 27% less from Australia
+- [Van der Valk Hotel Sélys Liège](https://arbitrica.com/blog/van-der-valk-hotel-selys-liege-lowest-price.html), Liège: around $150 a night, 25% less from Poland
+- [Hilton Brussels Grand Place](https://arbitrica.com/blog/hilton-brussels-grand-place-lowest-price.html), Brussels: around $220 a night, 26% less from Lithuania
+- [Van der Valk Hotel Verviers](https://arbitrica.com/blog/van-der-valk-hotel-verviers-lowest-price.html), electoral district of Verviers: around $150 a night, 18% less from Sri Lanka
+- [Van der Valk Hotel Brugge Oostkamp](https://arbitrica.com/blog/van-der-valk-hotel-brugge-oostkamp-lowest-price.html), Oostkamp: around $150 a night, 25% less from Lithuania
+- [Lindner Hotel Antwerp](https://arbitrica.com/blog/lindner-hotel-antwerp-lowest-price.html), Antwerp: around $150 a night, 25% less from Indonesia
+- [Van der Valk Hotel Luxembourg Arlon](https://arbitrica.com/blog/van-der-valk-hotel-luxembourg-arlon-lowest-price.html), Arlon: around $150 a night, 27% less from Romania
+- [DoubleTree by Hilton Brussels City](https://arbitrica.com/blog/doubletree-by-hilton-brussels-city-lowest-price.html), Brussels: around $220 a night, 25% less from Sri Lanka
+- [Van der Valk Hotel Nivelles - Sud](https://arbitrica.com/blog/van-der-valk-hotel-nivelles-sud-lowest-price.html), electoral district of Nivelles: around $150 a night, 27% less from Mexico
+- [Van der Valk Hotel Nazareth - Gent](https://arbitrica.com/blog/van-der-valk-hotel-nazareth-gent-lowest-price.html), Nazareth: around $150 a night, 25% less from Ghana
+- [Hilton Brussels City](https://arbitrica.com/blog/hilton-brussels-city-lowest-price.html), Brussels: around $220 a night, 27% less from Romania
+- [Van der Valk Hotel Mons Congres](https://arbitrica.com/blog/van-der-valk-hotel-mons-congres-lowest-price.html), Mons: around $150 a night, 26% less from Egypt
+- [Marriott Ghent Hotel](https://arbitrica.com/blog/marriott-ghent-hotel-lowest-price.html), Ghent: around $220 a night, 27% less from Egypt
+- [Van der Valk Hotel Beveren](https://arbitrica.com/blog/van-der-valk-hotel-beveren-lowest-price.html): around $150 a night, 26% less from Tanzania
+- [Motel One Brussels](https://arbitrica.com/blog/motel-one-brussels-lowest-price.html), Brussels: around $90 a night, 22% less from Tunisia
+- [Van der Valk Congres Hotel Liège](https://arbitrica.com/blog/van-der-valk-congres-hotel-liege-lowest-price.html), Liege: around $150 a night, 23% less from Dominican Republic

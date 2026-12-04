@@ -1,4 +1,4 @@
-# Lowest hotel prices in Philippines: 36 popular hotels
+# Lowest hotel prices in Philippines: 40 popular hotels
 
 - [Shangri-La The Fort, Manila](https://arbitrica.com/blog/shangri-la-the-fort-manila-lowest-price.html), Manila: around $300 a night, 23% less from Peru
 - [Okada Manila](https://arbitrica.com/blog/okada-manila-lowest-price.html), Manila: around $300 a night, 23% less from Ukraine
@@ -36,3 +36,7 @@
 - [Holiday Inn & Suites Makati](https://arbitrica.com/blog/holiday-inn-suites-makati-lowest-price.html), Makati: around $80 a night, 27% less from Mexico
 - [Manila Marriott Hotel](https://arbitrica.com/blog/manila-marriott-hotel-lowest-price.html), Pasay: around $120 a night, 19% less from Serbia
 - [Crowne Plaza Manila Galleria Philippines](https://arbitrica.com/blog/crowne-plaza-manila-galleria-philippines-lowest-price.html): around $120 a night, 25% less from Nigeria
+- [Sheraton Manila Bay](https://arbitrica.com/blog/sheraton-manila-bay-lowest-price.html), Malate: around $120 a night, 26% less from New Zealand
+- [The Marco Polo Plaza Cebu](https://arbitrica.com/blog/the-marco-polo-plaza-cebu-lowest-price.html): around $80 a night, 25% less from Papua New Guinea
+- [GV Tower Hotel](https://arbitrica.com/blog/gv-tower-hotel-lowest-price.html), Cebu: around $80 a night, 25% less from Dominican Republic
+- [Hilton Manila Newport World Resorts](https://arbitrica.com/blog/hilton-manila-newport-world-resorts-lowest-price.html), Pasay: around $120 a night, 23% less from Papua New Guinea

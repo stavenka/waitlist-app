@@ -1,4 +1,4 @@
-# Lowest hotel prices in Vietnam: 38 popular hotels
+# Lowest hotel prices in Vietnam: 55 popular hotels
 
 - [Sofitel Legend Metropole Hanoi](https://arbitrica.com/blog/sofitel-legend-metropole-hanoi-lowest-price.html), Hanoi: around $400 a night, 27% less from Papua New Guinea
 - [Lotte Hotel Hanoi](https://arbitrica.com/blog/lotte-hotel-hanoi-lowest-price.html), Hanoi: around $180 a night, 27% less from Pakistan
@@ -38,3 +38,20 @@
 - [InterContinental Hanoi Landmark 72](https://arbitrica.com/blog/intercontinental-hanoi-landmark-72-lowest-price.html), Mỹ Đình: around $100 a night, 22% less from Canada
 - [Amanoi](https://arbitrica.com/blog/amanoi-lowest-price.html): around $220 a night, 27% less from Honduras
 - [Saigon Morin Hotel](https://arbitrica.com/blog/saigon-morin-hotel-lowest-price.html), Phú Hội: around $70 a night, 27% less from Serbia
+- [Hanoi Daewoo Hotel](https://arbitrica.com/blog/hanoi-daewoo-hotel-lowest-price.html), Kim Mã: around $70 a night, 27% less from Poland
+- [Vinpearl Condotel Empire Nha Trang](https://arbitrica.com/blog/vinpearl-condotel-empire-nha-trang-lowest-price.html), Nha Trang: around $70 a night, 25% less from Romania
+- [Vinpearl Discovery 1 Nha Trang](https://arbitrica.com/blog/vinpearl-discovery-1-nha-trang-lowest-price.html), Nha Trang: around $70 a night, 14% less from Australia
+- [Vinpearl Condotel Beachfront Nha Trang](https://arbitrica.com/blog/vinpearl-condotel-beachfront-nha-trang-lowest-price.html), Nha Trang: around $70 a night, 26% less from Morocco
+- [Vinpearl Condotel Phu Ly](https://arbitrica.com/blog/vinpearl-condotel-phu-ly-lowest-price.html), Phủ Lý: around $70 a night, 26% less from Philippines
+- [Vinpearl Condotel Riverfront Da Nang](https://arbitrica.com/blog/vinpearl-condotel-riverfront-da-nang-lowest-price.html), Da Nang: around $70 a night, 20% less from Ukraine
+- [Silverland May Hotel](https://arbitrica.com/blog/silverland-may-hotel-lowest-price.html), Ho Chi Minh: around $70 a night, 27% less from Ghana
+- [Mercure Nha Trang Beach](https://arbitrica.com/blog/mercure-nha-trang-beach-lowest-price.html), Khánh Hòa: around $70 a night, 27% less from Kenya
+- [RMH Le Belhamy Beach Resort](https://arbitrica.com/blog/rmh-le-belhamy-beach-resort-lowest-price.html), Hội An: around $100 a night, 25% less from Sri Lanka
+- [NHAAN Resort & Spa Hoi An, Tapestry Collection by Hilton](https://arbitrica.com/blog/nhaan-resort-spa-hoi-an-tapestry-collection-by-hilton-lowest-price.html), Da Nang: around $100 a night, 27% less from Ghana
+- [La Festa Phu Quoc, Curio Collection by Hilton](https://arbitrica.com/blog/la-festa-phu-quoc-curio-collection-by-hilton-lowest-price.html), Kiên Giang: around $100 a night, 18% less from Peru
+- [Pandanus Resort](https://arbitrica.com/blog/pandanus-resort-lowest-price.html), Mũi Né: around $100 a night, 26% less from Australia
+- [Novotel Nha Trang](https://arbitrica.com/blog/novotel-nha-trang-lowest-price.html), Nha Trang: around $70 a night, 26% less from Pakistan
+- [Bay Hotel Ho Chi Minh](https://arbitrica.com/blog/bay-hotel-ho-chi-minh-lowest-price.html), Ho Chi Minh: around $70 a night, 24% less from Canada
+- [Carmelina Beach Resort](https://arbitrica.com/blog/carmelina-beach-resort-lowest-price.html): around $100 a night, 22% less from Romania
+- [grand mercure dalat](https://arbitrica.com/blog/grand-mercure-dalat-lowest-price.html), Đà Lạt: around $100 a night, 27% less from Lithuania
+- [Silverland Jolie Hotel](https://arbitrica.com/blog/silverland-jolie-hotel-lowest-price.html), Ho Chi Minh: around $70 a night, 18% less from Fiji

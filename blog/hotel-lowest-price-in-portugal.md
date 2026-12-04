@@ -1,4 +1,4 @@
-# Lowest hotel prices in Portugal: 43 popular hotels
+# Lowest hotel prices in Portugal: 79 popular hotels
 
 - [Four Seasons Hotel Ritz Lisbon](https://arbitrica.com/blog/four-seasons-hotel-ritz-lisbon-lowest-price.html), Lisbon: around $800 a night, 27% less from Croatia
 - [Tivoli Avenida Liberdade Lisboa](https://arbitrica.com/blog/tivoli-avenida-liberdade-lisboa-lowest-price.html), Lisbon: around $350 a night, 27% less from Fiji
@@ -43,3 +43,39 @@
 - [The Vintage House Douro Hotel](https://arbitrica.com/blog/the-vintage-house-douro-hotel-lowest-price.html), Pinhão: around $140 a night, 23% less from Guatemala
 - [Santa Cruz Village Hotel](https://arbitrica.com/blog/santa-cruz-village-hotel-lowest-price.html), Santa Cruz: around $140 a night, 23% less from Costa Rica
 - [Saccharum - Resort & Spa](https://arbitrica.com/blog/saccharum-resort-spa-lowest-price.html), Arco da Calheta: around $210 a night, 26% less from Kenya
+- [Pestana Grand](https://arbitrica.com/blog/pestana-grand-lowest-price.html), Funchal: around $210 a night, 22% less from Ukraine
+- [Pestana Village Garden Resort](https://arbitrica.com/blog/pestana-village-garden-resort-lowest-price.html), São Martinho: around $210 a night, 23% less from Philippines
+- [CBR Boutique Hotel](https://arbitrica.com/blog/cbr-boutique-hotel-lowest-price.html), Coimbra: around $140 a night, 19% less from Kazakhstan
+- [Quinta das Vistas Palace Gardens](https://arbitrica.com/blog/quinta-das-vistas-palace-gardens-lowest-price.html), São Pedro: around $450 a night, 20% less from Tanzania
+- [Star Inn Lisbon Airport](https://arbitrica.com/blog/star-inn-lisbon-airport-lowest-price.html), Lisbon: around $140 a night, 24% less from Romania
+- [Pestana Vila Lido](https://arbitrica.com/blog/pestana-vila-lido-lowest-price.html), Funchal: around $140 a night, 24% less from Chile
+- [Quinta Perestrello](https://arbitrica.com/blog/quinta-perestrello-lowest-price.html), São Martinho: around $140 a night, 24% less from New Zealand
+- [Enotel Sunset Bay](https://arbitrica.com/blog/enotel-sunset-bay-lowest-price.html), Ponta do Sol: around $140 a night, 23% less from Costa Rica
+- [Hotel da Aldeia](https://arbitrica.com/blog/hotel-da-aldeia-lowest-price.html), Algarve: around $140 a night, 27% less from Papua New Guinea
+- [Iberostar Selection Lisboa](https://arbitrica.com/blog/iberostar-selection-lisboa-lowest-price.html), Lisbon: around $140 a night, 24% less from Sri Lanka
+- [Hotel Vincci Ponte de Ferro](https://arbitrica.com/blog/hotel-vincci-ponte-de-ferro-lowest-price.html), Porto: around $140 a night, 26% less from Hungary
+- [Cénica Porto Hotel, Curio Collection by Hilton](https://arbitrica.com/blog/cenica-porto-hotel-curio-collection-by-hilton-lowest-price.html), Porto: around $210 a night, 24% less from Poland
+- [Hotel Aeroporto](https://arbitrica.com/blog/hotel-aeroporto-lowest-price.html): around $140 a night, 26% less from Philippines
+- [Star Inn Peniche](https://arbitrica.com/blog/star-inn-peniche-lowest-price.html), Peniche: around $140 a night, 27% less from Malaysia
+- [Iberostar Selection Lagos Algarve](https://arbitrica.com/blog/iberostar-selection-lagos-algarve-lowest-price.html), Algarve: around $140 a night, 26% less from Romania
+- [Legacy Hotel Cascais, Curio Collection by Hilton](https://arbitrica.com/blog/legacy-hotel-cascais-curio-collection-by-hilton-lowest-price.html), Lisbon: around $210 a night, 27% less from Bangladesh
+- [Amarello Hotel Praia Santo Andre, Tapestry Collection by Hilton](https://arbitrica.com/blog/amarello-hotel-praia-santo-andre-tapestry-collection-by-hilton-lowest-price.html), Santiago do Cacém: around $210 a night, 27% less from Bolivia
+- [Hilton Garden Inn Evora](https://arbitrica.com/blog/hilton-garden-inn-evora-lowest-price.html), Évora: around $210 a night, 16% less from Costa Rica
+- [The Emerald House Lisbon, Curio Collection by Hilton](https://arbitrica.com/blog/the-emerald-house-lisbon-curio-collection-by-hilton-lowest-price.html), Lisbon: around $210 a night, 24% less from Papua New Guinea
+- [DoubleTree by Hilton Lisbon - Fontana Park](https://arbitrica.com/blog/doubletree-by-hilton-lisbon-fontana-park-lowest-price.html), Lisbon: around $210 a night, 22% less from Philippines
+- [InterContinental Lisbon](https://arbitrica.com/blog/intercontinental-lisbon-lowest-price.html), Lisbon: around $210 a night, 25% less from Kenya
+- [Solaris Hotel](https://arbitrica.com/blog/solaris-hotel-lowest-price.html), Setúbal: around $140 a night, 18% less from Canada
+- [Hotel Vincci Alfama](https://arbitrica.com/blog/hotel-vincci-alfama-lowest-price.html), Lisbon: around $140 a night, 27% less from Dominican Republic
+- [Casa de Sada Algarve Beach Resort, Curio Collection by Hilton](https://arbitrica.com/blog/casa-de-sada-algarve-beach-resort-curio-collection-by-hilton-lowest-price.html), Armação de Pêra: around $210 a night, 25% less from New Zealand
+- [Hyatt Regency Lisbon](https://arbitrica.com/blog/hyatt-regency-lisbon-lowest-price.html), Lisbon: around $210 a night, 18% less from Peru
+- [Star Inn Porto](https://arbitrica.com/blog/star-inn-porto-lowest-price.html), Ramalde: around $140 a night, 27% less from Ghana
+- [Porto Dona Maria Golf & Resort](https://arbitrica.com/blog/porto-dona-maria-golf-resort-lowest-price.html), Luz: around $210 a night, 23% less from Nigeria
+- [Pestana Tróia Eco Resort](https://arbitrica.com/blog/pestana-troia-eco-resort-lowest-price.html), Grândola: around $210 a night, 25% less from Malaysia
+- [DUO Hotel Lisbon, Curio Collection by Hilton](https://arbitrica.com/blog/duo-hotel-lisbon-curio-collection-by-hilton-lowest-price.html), Lisbon: around $210 a night, 23% less from Australia
+- [BessaHotel Liberdade](https://arbitrica.com/blog/bessahotel-liberdade-lowest-price.html), Lisbon: around $140 a night, 26% less from Kenya
+- [Oporto Airport & Business Hotel](https://arbitrica.com/blog/oporto-airport-business-hotel-lowest-price.html): around $140 a night, 25% less from Malaysia
+- [Hotel Vincci Liberdade](https://arbitrica.com/blog/hotel-vincci-liberdade-lowest-price.html), Lisbon: around $140 a night, 27% less from Paraguay
+- [Hotel Beta Porto](https://arbitrica.com/blog/hotel-beta-porto-lowest-price.html), Porto: around $140 a night, 23% less from Poland
+- [Douro Royal Valley Hotel](https://arbitrica.com/blog/douro-royal-valley-hotel-lowest-price.html), Baião: around $140 a night, 24% less from Paraguay
+- [Hotel Spa Boa Vista](https://arbitrica.com/blog/hotel-spa-boa-vista-lowest-price.html), Albufeira: around $210 a night, 25% less from Fiji
+- [Hyatt Regency Vilamoura Algarve](https://arbitrica.com/blog/hyatt-regency-vilamoura-algarve-lowest-price.html), Algarve: around $210 a night, 26% less from Bulgaria

@@ -1,4 +1,4 @@
-# Lowest hotel prices in Finland: 30 popular hotels
+# Lowest hotel prices in Finland: 38 popular hotels
 
 - [Hotel Kämp](https://arbitrica.com/blog/hotel-kamp-lowest-price.html), Helsinki: around $180 a night, 22% less from Bangladesh
 - [Hotel Torni](https://arbitrica.com/blog/hotel-torni-lowest-price.html), Helsinki: around $180 a night, 26% less from Sri Lanka
@@ -30,3 +30,11 @@
 - [Hilton Helsinki Strand](https://arbitrica.com/blog/hilton-helsinki-strand-lowest-price.html), Helsinki: around $180 a night, 27% less from Colombia
 - [Hotel Kalevala](https://arbitrica.com/blog/hotel-kalevala-lowest-price.html), Kuhmo: around $120 a night, 21% less from Nigeria
 - [Santa's Hotel Santa Claus](https://arbitrica.com/blog/santa-s-hotel-santa-claus-lowest-price.html), Rovaniemi: around $120 a night, 27% less from South Africa
+- [Break Sokos Hotel Flamingo](https://arbitrica.com/blog/break-sokos-hotel-flamingo-lowest-price.html), Vantaa: around $120 a night, 19% less from Czechia
+- [Sokos Hotel Lappee](https://arbitrica.com/blog/sokos-hotel-lappee-lowest-price.html), Lappeenranta: around $120 a night, 21% less from Portugal
+- [Hotel Arkipelag](https://arbitrica.com/blog/hotel-arkipelag-lowest-price.html), Mariehamn: around $120 a night, 26% less from Costa Rica
+- [Santa's Hotel Tunturi](https://arbitrica.com/blog/santa-s-hotel-tunturi-lowest-price.html), Inari: around $120 a night, 23% less from Chile
+- [Scandic Eden Nokia](https://arbitrica.com/blog/scandic-eden-nokia-lowest-price.html), Nokia: around $120 a night, 21% less from Tunisia
+- [Scandic Rosendahl](https://arbitrica.com/blog/scandic-rosendahl-lowest-price.html), Tampere: around $120 a night, 26% less from Panama
+- [Saariselkä Inn](https://arbitrica.com/blog/saariselka-inn-lowest-price.html), Inari: around $120 a night, 25% less from Sri Lanka
+- [Dream Hostel & Hotel](https://arbitrica.com/blog/dream-hostel-hotel-lowest-price.html), Tampere: around $70 a night, 27% less from Serbia

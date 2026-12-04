@@ -1,4 +1,4 @@
-# Lowest hotel prices in Turkey: 15 popular hotels
+# Lowest hotel prices in Turkey: 80 popular hotels
 
 - [Mardan Palace](https://arbitrica.com/blog/mardan-palace-lowest-price.html), Aksu: around $350 a night, 27% less from Bulgaria
 - [Hilton Izmir](https://arbitrica.com/blog/hilton-izmir-lowest-price.html), Konak: around $160 a night, 24% less from Ecuador
@@ -15,3 +15,68 @@
 - [Grand Hotel Konya](https://arbitrica.com/blog/grand-hotel-konya-lowest-price.html), Selçuklu: around $160 a night, 25% less from Fiji
 - [Hilton Istanbul Kozyatagi](https://arbitrica.com/blog/hilton-istanbul-kozyatagi-lowest-price.html), Istanbul: around $160 a night, 26% less from Tanzania
 - [Balçova Thermal Hotel](https://arbitrica.com/blog/balcova-thermal-hotel-lowest-price.html), Balçova district: around $110 a night, 16% less from South Africa
+- [Grand Kartal](https://arbitrica.com/blog/grand-kartal-lowest-price.html), Seben district: around $160 a night, 24% less from Romania
+- [Hagia Sofia Mansions Istanbul, Curio Collection by Hilton](https://arbitrica.com/blog/hagia-sofia-mansions-istanbul-curio-collection-by-hilton-lowest-price.html), Fatih: around $160 a night, 20% less from Pakistan
+- [Grand Hyatt İzmir İstinyePark](https://arbitrica.com/blog/grand-hyatt-izmir-istinyepark-lowest-price.html), Balçova district: around $160 a night, 20% less from Costa Rica
+- [Miracle Resort Hotel](https://arbitrica.com/blog/miracle-resort-hotel-lowest-price.html), Antalya: around $160 a night, 20% less from Panama
+- [The Peninsula Istanbul](https://arbitrica.com/blog/the-peninsula-istanbul-lowest-price.html), Beyoğlu: around $350 a night, 27% less from Ukraine
+- [Anda Barut Collection](https://arbitrica.com/blog/anda-barut-collection-lowest-price.html), Didim district: around $110 a night, 25% less from Dominican Republic
+- [Le Méridien Istanbul Etiler](https://arbitrica.com/blog/le-meridien-istanbul-etiler-lowest-price.html), Istanbul: around $110 a night, 27% less from Egypt
+- [Hampton by Hilton Istanbul Sirkeci](https://arbitrica.com/blog/hampton-by-hilton-istanbul-sirkeci-lowest-price.html), Istanbul: around $70 a night, 27% less from Canada
+- [Hilton Dalaman Sarıgerme Resort & Spa](https://arbitrica.com/blog/hilton-dalaman-sargerme-resort-spa-lowest-price.html), Muğla: around $350 a night, 27% less from Guatemala
+- [DoubleTree by Hilton Canakkale](https://arbitrica.com/blog/doubletree-by-hilton-canakkale-lowest-price.html): around $160 a night, 27% less from India
+- [The Plaza Bodrum](https://arbitrica.com/blog/the-plaza-bodrum-lowest-price.html), Bodrum: around $110 a night, 27% less from Thailand
+- [DoubleTree by Hilton Istanbul Topkapi](https://arbitrica.com/blog/doubletree-by-hilton-istanbul-topkapi-lowest-price.html), Topkapı: around $160 a night, 16% less from Romania
+- [DoubleTree by Hilton Trabzon](https://arbitrica.com/blog/doubletree-by-hilton-trabzon-lowest-price.html), Trabzon: around $160 a night, 26% less from Papua New Guinea
+- [Hampton by Hilton Cerkezkoy](https://arbitrica.com/blog/hampton-by-hilton-cerkezkoy-lowest-price.html): around $70 a night, 23% less from Hungary
+- [DoubleTree by Hilton Istanbul - Sirkeci](https://arbitrica.com/blog/doubletree-by-hilton-istanbul-sirkeci-lowest-price.html), Istanbul: around $160 a night, 23% less from Ghana
+- [Hilton Garden Inn Sanliurfa](https://arbitrica.com/blog/hilton-garden-inn-sanliurfa-lowest-price.html), Şanlıurfa: around $160 a night, 21% less from Papua New Guinea
+- [Hampton by Hilton Istanbul Old City](https://arbitrica.com/blog/hampton-by-hilton-istanbul-old-city-lowest-price.html), Istanbul: around $70 a night, 27% less from Honduras
+- [Hampton by Hilton Izmir Aliaga](https://arbitrica.com/blog/hampton-by-hilton-izmir-aliaga-lowest-price.html), Aliağa: around $70 a night, 18% less from Dominican Republic
+- [Feronya Hotel](https://arbitrica.com/blog/feronya-hotel-lowest-price.html), Istanbul: around $110 a night, 21% less from Kenya
+- [My Dora Hotel](https://arbitrica.com/blog/my-dora-hotel-lowest-price.html), Kadıköy: around $110 a night, 23% less from Serbia
+- [Hilton Istanbul Maslak](https://arbitrica.com/blog/hilton-istanbul-maslak-lowest-price.html), Sarıyer: around $160 a night, 27% less from Argentina
+- [Hampton by Hilton Canakkale Gallipoli](https://arbitrica.com/blog/hampton-by-hilton-canakkale-gallipoli-lowest-price.html), Gelibolu: around $70 a night, 26% less from Lithuania
+- [DoubleTree by Hilton Avanos - Cappadocia](https://arbitrica.com/blog/doubletree-by-hilton-avanos-cappadocia-lowest-price.html), Nevşehir: around $160 a night, 17% less from Philippines
+- [DoubleTree by Hilton Ankara Incek](https://arbitrica.com/blog/doubletree-by-hilton-ankara-incek-lowest-price.html), Ankara: around $160 a night, 26% less from New Zealand
+- [Ilıca Hotel](https://arbitrica.com/blog/ilca-hotel-lowest-price.html), Çeşme: around $110 a night, 23% less from South Africa
+- [Amanruya](https://arbitrica.com/blog/amanruya-lowest-price.html): around $350 a night, 20% less from Romania
+- [Hilton Garden Inn Istanbul Golden Horn](https://arbitrica.com/blog/hilton-garden-inn-istanbul-golden-horn-lowest-price.html), Istanbul: around $160 a night, 26% less from Lithuania
+- [EA Exclusive Hotel](https://arbitrica.com/blog/ea-exclusive-hotel-lowest-price.html), Istanbul: around $110 a night, 26% less from Panama
+- [DoubleTree by Hilton Kocaeli](https://arbitrica.com/blog/doubletree-by-hilton-kocaeli-lowest-price.html), Kocaeli Province: around $160 a night, 19% less from Australia
+- [Hilton Garden Inn Mardin](https://arbitrica.com/blog/hilton-garden-inn-mardin-lowest-price.html), Mardin Province: around $160 a night, 18% less from New Zealand
+- [Hilton Garden Inn Corlu](https://arbitrica.com/blog/hilton-garden-inn-corlu-lowest-price.html), Çorlu: around $160 a night, 18% less from Australia
+- [Hilton Garden Inn Istanbul Beylikduzu](https://arbitrica.com/blog/hilton-garden-inn-istanbul-beylikduzu-lowest-price.html), Istanbul: around $160 a night, 27% less from South Africa
+- [Mençuna Lodges](https://arbitrica.com/blog/mencuna-lodges-lowest-price.html), Arhavi district: around $110 a night, 15% less from Colombia
+- [Hampton by Hilton Kahramanmaras](https://arbitrica.com/blog/hampton-by-hilton-kahramanmaras-lowest-price.html), Kahramanmaraş: around $350 a night, 26% less from Bolivia
+- [Hilton Garden Inn Safranbolu](https://arbitrica.com/blog/hilton-garden-inn-safranbolu-lowest-price.html), Safranbolu: around $160 a night, 27% less from Romania
+- [Hampton by Hilton Istanbul Zeytinburnu](https://arbitrica.com/blog/hampton-by-hilton-istanbul-zeytinburnu-lowest-price.html), Istanbul: around $70 a night, 27% less from Papua New Guinea
+- [Hyatt Regency Istanbul Ataköy](https://arbitrica.com/blog/hyatt-regency-istanbul-atakoy-lowest-price.html), Istanbul: around $160 a night, 27% less from Ecuador
+- [Grand Hyatt Istanbul](https://arbitrica.com/blog/grand-hyatt-istanbul-lowest-price.html), Istanbul: around $160 a night, 27% less from Mexico
+- [Smart Hotel İzmir](https://arbitrica.com/blog/smart-hotel-izmir-lowest-price.html), Konak: around $110 a night, 23% less from Peru
+- [Adana HiltonSA](https://arbitrica.com/blog/adana-hiltonsa-lowest-price.html): around $160 a night, 24% less from Peru
+- [Hampton by Hilton Samsun](https://arbitrica.com/blog/hampton-by-hilton-samsun-lowest-price.html), Samsun: around $70 a night, 27% less from Canada
+- [DoubleTree by Hilton Hotel Istanbul - Moda](https://arbitrica.com/blog/doubletree-by-hilton-hotel-istanbul-moda-lowest-price.html), Istanbul: around $160 a night, 21% less from Serbia
+- [Elika Cave Suites Cappadocia, Curio Collection by Hilton](https://arbitrica.com/blog/elika-cave-suites-cappadocia-curio-collection-by-hilton-lowest-price.html), Ortahisar: around $160 a night, 23% less from Mexico
+- [Mineo Hotel Taksim](https://arbitrica.com/blog/mineo-hotel-taksim-lowest-price.html), Istanbul: around $110 a night, 17% less from Colombia
+- [Palazzo Donizetti Istanbul, Tapestry Collection by Hilton](https://arbitrica.com/blog/palazzo-donizetti-istanbul-tapestry-collection-by-hilton-lowest-price.html), Istanbul: around $160 a night, 20% less from Bolivia
+- [Hampton by Hilton Istanbul Sisli](https://arbitrica.com/blog/hampton-by-hilton-istanbul-sisli-lowest-price.html), Şişli: around $70 a night, 26% less from Papua New Guinea
+- [DoubleTree by Hilton Istanbul Gayrettepe](https://arbitrica.com/blog/doubletree-by-hilton-istanbul-gayrettepe-lowest-price.html), Istanbul: around $160 a night, 20% less from Morocco
+- [Hilton Garden Inn Eskisehir](https://arbitrica.com/blog/hilton-garden-inn-eskisehir-lowest-price.html), Eskişehir: around $160 a night, 26% less from Sri Lanka
+- [DoubleTree by Hilton Kars Sarikamis](https://arbitrica.com/blog/doubletree-by-hilton-kars-sarikamis-lowest-price.html), Kars: around $160 a night, 27% less from Australia
+- [DoubleTree by Hilton Bodrum Isil Club All-Inclusive Resort](https://arbitrica.com/blog/doubletree-by-hilton-bodrum-isil-club-all-inclusive-resort-lowest-price.html), Bodrum: around $160 a night, 22% less from Colombia
+- [Hilton Garden Inn Erzurum](https://arbitrica.com/blog/hilton-garden-inn-erzurum-lowest-price.html), Erzurum: around $160 a night, 16% less from New Zealand
+- [Hyatt House Gebze](https://arbitrica.com/blog/hyatt-house-gebze-lowest-price.html), Gebze: around $160 a night, 26% less from Chile
+- [Hilton Bursa Convention Center & Spa](https://arbitrica.com/blog/hilton-bursa-convention-center-spa-lowest-price.html), Bursa: around $160 a night, 25% less from Bolivia
+- [DoubleTree by Hilton Gaziantep](https://arbitrica.com/blog/doubletree-by-hilton-gaziantep-lowest-price.html), Gaziantep: around $160 a night, 21% less from Panama
+- [Hampton by Hilton Ordu](https://arbitrica.com/blog/hampton-by-hilton-ordu-lowest-price.html), Turkey: around $70 a night, 24% less from Costa Rica
+- [Okura Spa & Resort Cappadocia](https://arbitrica.com/blog/okura-spa-resort-cappadocia-lowest-price.html), Mustafapaşa: around $160 a night, 27% less from Serbia
+- [Canopy by Hilton Izmir Bomonti](https://arbitrica.com/blog/canopy-by-hilton-izmir-bomonti-lowest-price.html), İzmir: around $160 a night, 27% less from Pakistan
+- [Hampton by Hilton Gaziantep](https://arbitrica.com/blog/hampton-by-hilton-gaziantep-lowest-price.html), Gaziantep: around $70 a night, 24% less from Guatemala
+- [DoubleTree by Hilton Istanbul - Piyalepasa](https://arbitrica.com/blog/doubletree-by-hilton-istanbul-piyalepasa-lowest-price.html), Istanbul: around $160 a night, 24% less from Sri Lanka
+- [DoubleTree by Hilton Istanbul - Tuzla](https://arbitrica.com/blog/doubletree-by-hilton-istanbul-tuzla-lowest-price.html), Tuzla: around $160 a night, 26% less from Romania
+- [DoubleTree by Hilton Sanliurfa](https://arbitrica.com/blog/doubletree-by-hilton-sanliurfa-lowest-price.html), Şanlıurfa: around $160 a night, 26% less from Ukraine
+- [DoubleTree by Hilton Kusadasi](https://arbitrica.com/blog/doubletree-by-hilton-kusadasi-lowest-price.html), Kuşadası: around $160 a night, 22% less from New Zealand
+- [Elite World Comfy Hotel](https://arbitrica.com/blog/elite-world-comfy-hotel-lowest-price.html), Istanbul: around $110 a night, 25% less from South Africa
+- [Hilton Garden Inn Kocaeli Sekerpinar](https://arbitrica.com/blog/hilton-garden-inn-kocaeli-sekerpinar-lowest-price.html), Kocaeli: around $160 a night, 27% less from Dominican Republic
+- [The Ritus Hotel Istanbul Sultanahmet, Tapestry Collection by Hilton](https://arbitrica.com/blog/the-ritus-hotel-istanbul-sultanahmet-tapestry-collection-by-hilton-lowest-price.html), Istanbul: around $160 a night, 24% less from Ecuador

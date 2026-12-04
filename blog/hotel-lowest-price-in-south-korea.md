@@ -1,4 +1,4 @@
-# Lowest hotel prices in South Korea: 38 popular hotels
+# Lowest hotel prices in South Korea: 43 popular hotels
 
 - [Lotte Hotel Seoul](https://arbitrica.com/blog/lotte-hotel-seoul-lowest-price.html), Seoul: around $300 a night, 24% less from Ghana
 - [Signiel Seoul](https://arbitrica.com/blog/signiel-seoul-lowest-price.html), Seoul: around $550 a night, 25% less from South Africa
@@ -38,3 +38,8 @@
 - [Inspire Entertainment Resort](https://arbitrica.com/blog/inspire-entertainment-resort-lowest-price.html), Unseo-dong: around $200 a night, 21% less from Lithuania
 - [Grand InterContinental Seoul Parnas](https://arbitrica.com/blog/grand-intercontinental-seoul-parnas-lowest-price.html), Seoul: around $200 a night, 24% less from Morocco
 - [Hotel Koryo](https://arbitrica.com/blog/hotel-koryo-lowest-price.html), Seoul: around $130 a night, 26% less from Croatia
+- [Seoul Dragon City](https://arbitrica.com/blog/seoul-dragon-city-lowest-price.html), Seoul: around $130 a night, 26% less from Indonesia
+- [Ramada Plaza by Wyndham Jeju Ocean Front](https://arbitrica.com/blog/ramada-plaza-by-wyndham-jeju-ocean-front-lowest-price.html): around $130 a night, 25% less from Croatia
+- [Handpicked Hotel & Collections](https://arbitrica.com/blog/handpicked-hotel-collections-lowest-price.html), Seoul: around $130 a night, 27% less from Australia
+- [Hotel Inter-Burgo Wonju](https://arbitrica.com/blog/hotel-inter-burgo-wonju-lowest-price.html): around $130 a night, 25% less from Czechia
+- [Ramada Plaza Jeju](https://arbitrica.com/blog/ramada-plaza-jeju-lowest-price.html), Jeju Province: around $130 a night, 27% less from Philippines

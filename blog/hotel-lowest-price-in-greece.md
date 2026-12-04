@@ -1,4 +1,4 @@
-# Lowest hotel prices in Greece: 33 popular hotels
+# Lowest hotel prices in Greece: 79 popular hotels
 
 - [Hotel Grande Bretagne](https://arbitrica.com/blog/hotel-grande-bretagne-lowest-price.html), Athens: around $650 a night, 21% less from Ecuador
 - [Electra Palace Athens](https://arbitrica.com/blog/electra-palace-athens-lowest-price.html), Athens: around $280 a night, 26% less from Bolivia
@@ -33,3 +33,49 @@
 - [President Hotel Athens](https://arbitrica.com/blog/president-hotel-athens-lowest-price.html), Athens: around $160 a night, 26% less from Chile
 - [Conrad Athens The Ilisian](https://arbitrica.com/blog/conrad-athens-the-ilisian-lowest-price.html), Athens: around $510 a night, 24% less from South Africa
 - [Messonghi Beach Holiday Resort](https://arbitrica.com/blog/messonghi-beach-holiday-resort-lowest-price.html): around $240 a night, 23% less from New Zealand
+- [Elea Beach Hotel](https://arbitrica.com/blog/elea-beach-hotel-lowest-price.html), Dassia: around $160 a night, 27% less from Egypt
+- [Corfu Palace Hotel](https://arbitrica.com/blog/corfu-palace-hotel-lowest-price.html), Central Corfu and Diapontia Islands: around $510 a night, 22% less from Egypt
+- [Likoria Hotel](https://arbitrica.com/blog/likoria-hotel-lowest-price.html), Arachova: around $160 a night, 27% less from Indonesia
+- [Capsis Bristol Boutique Hotel](https://arbitrica.com/blog/capsis-bristol-boutique-hotel-lowest-price.html), Thessaloniki: around $160 a night, 26% less from Bolivia
+- [Manifest Boutique Hotel](https://arbitrica.com/blog/manifest-boutique-hotel-lowest-price.html), East Mani: around $160 a night, 24% less from South Africa
+- [Anemolia Mountain Resort](https://arbitrica.com/blog/anemolia-mountain-resort-lowest-price.html), Arachova: around $240 a night, 21% less from Philippines
+- [Porto Rio Hotel](https://arbitrica.com/blog/porto-rio-hotel-lowest-price.html), Patras: around $160 a night, 21% less from New Zealand
+- [Isla Brown Chania Resort, Curio Collection by Hilton](https://arbitrica.com/blog/isla-brown-chania-resort-curio-collection-by-hilton-lowest-price.html), Chania: around $240 a night, 23% less from New Zealand
+- [Hyatt Regency Thessaloniki](https://arbitrica.com/blog/hyatt-regency-thessaloniki-lowest-price.html), Thessaloniki: around $240 a night, 24% less from Papua New Guinea
+- [Chania Flair Boutique Hotel, Tapestry Collection by Hilton](https://arbitrica.com/blog/chania-flair-boutique-hotel-tapestry-collection-by-hilton-lowest-price.html), Chania: around $240 a night, 23% less from Papua New Guinea
+- [Grand Hyatt Athens](https://arbitrica.com/blog/grand-hyatt-athens-lowest-price.html), Athens: around $240 a night, 22% less from Colombia
+- [Isla Brown Corinthia Resort & Spa, Curio Collection by Hilton](https://arbitrica.com/blog/isla-brown-corinthia-resort-spa-curio-collection-by-hilton-lowest-price.html): around $240 a night, 24% less from Bolivia
+- [Iberostar Waves Creta Panorama & Mare](https://arbitrica.com/blog/iberostar-waves-creta-panorama-mare-lowest-price.html), Crete Region: around $160 a night, 25% less from Croatia
+- [Semeli Coast Mykonos, Curio Collection by Hilton](https://arbitrica.com/blog/semeli-coast-mykonos-curio-collection-by-hilton-lowest-price.html), Mykonos: around $240 a night, 25% less from Thailand
+- [Myconian Naia - Preferred Hotels & Resorts](https://arbitrica.com/blog/myconian-naia-preferred-hotels-resorts-lowest-price.html): around $240 a night, 27% less from Mexico
+- [Myconian O Hotel](https://arbitrica.com/blog/myconian-o-hotel-lowest-price.html): around $160 a night, 26% less from Vietnam
+- [Arta Palace Hotel](https://arbitrica.com/blog/arta-palace-hotel-lowest-price.html), Arta: around $510 a night, 27% less from Serbia
+- [Hotel Stavris](https://arbitrica.com/blog/hotel-stavris-lowest-price.html), Hora Sfakion: around $160 a night, 25% less from Kazakhstan
+- [Hotel Vincci EverEden](https://arbitrica.com/blog/hotel-vincci-evereden-lowest-price.html), Attica Region: around $160 a night, 27% less from Egypt
+- [Diamond Suites- Philian Hotels and Resorts](https://arbitrica.com/blog/diamond-suites-philian-hotels-and-resorts-lowest-price.html), Thessaloniki: around $240 a night, 26% less from New Zealand
+- [Myconian Avaton - Design Hotels](https://arbitrica.com/blog/myconian-avaton-design-hotels-lowest-price.html): around $160 a night, 26% less from Nigeria
+- [Myconian Villa Collection - Preferred Hotels & Resorts](https://arbitrica.com/blog/myconian-villa-collection-preferred-hotels-resorts-lowest-price.html): around $240 a night, 27% less from Ecuador
+- [Grand Hotel Dentro](https://arbitrica.com/blog/grand-hotel-dentro-lowest-price.html), Konitsa: around $240 a night, 18% less from Croatia
+- [Alexandros Boutique Hotel](https://arbitrica.com/blog/alexandros-boutique-hotel-lowest-price.html), Argos-Mykines: around $160 a night, 21% less from Bangladesh
+- [Ignatia Hotel](https://arbitrica.com/blog/ignatia-hotel-lowest-price.html), Argos-Mykines: around $160 a night, 25% less from Fiji
+- [Uma Ray Suites](https://arbitrica.com/blog/uma-ray-suites-lowest-price.html), Santorini: around $160 a night, 21% less from Morocco
+- [Leto Nuevo Hotel](https://arbitrica.com/blog/leto-nuevo-hotel-lowest-price.html), Nafplio: around $160 a night, 23% less from Colombia
+- [Sunset Hotel](https://arbitrica.com/blog/sunset-hotel-lowest-price.html), North Kynouria: around $160 a night, 26% less from New Zealand
+- [Myconian Imperial - Leading Hotels of the World](https://arbitrica.com/blog/myconian-imperial-leading-hotels-of-the-world-lowest-price.html): around $160 a night, 23% less from Bangladesh
+- [Palladion Boutique Hotel](https://arbitrica.com/blog/palladion-boutique-hotel-lowest-price.html), Argos-Mykines: around $160 a night, 27% less from Egypt
+- [Aroma Suites](https://arbitrica.com/blog/aroma-suites-lowest-price.html), Santorini: around $160 a night, 19% less from Morocco
+- [Kyparissia Beach Hotel](https://arbitrica.com/blog/kyparissia-beach-hotel-lowest-price.html): around $160 a night, 24% less from Costa Rica
+- [SanSal Boutique Hotel](https://arbitrica.com/blog/sansal-boutique-hotel-lowest-price.html), Chania: around $160 a night, 21% less from Fiji
+- [Impero Luxury Suites](https://arbitrica.com/blog/impero-luxury-suites-lowest-price.html), Nafplio: around $160 a night, 22% less from Peru
+- [Gefyri Hotel](https://arbitrica.com/blog/gefyri-hotel-lowest-price.html), Konitsa: around $160 a night, 27% less from Bangladesh
+- [Konitsa Montain Hotel](https://arbitrica.com/blog/konitsa-montain-hotel-lowest-price.html), Konitsa: around $160 a night, 13% less from Australia
+- [Royal Myconian - Leading Hotels of the World](https://arbitrica.com/blog/royal-myconian-leading-hotels-of-the-world-lowest-price.html): around $160 a night, 25% less from Canada
+- [Hotel Akrotiri](https://arbitrica.com/blog/hotel-akrotiri-lowest-price.html), Chania: around $160 a night, 26% less from Nigeria
+- [Emmantina Hotel](https://arbitrica.com/blog/emmantina-hotel-lowest-price.html), Athens: around $160 a night, 24% less from Bulgaria
+- [Myconian Sunrise Relais & Chateaux Hotel](https://arbitrica.com/blog/myconian-sunrise-relais-chateaux-hotel-lowest-price.html): around $160 a night, 24% less from Tanzania
+- [Hyatt Ziva Corfu](https://arbitrica.com/blog/hyatt-ziva-corfu-lowest-price.html), Corfu: around $240 a night, 27% less from Poland
+- [Kove Hotel & Spa Mykonos - MGallery Collection](https://arbitrica.com/blog/kove-hotel-spa-mykonos-mgallery-collection-lowest-price.html): around $240 a night, 27% less from Romania
+- [Palazzo Rooms & Suites](https://arbitrica.com/blog/palazzo-rooms-suites-lowest-price.html), Nafplio: around $160 a night, 27% less from Morocco
+- [Castello Hotel](https://arbitrica.com/blog/castello-hotel-lowest-price.html), Patras: around $160 a night, 21% less from Tanzania
+- [Deos Mykonos - A Myconian Collection Hotel](https://arbitrica.com/blog/deos-mykonos-a-myconian-collection-hotel-lowest-price.html): around $160 a night, 23% less from Costa Rica
+- [Samaria Hotel](https://arbitrica.com/blog/samaria-hotel-lowest-price.html), Hora Sfakion: around $160 a night, 25% less from Morocco

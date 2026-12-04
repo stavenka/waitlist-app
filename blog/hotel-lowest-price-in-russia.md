@@ -1,4 +1,4 @@
-# Lowest hotel prices in Russia: 49 popular hotels
+# Lowest hotel prices in Russia: 65 popular hotels
 
 - [Radisson Collection Hotel Moscow](https://arbitrica.com/blog/radisson-collection-hotel-moscow-lowest-price.html), Dorogomilovo: around $140 a night, 23% less from Bangladesh
 - [Hilton Moscow Leningradskaya](https://arbitrica.com/blog/hilton-moscow-leningradskaya-lowest-price.html), Krasnoselsky: around $140 a night, 25% less from Fiji
@@ -49,3 +49,19 @@
 - [Hotel Kaliningrad](https://arbitrica.com/blog/hotel-kaliningrad-lowest-price.html), Kaliningrad: around $90 a night, 27% less from Papua New Guinea
 - [Piter Inn](https://arbitrica.com/blog/piter-inn-lowest-price.html), Petrozavodsk: around $90 a night, 24% less from Papua New Guinea
 - [Malahit hotel](https://arbitrica.com/blog/malahit-hotel-lowest-price.html), Chelyabinsk: around $90 a night, 26% less from Tanzania
+- [Cosmos Petrozavodsk Hotel](https://arbitrica.com/blog/cosmos-petrozavodsk-hotel-lowest-price.html): around $90 a night, 23% less from Fiji
+- [Shalyapin Palace Hotel](https://arbitrica.com/blog/shalyapin-palace-hotel-lowest-price.html), Kazan: around $290 a night, 19% less from Malaysia
+- [Hotel Bogatyr](https://arbitrica.com/blog/hotel-bogatyr-lowest-price.html), Adlersky City: around $90 a night, 22% less from India
+- [Horizont Hotel](https://arbitrica.com/blog/horizont-hotel-lowest-price.html): around $90 a night, 25% less from Australia
+- [Belgorod](https://arbitrica.com/blog/belgorod-lowest-price.html), Belgorod: around $90 a night, 27% less from Argentina
+- [Peredelkino Dom Tvorchestva](https://arbitrica.com/blog/peredelkino-dom-tvorchestva-lowest-price.html), Vnukovskoye Settlement: around $90 a night, 24% less from Ecuador
+- [Hilton Garden Inn Moscow New Riga](https://arbitrica.com/blog/hilton-garden-inn-moscow-new-riga-lowest-price.html), Riga: around $140 a night, 25% less from Guatemala
+- [Hilton Garden Inn Orenburg](https://arbitrica.com/blog/hilton-garden-inn-orenburg-lowest-price.html): around $140 a night, 27% less from Pakistan
+- [Xander hotel](https://arbitrica.com/blog/xander-hotel-lowest-price.html), Tomsk Oblast: around $90 a night, 18% less from Fiji
+- [DoubleTree by Hilton Moscow - Vnukovo Airport](https://arbitrica.com/blog/doubletree-by-hilton-moscow-vnukovo-airport-lowest-price.html), Moscow: around $140 a night, 23% less from Egypt
+- [Hilton Garden Inn Novorossiysk](https://arbitrica.com/blog/hilton-garden-inn-novorossiysk-lowest-price.html), Krasnodar Krai: around $140 a night, 26% less from Czechia
+- [Hilton Garden Inn Ufa Riverside](https://arbitrica.com/blog/hilton-garden-inn-ufa-riverside-lowest-price.html): around $140 a night, 23% less from Indonesia
+- [Hilton Garden Inn Moscow Krasnoselskaya](https://arbitrica.com/blog/hilton-garden-inn-moscow-krasnoselskaya-lowest-price.html), Moscow: around $140 a night, 26% less from Canada
+- [Hyatt Regency Rostov on Don](https://arbitrica.com/blog/hyatt-regency-rostov-on-don-lowest-price.html), Rostov-on-Don: around $140 a night, 27% less from Czechia
+- [DoubleTree by Hilton Hotel Tyumen](https://arbitrica.com/blog/doubletree-by-hilton-hotel-tyumen-lowest-price.html), Tyumen: around $140 a night, 27% less from Guatemala
+- [13 Chairs Boutique Hotel](https://arbitrica.com/blog/13-chairs-boutique-hotel-lowest-price.html): around $90 a night, 25% less from Papua New Guinea

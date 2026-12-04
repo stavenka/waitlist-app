@@ -1,4 +1,4 @@
-# Lowest hotel prices in New Zealand: 19 popular hotels
+# Lowest hotel prices in New Zealand: 83 popular hotels
 
 - [Thistle Inn](https://arbitrica.com/blog/thistle-inn-lowest-price.html), Wellington: around $150 a night, 26% less from Dominican Republic
 - [Chateau Tongariro](https://arbitrica.com/blog/chateau-tongariro-lowest-price.html), Ruapehu: around $150 a night, 26% less from Croatia
@@ -19,3 +19,67 @@
 - [Jet Park Hotel Rotorua](https://arbitrica.com/blog/jet-park-hotel-rotorua-lowest-price.html), Bay of Plenty Region: around $150 a night, 24% less from Peru
 - [Greyfriars Motel](https://arbitrica.com/blog/greyfriars-motel-lowest-price.html), Wellington Region: around $90 a night, 24% less from Panama
 - [Otira Stagecoach Hotel](https://arbitrica.com/blog/otira-stagecoach-hotel-lowest-price.html), West Coast Region: around $150 a night, 24% less from Papua New Guinea
+- [Castaways Resort](https://arbitrica.com/blog/castaways-resort-lowest-price.html), Auckland Region: around $220 a night, 27% less from Papua New Guinea
+- [Parkside Hotel & Apartments](https://arbitrica.com/blog/parkside-hotel-apartments-lowest-price.html), Auckland: around $150 a night, 20% less from Australia
+- [Koura Lodge](https://arbitrica.com/blog/koura-lodge-lowest-price.html), Bay of Plenty Region: around $150 a night, 24% less from Papua New Guinea
+- [Raumati Sands Resort](https://arbitrica.com/blog/raumati-sands-resort-lowest-price.html), Wellington Region: around $220 a night, 22% less from Thailand
+- [Bridgehouse Lodge](https://arbitrica.com/blog/bridgehouse-lodge-lowest-price.html), Auckland Region: around $150 a night, 25% less from Bulgaria
+- [Asure Kapiti Court Motel](https://arbitrica.com/blog/asure-kapiti-court-motel-lowest-price.html), Wellington Region: around $90 a night, 23% less from Pakistan
+- [Utopia Lodge](https://arbitrica.com/blog/utopia-lodge-lowest-price.html), Buller: around $150 a night, 23% less from Bolivia
+- [DoubleTree by Hilton Auckland Karaka](https://arbitrica.com/blog/doubletree-by-hilton-auckland-karaka-lowest-price.html), Auckland Region: around $220 a night, 27% less from South Africa
+- [The Nautilus Napier](https://arbitrica.com/blog/the-nautilus-napier-lowest-price.html), Hawke's Bay Region: around $150 a night, 27% less from Mexico
+- [Asure at Eden Park](https://arbitrica.com/blog/asure-at-eden-park-lowest-price.html), Auckland: around $150 a night, 20% less from Philippines
+- [Chateau on the Park](https://arbitrica.com/blog/chateau-on-the-park-lowest-price.html), Christchurch: around $150 a night, 26% less from Kenya
+- [Quest Tauranga Central](https://arbitrica.com/blog/quest-tauranga-central-lowest-price.html), Tauranga: around $150 a night, 25% less from Mexico
+- [Rosewood Cape Kidnappers](https://arbitrica.com/blog/rosewood-cape-kidnappers-lowest-price.html), Hawke's Bay Region: around $480 a night, 25% less from Serbia
+- [Bella Vista Fox Glacier Motel](https://arbitrica.com/blog/bella-vista-fox-glacier-motel-lowest-price.html), Westland: around $90 a night, 26% less from Honduras
+- [Kennedy Park Resort Napier](https://arbitrica.com/blog/kennedy-park-resort-napier-lowest-price.html), Hawke's Bay Region: around $220 a night, 23% less from Colombia
+- [Lake Lodge Motel](https://arbitrica.com/blog/lake-lodge-motel-lowest-price.html), Bay of Plenty Region: around $90 a night, 23% less from Hungary
+- [Black Swan Lakeside Boutique Hotel](https://arbitrica.com/blog/black-swan-lakeside-boutique-hotel-lowest-price.html), Bay of Plenty Region: around $150 a night, 21% less from Australia
+- [162 Kings Of Riccarton Motel](https://arbitrica.com/blog/162-kings-of-riccarton-motel-lowest-price.html): around $90 a night, 24% less from Peru
+- [Kuirau Park Motor Lodge](https://arbitrica.com/blog/kuirau-park-motor-lodge-lowest-price.html), Bay of Plenty Region: around $150 a night, 27% less from Bulgaria
+- [Porters Boutique Hotel](https://arbitrica.com/blog/porters-boutique-hotel-lowest-price.html), Hawke's Bay Region: around $150 a night, 26% less from Ecuador
+- [Manapouri Lakeview Motor Inn](https://arbitrica.com/blog/manapouri-lakeview-motor-inn-lowest-price.html), Southland: around $150 a night, 23% less from Fiji
+- [Ascot Vale Motor Lodge](https://arbitrica.com/blog/ascot-vale-motor-lodge-lowest-price.html): around $150 a night, 26% less from Mexico
+- [Arthur's Pass Alpine Motel](https://arbitrica.com/blog/arthur-s-pass-alpine-motel-lowest-price.html), Canterbury Region: around $90 a night, 21% less from Pakistan
+- [Te Mata Views Resort](https://arbitrica.com/blog/te-mata-views-resort-lowest-price.html), Hawke's Bay Region: around $220 a night, 24% less from Fiji
+- [Asure Macy's Motor Inn](https://arbitrica.com/blog/asure-macy-s-motor-inn-lowest-price.html), Tauranga: around $150 a night, 19% less from Lithuania
+- [Fiordland National Park Lodge](https://arbitrica.com/blog/fiordland-national-park-lodge-lowest-price.html), Southland: around $150 a night, 27% less from Costa Rica
+- [Bennetts Thermal Pools Motor Inn](https://arbitrica.com/blog/bennetts-thermal-pools-motor-inn-lowest-price.html), Tauranga: around $150 a night, 23% less from Tanzania
+- [Rotorua Motel](https://arbitrica.com/blog/rotorua-motel-lowest-price.html), Bay of Plenty Region: around $90 a night, 24% less from Ukraine
+- [Kauri Motel on Riccarton](https://arbitrica.com/blog/kauri-motel-on-riccarton-lowest-price.html): around $90 a night, 19% less from Chile
+- [Hilton Queenstown Resort & Spa](https://arbitrica.com/blog/hilton-queenstown-resort-spa-lowest-price.html), Queenstown: around $220 a night, 27% less from Vietnam
+- [Peace and Plenty Inn](https://arbitrica.com/blog/peace-and-plenty-inn-lowest-price.html), Auckland: around $150 a night, 24% less from Dominican Republic
+- [High Leys Lodge](https://arbitrica.com/blog/high-leys-lodge-lowest-price.html), Southland: around $150 a night, 27% less from Nigeria
+- [Amble Inn Motel](https://arbitrica.com/blog/amble-inn-motel-lowest-price.html), Wellington Region: around $90 a night, 25% less from Kenya
+- [Cobblestone Court Motel](https://arbitrica.com/blog/cobblestone-court-motel-lowest-price.html), Tauranga: around $90 a night, 27% less from Bolivia
+- [Tudor Park Motel](https://arbitrica.com/blog/tudor-park-motel-lowest-price.html), Gisborne: around $90 a night, 22% less from Panama
+- [The Greytown Hotel](https://arbitrica.com/blog/the-greytown-hotel-lowest-price.html), Wellington Region: around $150 a night, 26% less from Bolivia
+- [Kowhai Rotorua Motel](https://arbitrica.com/blog/kowhai-rotorua-motel-lowest-price.html), Bay of Plenty Region: around $90 a night, 23% less from Kenya
+- [Regent of Rotorua](https://arbitrica.com/blog/regent-of-rotorua-lowest-price.html), Bay of Plenty Region: around $480 a night, 21% less from Ukraine
+- [Thornton Lodge Motel](https://arbitrica.com/blog/thornton-lodge-motel-lowest-price.html), Hawke's Bay Region: around $90 a night, 25% less from Sri Lanka
+- [298 Westside Motor Lodge](https://arbitrica.com/blog/298-westside-motor-lodge-lowest-price.html): around $150 a night, 20% less from Brazil
+- [850 Cameron Motel](https://arbitrica.com/blog/850-cameron-motel-lowest-price.html), Western Bay of Plenty: around $90 a night, 19% less from Panama
+- [Atlas Suites and Apartments](https://arbitrica.com/blog/atlas-suites-and-apartments-lowest-price.html), Tauranga: around $150 a night, 27% less from Romania
+- [Emerald Hotel Gisborne](https://arbitrica.com/blog/emerald-hotel-gisborne-lowest-price.html), Gisborne: around $150 a night, 21% less from Tunisia
+- [Off Broadway Motel](https://arbitrica.com/blog/off-broadway-motel-lowest-price.html), Auckland: around $90 a night, 27% less from Malaysia
+- [Airport Palms Motel](https://arbitrica.com/blog/airport-palms-motel-lowest-price.html): around $90 a night, 25% less from Panama
+- [Te Mata Lodge](https://arbitrica.com/blog/te-mata-lodge-lowest-price.html), Hawke's Bay Region: around $150 a night, 25% less from Tanzania
+- [Baywatch Motor Inn](https://arbitrica.com/blog/baywatch-motor-inn-lowest-price.html), Tauranga: around $150 a night, 21% less from Honduras
+- [Commodore Hotel](https://arbitrica.com/blog/commodore-hotel-lowest-price.html): around $150 a night, 20% less from Argentina
+- [Parehua Resort](https://arbitrica.com/blog/parehua-resort-lowest-price.html), Wellington Region: around $220 a night, 27% less from Peru
+- [Harbour View Motel](https://arbitrica.com/blog/harbour-view-motel-lowest-price.html), Tauranga: around $90 a night, 27% less from Bangladesh
+- [Devonwood Motel Rotorua](https://arbitrica.com/blog/devonwood-motel-rotorua-lowest-price.html), Bay of Plenty Region: around $90 a night, 27% less from Morocco
+- [Gateway Motor Inn](https://arbitrica.com/blog/gateway-motor-inn-lowest-price.html), Wellington Region: around $150 a night, 14% less from Egypt
+- [Mangapapa Hotel](https://arbitrica.com/blog/mangapapa-hotel-lowest-price.html), Hawke's Bay Region: around $90 a night, 25% less from Ghana
+- [Alfresco Motor Lodge](https://arbitrica.com/blog/alfresco-motor-lodge-lowest-price.html), Gisborne: around $150 a night, 27% less from Honduras
+- [Valdez Motor Lodge](https://arbitrica.com/blog/valdez-motor-lodge-lowest-price.html), Hawke's Bay Region: around $150 a night, 24% less from Dominican Republic
+- [Metropolitan Motel on Riccarton](https://arbitrica.com/blog/metropolitan-motel-on-riccarton-lowest-price.html): around $90 a night, 23% less from Bulgaria
+- [Quality Inn Napier](https://arbitrica.com/blog/quality-inn-napier-lowest-price.html), Hawke's Bay Region: around $150 a night, 21% less from Ghana
+- [Palm Court Rotorua Motel](https://arbitrica.com/blog/palm-court-rotorua-motel-lowest-price.html), Bay of Plenty Region: around $90 a night, 27% less from Czechia
+- [Cottage Park Thermal Motel](https://arbitrica.com/blog/cottage-park-thermal-motel-lowest-price.html), Tauranga: around $90 a night, 27% less from Canada
+- [Village Motel](https://arbitrica.com/blog/village-motel-lowest-price.html), Hawke's Bay Region: around $90 a night, 25% less from Ghana
+- [Portmans Motor Lodge](https://arbitrica.com/blog/portmans-motor-lodge-lowest-price.html), Hawke's Bay Region: around $150 a night, 24% less from Brazil
+- [Waiora Lakeside Spa Resort](https://arbitrica.com/blog/waiora-lakeside-spa-resort-lowest-price.html), Bay of Plenty Region: around $220 a night, 27% less from Serbia
+- [Asure Colonial Lodge Motel](https://arbitrica.com/blog/asure-colonial-lodge-motel-lowest-price.html), Hawke's Bay Region: around $90 a night, 27% less from Lithuania
+- [Blue Haven Motel](https://arbitrica.com/blog/blue-haven-motel-lowest-price.html), Tauranga: around $90 a night, 25% less from Fiji

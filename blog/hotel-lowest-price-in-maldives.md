@@ -1,4 +1,4 @@
-# Lowest hotel prices in Maldives: 20 popular hotels
+# Lowest hotel prices in Maldives: 43 popular hotels
 
 - [Soneva Fushi](https://arbitrica.com/blog/soneva-fushi-lowest-price.html), Maldives: around $2,500 a night, 26% less from Vietnam
 - [Gili Lankanfushi](https://arbitrica.com/blog/gili-lankanfushi-lowest-price.html), Maldives: around $2,000 a night, 27% less from Croatia
@@ -20,3 +20,26 @@
 - [Velassaru Maldives](https://arbitrica.com/blog/velassaru-maldives-lowest-price.html), Maldives: around $1,000 a night, 19% less from Guatemala
 - [JW Marriott Maldives Resort & Spa](https://arbitrica.com/blog/jw-marriott-maldives-resort-and-spa-lowest-price.html), Maldives: around $1,200 a night, 26% less from South Africa
 - [Sheraton Maldives Full Moon Resort & Spa](https://arbitrica.com/blog/sheraton-maldives-full-moon-resort-and-spa-lowest-price.html), Maldives: around $600 a night, 26% less from Paraguay
+- [Hotel Muraka](https://arbitrica.com/blog/hotel-muraka-lowest-price.html): around $450 a night, 25% less from Papua New Guinea
+- [Charming Holiday Lodge](https://arbitrica.com/blog/charming-holiday-lodge-lowest-price.html), Addu Atoll: around $450 a night, 26% less from Kenya
+- [Dhiffushi Inn](https://arbitrica.com/blog/dhiffushi-inn-lowest-price.html), Kaafu Atoll: around $450 a night, 27% less from Argentina
+- [Ocean Retreat and Spa](https://arbitrica.com/blog/ocean-retreat-and-spa-lowest-price.html), Kaafu Atoll: around $680 a night, 22% less from Brazil
+- [Kaani Village & Spa](https://arbitrica.com/blog/kaani-village-spa-lowest-price.html), Kaafu Atoll: around $680 a night, 21% less from Fiji
+- [Paguro Beach Inn](https://arbitrica.com/blog/paguro-beach-inn-lowest-price.html), Alif Alif Atoll: around $450 a night, 24% less from Panama
+- [Thoddoo Inn](https://arbitrica.com/blog/thoddoo-inn-lowest-price.html), Alif Alif Atoll: around $450 a night, 27% less from Australia
+- [Thoddoo Retreat Grand](https://arbitrica.com/blog/thoddoo-retreat-grand-lowest-price.html), Alif Alif Atoll: around $680 a night, 27% less from Honduras
+- [Huvan Beach Hotel at Hulhumale'](https://arbitrica.com/blog/huvan-beach-hotel-at-hulhumale-lowest-price.html), Kaafu Atoll: around $450 a night, 24% less from Poland
+- [SeaLaVie Inn](https://arbitrica.com/blog/sealavie-inn-lowest-price.html), Kaafu Atoll: around $450 a night, 25% less from Bulgaria
+- [Sevinex Inn](https://arbitrica.com/blog/sevinex-inn-lowest-price.html), Alif Alif Atoll: around $450 a night, 26% less from Pakistan
+- [Gunbaru Inn](https://arbitrica.com/blog/gunbaru-inn-lowest-price.html), Alif Alif Atoll: around $450 a night, 21% less from Tanzania
+- [Triton Beach Hotel & Spa](https://arbitrica.com/blog/triton-beach-hotel-spa-lowest-price.html), Kaafu Atoll: around $680 a night, 26% less from Honduras
+- [Unima Grand](https://arbitrica.com/blog/unima-grand-lowest-price.html), Kaafu Atoll: around $680 a night, 18% less from Kenya
+- [Veli Beach Inn](https://arbitrica.com/blog/veli-beach-inn-lowest-price.html), Alif Alif Atoll: around $450 a night, 22% less from Canada
+- [Hotel Riu Atoll](https://arbitrica.com/blog/hotel-riu-atoll-lowest-price.html), Dhaalu Atoll: around $450 a night, 24% less from Brazil
+- [Three Inn](https://arbitrica.com/blog/three-inn-lowest-price.html), Kaafu Atoll: around $450 a night, 26% less from Guatemala
+- [Samann Grand](https://arbitrica.com/blog/samann-grand-lowest-price.html), Kaafu Atoll: around $1,440 a night, 26% less from Ukraine
+- [Araamu Holidays and Spa](https://arbitrica.com/blog/araamu-holidays-and-spa-lowest-price.html), Kaafu Atoll: around $680 a night, 20% less from Australia
+- [Nazaki Residences Hotel](https://arbitrica.com/blog/nazaki-residences-hotel-lowest-price.html), Laamu Atoll: around $450 a night, 25% less from Kenya
+- [Avoca Inn](https://arbitrica.com/blog/avoca-inn-lowest-price.html), Kaafu Atoll: around $450 a night, 24% less from Bangladesh
+- [Ripple Beach Inn](https://arbitrica.com/blog/ripple-beach-inn-lowest-price.html), Kaafu Atoll: around $450 a night, 25% less from Paraguay
+- [Stingray Beach Inn](https://arbitrica.com/blog/stingray-beach-inn-lowest-price.html), Kaafu Atoll: around $450 a night, 17% less from Malaysia

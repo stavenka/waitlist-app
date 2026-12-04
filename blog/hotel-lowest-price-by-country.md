@@ -1,102 +1,112 @@
-# Lowest hotel prices by country: 4,100 popular hotels
+# Lowest hotel prices by country: 7,600 popular hotels
 
-- [Hotel prices in United States](https://arbitrica.com/blog/hotel-lowest-price-in-united-states.html): 750 hotels
-- [Hotel prices in United Kingdom](https://arbitrica.com/blog/hotel-lowest-price-in-united-kingdom.html): 392 hotels
-- [Hotel prices in Japan](https://arbitrica.com/blog/hotel-lowest-price-in-japan.html): 364 hotels
-- [Hotel prices in Germany](https://arbitrica.com/blog/hotel-lowest-price-in-germany.html): 158 hotels
-- [Hotel prices in France](https://arbitrica.com/blog/hotel-lowest-price-in-france.html): 152 hotels
-- [Hotel prices in Italy](https://arbitrica.com/blog/hotel-lowest-price-in-italy.html): 91 hotels
-- [Hotel prices in Spain](https://arbitrica.com/blog/hotel-lowest-price-in-spain.html): 85 hotels
-- [Hotel prices in Indonesia](https://arbitrica.com/blog/hotel-lowest-price-in-indonesia.html): 82 hotels
-- [Hotel prices in Austria](https://arbitrica.com/blog/hotel-lowest-price-in-austria.html): 81 hotels
-- [Hotel prices in Australia](https://arbitrica.com/blog/hotel-lowest-price-in-australia.html): 80 hotels
-- [Hotel prices in Canada](https://arbitrica.com/blog/hotel-lowest-price-in-canada.html): 79 hotels
-- [Hotel prices in Egypt](https://arbitrica.com/blog/hotel-lowest-price-in-egypt.html): 79 hotels
-- [Hotel prices in Switzerland](https://arbitrica.com/blog/hotel-lowest-price-in-switzerland.html): 73 hotels
-- [Hotel prices in China](https://arbitrica.com/blog/hotel-lowest-price-in-china.html): 69 hotels
-- [Hotel prices in Denmark](https://arbitrica.com/blog/hotel-lowest-price-in-denmark.html): 69 hotels
-- [Hotel prices in India](https://arbitrica.com/blog/hotel-lowest-price-in-india.html): 66 hotels
-- [Hotel prices in Netherlands](https://arbitrica.com/blog/hotel-lowest-price-in-netherlands.html): 56 hotels
-- [Hotel prices in Czech Republic](https://arbitrica.com/blog/hotel-lowest-price-in-czech-republic.html): 55 hotels
-- [Hotel prices in Sweden](https://arbitrica.com/blog/hotel-lowest-price-in-sweden.html): 50 hotels
-- [Hotel prices in Malaysia](https://arbitrica.com/blog/hotel-lowest-price-in-malaysia.html): 49 hotels
-- [Hotel prices in Russia](https://arbitrica.com/blog/hotel-lowest-price-in-russia.html): 49 hotels
-- [Hotel prices in United Arab Emirates](https://arbitrica.com/blog/hotel-lowest-price-in-united-arab-emirates.html): 46 hotels
-- [Hotel prices in Poland](https://arbitrica.com/blog/hotel-lowest-price-in-poland.html): 43 hotels
-- [Hotel prices in Portugal](https://arbitrica.com/blog/hotel-lowest-price-in-portugal.html): 43 hotels
-- [Hotel prices in Thailand](https://arbitrica.com/blog/hotel-lowest-price-in-thailand.html): 40 hotels
-- [Hotel prices in Singapore](https://arbitrica.com/blog/hotel-lowest-price-in-singapore.html): 39 hotels
-- [Hotel prices in South Korea](https://arbitrica.com/blog/hotel-lowest-price-in-south-korea.html): 38 hotels
-- [Hotel prices in Vietnam](https://arbitrica.com/blog/hotel-lowest-price-in-vietnam.html): 38 hotels
+- [Hotel prices in United States](https://arbitrica.com/blog/hotel-lowest-price-in-united-states.html): 1,097 hotels
+- [Hotel prices in United Kingdom](https://arbitrica.com/blog/hotel-lowest-price-in-united-kingdom.html): 761 hotels
+- [Hotel prices in Japan](https://arbitrica.com/blog/hotel-lowest-price-in-japan.html): 574 hotels
+- [Hotel prices in Germany](https://arbitrica.com/blog/hotel-lowest-price-in-germany.html): 483 hotels
+- [Hotel prices in Spain](https://arbitrica.com/blog/hotel-lowest-price-in-spain.html): 289 hotels
+- [Hotel prices in France](https://arbitrica.com/blog/hotel-lowest-price-in-france.html): 277 hotels
+- [Hotel prices in Egypt](https://arbitrica.com/blog/hotel-lowest-price-in-egypt.html): 249 hotels
+- [Hotel prices in Austria](https://arbitrica.com/blog/hotel-lowest-price-in-austria.html): 244 hotels
+- [Hotel prices in Indonesia](https://arbitrica.com/blog/hotel-lowest-price-in-indonesia.html): 230 hotels
+- [Hotel prices in Czech Republic](https://arbitrica.com/blog/hotel-lowest-price-in-czech-republic.html): 218 hotels
+- [Hotel prices in Italy](https://arbitrica.com/blog/hotel-lowest-price-in-italy.html): 171 hotels
+- [Hotel prices in Canada](https://arbitrica.com/blog/hotel-lowest-price-in-canada.html): 122 hotels
+- [Hotel prices in Australia](https://arbitrica.com/blog/hotel-lowest-price-in-australia.html): 112 hotels
+- [Hotel prices in Malaysia](https://arbitrica.com/blog/hotel-lowest-price-in-malaysia.html): 108 hotels
+- [Hotel prices in Denmark](https://arbitrica.com/blog/hotel-lowest-price-in-denmark.html): 102 hotels
+- [Hotel prices in Netherlands](https://arbitrica.com/blog/hotel-lowest-price-in-netherlands.html): 100 hotels
+- [Hotel prices in India](https://arbitrica.com/blog/hotel-lowest-price-in-india.html): 98 hotels
+- [Hotel prices in Switzerland](https://arbitrica.com/blog/hotel-lowest-price-in-switzerland.html): 98 hotels
+- [Hotel prices in China](https://arbitrica.com/blog/hotel-lowest-price-in-china.html): 88 hotels
+- [Hotel prices in Poland](https://arbitrica.com/blog/hotel-lowest-price-in-poland.html): 86 hotels
+- [Hotel prices in New Zealand](https://arbitrica.com/blog/hotel-lowest-price-in-new-zealand.html): 83 hotels
+- [Hotel prices in Taiwan](https://arbitrica.com/blog/hotel-lowest-price-in-taiwan.html): 80 hotels
+- [Hotel prices in Turkey](https://arbitrica.com/blog/hotel-lowest-price-in-turkey.html): 80 hotels
+- [Hotel prices in Greece](https://arbitrica.com/blog/hotel-lowest-price-in-greece.html): 79 hotels
+- [Hotel prices in Portugal](https://arbitrica.com/blog/hotel-lowest-price-in-portugal.html): 79 hotels
+- [Hotel prices in Sweden](https://arbitrica.com/blog/hotel-lowest-price-in-sweden.html): 79 hotels
+- [Hotel prices in Mexico](https://arbitrica.com/blog/hotel-lowest-price-in-mexico.html): 74 hotels
+- [Hotel prices in Thailand](https://arbitrica.com/blog/hotel-lowest-price-in-thailand.html): 69 hotels
+- [Hotel prices in United Arab Emirates](https://arbitrica.com/blog/hotel-lowest-price-in-united-arab-emirates.html): 67 hotels
+- [Hotel prices in Russia](https://arbitrica.com/blog/hotel-lowest-price-in-russia.html): 65 hotels
+- [Hotel prices in Singapore](https://arbitrica.com/blog/hotel-lowest-price-in-singapore.html): 57 hotels
+- [Hotel prices in Israel](https://arbitrica.com/blog/hotel-lowest-price-in-israel.html): 55 hotels
+- [Hotel prices in Vietnam](https://arbitrica.com/blog/hotel-lowest-price-in-vietnam.html): 55 hotels
+- [Hotel prices in Ireland](https://arbitrica.com/blog/hotel-lowest-price-in-ireland.html): 53 hotels
+- [Hotel prices in Brazil](https://arbitrica.com/blog/hotel-lowest-price-in-brazil.html): 49 hotels
+- [Hotel prices in Croatia](https://arbitrica.com/blog/hotel-lowest-price-in-croatia.html): 47 hotels
+- [Hotel prices in Morocco](https://arbitrica.com/blog/hotel-lowest-price-in-morocco.html): 46 hotels
+- [Hotel prices in Saudi Arabia](https://arbitrica.com/blog/hotel-lowest-price-in-saudi-arabia.html): 45 hotels
+- [Hotel prices in Maldives](https://arbitrica.com/blog/hotel-lowest-price-in-maldives.html): 43 hotels
+- [Hotel prices in South Korea](https://arbitrica.com/blog/hotel-lowest-price-in-south-korea.html): 43 hotels
+- [Hotel prices in Hungary](https://arbitrica.com/blog/hotel-lowest-price-in-hungary.html): 40 hotels
+- [Hotel prices in Philippines](https://arbitrica.com/blog/hotel-lowest-price-in-philippines.html): 40 hotels
+- [Hotel prices in Finland](https://arbitrica.com/blog/hotel-lowest-price-in-finland.html): 38 hotels
+- [Hotel prices in South Africa](https://arbitrica.com/blog/hotel-lowest-price-in-south-africa.html): 37 hotels
 - [Hotel prices in Hong Kong](https://arbitrica.com/blog/hotel-lowest-price-in-hong-kong.html): 36 hotels
-- [Hotel prices in Philippines](https://arbitrica.com/blog/hotel-lowest-price-in-philippines.html): 36 hotels
-- [Hotel prices in Taiwan](https://arbitrica.com/blog/hotel-lowest-price-in-taiwan.html): 36 hotels
-- [Hotel prices in Brazil](https://arbitrica.com/blog/hotel-lowest-price-in-brazil.html): 35 hotels
-- [Hotel prices in Hungary](https://arbitrica.com/blog/hotel-lowest-price-in-hungary.html): 34 hotels
-- [Hotel prices in Mexico](https://arbitrica.com/blog/hotel-lowest-price-in-mexico.html): 34 hotels
-- [Hotel prices in Croatia](https://arbitrica.com/blog/hotel-lowest-price-in-croatia.html): 33 hotels
-- [Hotel prices in Greece](https://arbitrica.com/blog/hotel-lowest-price-in-greece.html): 33 hotels
-- [Hotel prices in Norway](https://arbitrica.com/blog/hotel-lowest-price-in-norway.html): 32 hotels
-- [Hotel prices in Ireland](https://arbitrica.com/blog/hotel-lowest-price-in-ireland.html): 31 hotels
+- [Hotel prices in Nigeria](https://arbitrica.com/blog/hotel-lowest-price-in-nigeria.html): 35 hotels
+- [Hotel prices in Norway](https://arbitrica.com/blog/hotel-lowest-price-in-norway.html): 33 hotels
 - [Hotel prices in Czechia](https://arbitrica.com/blog/hotel-lowest-price-in-czechia.html): 30 hotels
-- [Hotel prices in Finland](https://arbitrica.com/blog/hotel-lowest-price-in-finland.html): 30 hotels
-- [Hotel prices in Morocco](https://arbitrica.com/blog/hotel-lowest-price-in-morocco.html): 30 hotels
-- [Hotel prices in Saudi Arabia](https://arbitrica.com/blog/hotel-lowest-price-in-saudi-arabia.html): 30 hotels
 - [Hotel prices in Türkiye](https://arbitrica.com/blog/hotel-lowest-price-in-turkiye.html): 30 hotels
-- [Hotel prices in Israel](https://arbitrica.com/blog/hotel-lowest-price-in-israel.html): 27 hotels
-- [Hotel prices in South Africa](https://arbitrica.com/blog/hotel-lowest-price-in-south-africa.html): 27 hotels
-- [Hotel prices in Argentina](https://arbitrica.com/blog/hotel-lowest-price-in-argentina.html): 26 hotels
-- [Hotel prices in Dominican Republic](https://arbitrica.com/blog/hotel-lowest-price-in-dominican-republic.html): 23 hotels
-- [Hotel prices in Maldives](https://arbitrica.com/blog/hotel-lowest-price-in-maldives.html): 20 hotels
-- [Hotel prices in Qatar](https://arbitrica.com/blog/hotel-lowest-price-in-qatar.html): 20 hotels
-- [Hotel prices in New Zealand](https://arbitrica.com/blog/hotel-lowest-price-in-new-zealand.html): 19 hotels
-- [Hotel prices in Sri Lanka](https://arbitrica.com/blog/hotel-lowest-price-in-sri-lanka.html): 16 hotels
-- [Hotel prices in Ukraine](https://arbitrica.com/blog/hotel-lowest-price-in-ukraine.html): 16 hotels
-- [Hotel prices in Turkey](https://arbitrica.com/blog/hotel-lowest-price-in-turkey.html): 15 hotels
-- [Hotel prices in Slovakia](https://arbitrica.com/blog/hotel-lowest-price-in-slovakia.html): 14 hotels
-- [Hotel prices in Estonia](https://arbitrica.com/blog/hotel-lowest-price-in-estonia.html): 12 hotels
-- [Hotel prices in Iran](https://arbitrica.com/blog/hotel-lowest-price-in-iran.html): 11 hotels
-- [Hotel prices in Cuba](https://arbitrica.com/blog/hotel-lowest-price-in-cuba.html): 9 hotels
-- [Hotel prices in Monaco](https://arbitrica.com/blog/hotel-lowest-price-in-monaco.html): 9 hotels
-- [Hotel prices in Romania](https://arbitrica.com/blog/hotel-lowest-price-in-romania.html): 8 hotels
-- [Hotel prices in Serbia](https://arbitrica.com/blog/hotel-lowest-price-in-serbia.html): 8 hotels
-- [Hotel prices in Uganda](https://arbitrica.com/blog/hotel-lowest-price-in-uganda.html): 8 hotels
-- [Hotel prices in Belgium](https://arbitrica.com/blog/hotel-lowest-price-in-belgium.html): 6 hotels
-- [Hotel prices in Armenia](https://arbitrica.com/blog/hotel-lowest-price-in-armenia.html): 5 hotels
+- [Hotel prices in Argentina](https://arbitrica.com/blog/hotel-lowest-price-in-argentina.html): 29 hotels
+- [Hotel prices in Dominican Republic](https://arbitrica.com/blog/hotel-lowest-price-in-dominican-republic.html): 29 hotels
+- [Hotel prices in Belgium](https://arbitrica.com/blog/hotel-lowest-price-in-belgium.html): 26 hotels
+- [Hotel prices in Qatar](https://arbitrica.com/blog/hotel-lowest-price-in-qatar.html): 26 hotels
+- [Hotel prices in Slovakia](https://arbitrica.com/blog/hotel-lowest-price-in-slovakia.html): 25 hotels
+- [Hotel prices in Rwanda](https://arbitrica.com/blog/hotel-lowest-price-in-rwanda.html): 24 hotels
+- [Hotel prices in Ukraine](https://arbitrica.com/blog/hotel-lowest-price-in-ukraine.html): 22 hotels
+- [Hotel prices in Iran](https://arbitrica.com/blog/hotel-lowest-price-in-iran.html): 20 hotels
+- [Hotel prices in Sri Lanka](https://arbitrica.com/blog/hotel-lowest-price-in-sri-lanka.html): 20 hotels
+- [Hotel prices in Cuba](https://arbitrica.com/blog/hotel-lowest-price-in-cuba.html): 19 hotels
+- [Hotel prices in Uganda](https://arbitrica.com/blog/hotel-lowest-price-in-uganda.html): 17 hotels
+- [Hotel prices in Estonia](https://arbitrica.com/blog/hotel-lowest-price-in-estonia.html): 14 hotels
+- [Hotel prices in Romania](https://arbitrica.com/blog/hotel-lowest-price-in-romania.html): 14 hotels
+- [Hotel prices in Bulgaria](https://arbitrica.com/blog/hotel-lowest-price-in-bulgaria.html): 12 hotels
+- [Hotel prices in Jamaica](https://arbitrica.com/blog/hotel-lowest-price-in-jamaica.html): 10 hotels
+- [Hotel prices in Kenya](https://arbitrica.com/blog/hotel-lowest-price-in-kenya.html): 10 hotels
+- [Hotel prices in Monaco](https://arbitrica.com/blog/hotel-lowest-price-in-monaco.html): 10 hotels
+- [Hotel prices in Botswana](https://arbitrica.com/blog/hotel-lowest-price-in-botswana.html): 9 hotels
+- [Hotel prices in Serbia](https://arbitrica.com/blog/hotel-lowest-price-in-serbia.html): 9 hotels
+- [Hotel prices in Armenia](https://arbitrica.com/blog/hotel-lowest-price-in-armenia.html): 8 hotels
+- [Hotel prices in Montenegro](https://arbitrica.com/blog/hotel-lowest-price-in-montenegro.html): 8 hotels
+- [Hotel prices in Nepal](https://arbitrica.com/blog/hotel-lowest-price-in-nepal.html): 8 hotels
+- [Hotel prices in Oman](https://arbitrica.com/blog/hotel-lowest-price-in-oman.html): 8 hotels
+- [Hotel prices in Tunisia](https://arbitrica.com/blog/hotel-lowest-price-in-tunisia.html): 8 hotels
+- [Hotel prices in Cambodia](https://arbitrica.com/blog/hotel-lowest-price-in-cambodia.html): 7 hotels
+- [Hotel prices in Georgia](https://arbitrica.com/blog/hotel-lowest-price-in-georgia.html): 7 hotels
+- [Hotel prices in Ghana](https://arbitrica.com/blog/hotel-lowest-price-in-ghana.html): 7 hotels
+- [Hotel prices in Slovenia](https://arbitrica.com/blog/hotel-lowest-price-in-slovenia.html): 7 hotels
+- [Hotel prices in Colombia](https://arbitrica.com/blog/hotel-lowest-price-in-colombia.html): 6 hotels
+- [Hotel prices in Jordan](https://arbitrica.com/blog/hotel-lowest-price-in-jordan.html): 6 hotels
+- [Hotel prices in Latvia](https://arbitrica.com/blog/hotel-lowest-price-in-latvia.html): 6 hotels
+- [Hotel prices in Uruguay](https://arbitrica.com/blog/hotel-lowest-price-in-uruguay.html): 6 hotels
+- [Hotel prices in Albania](https://arbitrica.com/blog/hotel-lowest-price-in-albania.html): 5 hotels
 - [Hotel prices in Azerbaijan](https://arbitrica.com/blog/hotel-lowest-price-in-azerbaijan.html): 5 hotels
-- [Hotel prices in Cambodia](https://arbitrica.com/blog/hotel-lowest-price-in-cambodia.html): 5 hotels
-- [Hotel prices in Kenya](https://arbitrica.com/blog/hotel-lowest-price-in-kenya.html): 5 hotels
+- [Hotel prices in Ethiopia](https://arbitrica.com/blog/hotel-lowest-price-in-ethiopia.html): 5 hotels
+- [Hotel prices in Kazakhstan](https://arbitrica.com/blog/hotel-lowest-price-in-kazakhstan.html): 5 hotels
+- [Hotel prices in Namibia](https://arbitrica.com/blog/hotel-lowest-price-in-namibia.html): 5 hotels
+- [Hotel prices in Panama](https://arbitrica.com/blog/hotel-lowest-price-in-panama.html): 5 hotels
 - [Hotel prices in Peru](https://arbitrica.com/blog/hotel-lowest-price-in-peru.html): 5 hotels
-- [Hotel prices in Albania](https://arbitrica.com/blog/hotel-lowest-price-in-albania.html): 4 hotels
-- [Hotel prices in Georgia](https://arbitrica.com/blog/hotel-lowest-price-in-georgia.html): 4 hotels
-- [Hotel prices in Latvia](https://arbitrica.com/blog/hotel-lowest-price-in-latvia.html): 4 hotels
+- [Hotel prices in Tanzania](https://arbitrica.com/blog/hotel-lowest-price-in-tanzania.html): 5 hotels
+- [Hotel prices in Fiji](https://arbitrica.com/blog/hotel-lowest-price-in-fiji.html): 4 hotels
+- [Hotel prices in Iceland](https://arbitrica.com/blog/hotel-lowest-price-in-iceland.html): 4 hotels
 - [Hotel prices in Lebanon](https://arbitrica.com/blog/hotel-lowest-price-in-lebanon.html): 4 hotels
-- [Hotel prices in Uruguay](https://arbitrica.com/blog/hotel-lowest-price-in-uruguay.html): 4 hotels
+- [Hotel prices in Luxembourg](https://arbitrica.com/blog/hotel-lowest-price-in-luxembourg.html): 4 hotels
+- [Hotel prices in Malta](https://arbitrica.com/blog/hotel-lowest-price-in-malta.html): 4 hotels
+- [Hotel prices in Myanmar](https://arbitrica.com/blog/hotel-lowest-price-in-myanmar.html): 4 hotels
 - [Hotel prices in Ecuador](https://arbitrica.com/blog/hotel-lowest-price-in-ecuador.html): 3 hotels
-- [Hotel prices in Ethiopia](https://arbitrica.com/blog/hotel-lowest-price-in-ethiopia.html): 3 hotels
-- [Hotel prices in Iceland](https://arbitrica.com/blog/hotel-lowest-price-in-iceland.html): 3 hotels
-- [Hotel prices in Montenegro](https://arbitrica.com/blog/hotel-lowest-price-in-montenegro.html): 3 hotels
-- [Hotel prices in Namibia](https://arbitrica.com/blog/hotel-lowest-price-in-namibia.html): 3 hotels
-- [Hotel prices in Nepal](https://arbitrica.com/blog/hotel-lowest-price-in-nepal.html): 3 hotels
-- [Hotel prices in Nigeria](https://arbitrica.com/blog/hotel-lowest-price-in-nigeria.html): 3 hotels
-- [Hotel prices in Oman](https://arbitrica.com/blog/hotel-lowest-price-in-oman.html): 3 hotels
-- [Hotel prices in Rwanda](https://arbitrica.com/blog/hotel-lowest-price-in-rwanda.html): 3 hotels
-- [Hotel prices in Slovenia](https://arbitrica.com/blog/hotel-lowest-price-in-slovenia.html): 3 hotels
-- [Hotel prices in Bulgaria](https://arbitrica.com/blog/hotel-lowest-price-in-bulgaria.html): 2 hotels
-- [Hotel prices in Colombia](https://arbitrica.com/blog/hotel-lowest-price-in-colombia.html): 2 hotels
-- [Hotel prices in Jamaica](https://arbitrica.com/blog/hotel-lowest-price-in-jamaica.html): 2 hotels
-- [Hotel prices in Malta](https://arbitrica.com/blog/hotel-lowest-price-in-malta.html): 2 hotels
-- [Hotel prices in Panama](https://arbitrica.com/blog/hotel-lowest-price-in-panama.html): 2 hotels
+- [Hotel prices in Seychelles](https://arbitrica.com/blog/hotel-lowest-price-in-seychelles.html): 3 hotels
+- [Hotel prices in Chile](https://arbitrica.com/blog/hotel-lowest-price-in-chile.html): 2 hotels
+- [Hotel prices in Costa Rica](https://arbitrica.com/blog/hotel-lowest-price-in-costa-rica.html): 2 hotels
+- [Hotel prices in Lithuania](https://arbitrica.com/blog/hotel-lowest-price-in-lithuania.html): 2 hotels
+- [Hotel prices in Mauritius](https://arbitrica.com/blog/hotel-lowest-price-in-mauritius.html): 2 hotels
 - [Hotel prices in Sudan](https://arbitrica.com/blog/hotel-lowest-price-in-sudan.html): 2 hotels
-- [Hotel prices in Tunisia](https://arbitrica.com/blog/hotel-lowest-price-in-tunisia.html): 2 hotels
+- [Hotel prices in Zimbabwe](https://arbitrica.com/blog/hotel-lowest-price-in-zimbabwe.html): 2 hotels
+- [Hotel prices in Bahrain](https://arbitrica.com/blog/hotel-lowest-price-in-bahrain.html): 1 hotels
+- [Hotel prices in Barbados](https://arbitrica.com/blog/hotel-lowest-price-in-barbados.html): 1 hotels
 - [Hotel prices in Bolivia](https://arbitrica.com/blog/hotel-lowest-price-in-bolivia.html): 1 hotels
-- [Hotel prices in Chile](https://arbitrica.com/blog/hotel-lowest-price-in-chile.html): 1 hotels
-- [Hotel prices in Fiji](https://arbitrica.com/blog/hotel-lowest-price-in-fiji.html): 1 hotels
-- [Hotel prices in Ghana](https://arbitrica.com/blog/hotel-lowest-price-in-ghana.html): 1 hotels
-- [Hotel prices in Jordan](https://arbitrica.com/blog/hotel-lowest-price-in-jordan.html): 1 hotels
-- [Hotel prices in Kazakhstan](https://arbitrica.com/blog/hotel-lowest-price-in-kazakhstan.html): 1 hotels
+- [Hotel prices in Cyprus](https://arbitrica.com/blog/hotel-lowest-price-in-cyprus.html): 1 hotels
 - [Hotel prices in Laos](https://arbitrica.com/blog/hotel-lowest-price-in-laos.html): 1 hotels
-- [Hotel prices in Mauritius](https://arbitrica.com/blog/hotel-lowest-price-in-mauritius.html): 1 hotels
 - [Hotel prices in Senegal](https://arbitrica.com/blog/hotel-lowest-price-in-senegal.html): 1 hotels
-- [Hotel prices in Tanzania](https://arbitrica.com/blog/hotel-lowest-price-in-tanzania.html): 1 hotels
-- [Hotel prices in Zimbabwe](https://arbitrica.com/blog/hotel-lowest-price-in-zimbabwe.html): 1 hotels
+- [Hotel prices in Zambia](https://arbitrica.com/blog/hotel-lowest-price-in-zambia.html): 1 hotels

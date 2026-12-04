@@ -1,4 +1,4 @@
-# Lowest hotel prices in India: 66 popular hotels
+# Lowest hotel prices in India: 98 popular hotels
 
 - [The Taj Mahal Palace, Mumbai](https://arbitrica.com/blog/the-taj-mahal-palace-mumbai-lowest-price.html), Mumbai: around $350 a night, 23% less from Colombia
 - [The Oberoi, Mumbai](https://arbitrica.com/blog/the-oberoi-mumbai-lowest-price.html), Mumbai: around $330 a night, 25% less from Fiji
@@ -66,3 +66,35 @@
 - [The Westin Pune Koregaon Park](https://arbitrica.com/blog/the-westin-pune-koregaon-park-lowest-price.html), Pune: around $120 a night, 21% less from Brazil
 - [Hotel Homeland](https://arbitrica.com/blog/hotel-homeland-lowest-price.html), Pune: around $80 a night, 15% less from Philippines
 - [JW Marriot Hotel Kolkata](https://arbitrica.com/blog/jw-marriot-hotel-kolkata-lowest-price.html), Ward No. 58, Kolkata Municipal Corporation: around $80 a night, 21% less from Fiji
+- [JW Marriott Chennai](https://arbitrica.com/blog/jw-marriott-chennai-lowest-price.html), Chennai: around $120 a night, 21% less from Bangladesh
+- [Amanora The Fern Hotels & Club](https://arbitrica.com/blog/amanora-the-fern-hotels-club-lowest-price.html), Pune: around $260 a night, 27% less from Hungary
+- [Sitara Luxury Hotel](https://arbitrica.com/blog/sitara-luxury-hotel-lowest-price.html), Hyderabad: around $80 a night, 25% less from Guatemala
+- [JW Marriott Hotel Pune](https://arbitrica.com/blog/jw-marriott-hotel-pune-lowest-price.html), Pune: around $120 a night, 25% less from Kenya
+- [Conrad Pune](https://arbitrica.com/blog/conrad-pune-lowest-price.html), Pune: around $260 a night, 24% less from Argentina
+- [The Poona Club Ltd.](https://arbitrica.com/blog/the-poona-club-ltd-lowest-price.html), Pune: around $80 a night, 24% less from Honduras
+- [Govardhan Ecovillage](https://arbitrica.com/blog/govardhan-ecovillage-lowest-price.html), Vada: around $80 a night, 21% less from New Zealand
+- [Bawali Rajbari](https://arbitrica.com/blog/bawali-rajbari-lowest-price.html), Budge Budge II community development block: around $80 a night, 18% less from Australia
+- [St Laurn Koregaon Park Pune](https://arbitrica.com/blog/st-laurn-koregaon-park-pune-lowest-price.html), Pune: around $80 a night, 20% less from Egypt
+- [Hilton Garden Inn Lucknow](https://arbitrica.com/blog/hilton-garden-inn-lucknow-lowest-price.html): around $120 a night, 27% less from Mexico
+- [Hilton Garden Inn Bengaluru Embassy Tech Village Outer Ring Road](https://arbitrica.com/blog/hilton-garden-inn-bengaluru-embassy-tech-village-outer-ring-road-lowest-price.html): around $120 a night, 16% less from Brazil
+- [Hilton Garden Inn Pune Hinjawadi](https://arbitrica.com/blog/hilton-garden-inn-pune-hinjawadi-lowest-price.html), Pune: around $120 a night, 25% less from Honduras
+- [Hilton Bangalore Embassy Golflinks](https://arbitrica.com/blog/hilton-bangalore-embassy-golflinks-lowest-price.html), Bengaluru: around $120 a night, 22% less from Argentina
+- [Hilton Garden Inn Jabalpur](https://arbitrica.com/blog/hilton-garden-inn-jabalpur-lowest-price.html), Jabalpur: around $120 a night, 20% less from Honduras
+- [Aman-i-Khas](https://arbitrica.com/blog/aman-i-khas-lowest-price.html): around $260 a night, 23% less from Papua New Guinea
+- [Hyatt Place Gurgaon](https://arbitrica.com/blog/hyatt-place-gurgaon-lowest-price.html), Gurgaon: around $120 a night, 24% less from Australia
+- [DoubleTree by Hilton Gurugram Baani Square](https://arbitrica.com/blog/doubletree-by-hilton-gurugram-baani-square-lowest-price.html), Gurgaon: around $120 a night, 18% less from Vietnam
+- [Hilton Garden Inn Goa Calangute](https://arbitrica.com/blog/hilton-garden-inn-goa-calangute-lowest-price.html), Calangute: around $120 a night, 22% less from Kazakhstan
+- [Binayak Palace Premium](https://arbitrica.com/blog/binayak-palace-premium-lowest-price.html), Kendrapara district: around $260 a night, 26% less from Mexico
+- [DoubleTree by Hilton Bengaluru Airport](https://arbitrica.com/blog/doubletree-by-hilton-bengaluru-airport-lowest-price.html), Karnataka: around $120 a night, 22% less from Nigeria
+- [Hilton Garden Inn New Delhi/Saket](https://arbitrica.com/blog/hilton-garden-inn-new-delhi-saket-lowest-price.html), New Delhi: around $120 a night, 22% less from Egypt
+- [The Ritz-Carlton, Pune](https://arbitrica.com/blog/the-ritz-carlton-pune-lowest-price.html), Pune district: around $260 a night, 21% less from Hungary
+- [Hilton Garden Inn Bengaluru Embassy Manyata Business Park](https://arbitrica.com/blog/hilton-garden-inn-bengaluru-embassy-manyata-business-park-lowest-price.html), Karnataka: around $120 a night, 25% less from Malaysia
+- [Lemon Tree Hotel, Chandigarh](https://arbitrica.com/blog/lemon-tree-hotel-chandigarh-lowest-price.html), Chandigarh: around $80 a night, 19% less from Kazakhstan
+- [DoubleTree by Hilton Hotel Goa - Arpora - Baga](https://arbitrica.com/blog/doubletree-by-hilton-hotel-goa-arpora-baga-lowest-price.html), Goa: around $120 a night, 21% less from Colombia
+- [Hilton Garden Inn Mumbai International Airport](https://arbitrica.com/blog/hilton-garden-inn-mumbai-international-airport-lowest-price.html): around $120 a night, 27% less from Ukraine
+- [Hilton Mumbai International Airport](https://arbitrica.com/blog/hilton-mumbai-international-airport-lowest-price.html), Mumbai: around $120 a night, 26% less from Guatemala
+- [DoubleTree by Hilton Hotel Gurgaon - New Delhi NCR](https://arbitrica.com/blog/doubletree-by-hilton-hotel-gurgaon-new-delhi-ncr-lowest-price.html), New Delhi: around $120 a night, 26% less from Honduras
+- [Hilton Garden Inn Trivandrum](https://arbitrica.com/blog/hilton-garden-inn-trivandrum-lowest-price.html), Kerala: around $120 a night, 21% less from Fiji
+- [Heritage Khirasara Palace](https://arbitrica.com/blog/heritage-khirasara-palace-lowest-price.html): around $260 a night, 22% less from Bangladesh
+- [Hilton Goa Resort](https://arbitrica.com/blog/hilton-goa-resort-lowest-price.html), Goa: around $120 a night, 18% less from Kazakhstan
+- [Holiday Inn New Delhi Mayur Vihar NOIDA](https://arbitrica.com/blog/holiday-inn-new-delhi-mayur-vihar-noida-lowest-price.html), New Delhi: around $80 a night, 19% less from Ghana

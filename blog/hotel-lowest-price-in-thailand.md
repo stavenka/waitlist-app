@@ -1,4 +1,4 @@
-# Lowest hotel prices in Thailand: 40 popular hotels
+# Lowest hotel prices in Thailand: 69 popular hotels
 
 - [Mandarin Oriental, Bangkok](https://arbitrica.com/blog/mandarin-oriental-bangkok-lowest-price.html), Bangkok: around $700 a night, 26% less from Tanzania
 - [The Peninsula Bangkok](https://arbitrica.com/blog/the-peninsula-bangkok-lowest-price.html), Bangkok: around $450 a night, 25% less from Papua New Guinea
@@ -40,3 +40,32 @@
 - [JW Marriott Hotel Bangkok](https://arbitrica.com/blog/jw-marriott-hotel-bangkok-lowest-price.html), Bangkok: around $140 a night, 25% less from Kenya
 - [Baiyoke Sky Hotel](https://arbitrica.com/blog/baiyoke-sky-hotel-lowest-price.html), Bangkok: around $90 a night, 24% less from New Zealand
 - [Anantara Hua Hin Resort & Spa](https://arbitrica.com/blog/anantara-hua-hin-resort-spa-lowest-price.html), Hua Hin: around $290 a night, 26% less from Australia
+- [The Okura Prestige Bangkok](https://arbitrica.com/blog/the-okura-prestige-bangkok-lowest-price.html), Bangkok: around $90 a night, 21% less from Chile
+- [Baannai The Reminiscence](https://arbitrica.com/blog/baannai-the-reminiscence-lowest-price.html), Bangkok: around $90 a night, 27% less from Ghana
+- [Tiennara Koh Larn Resort](https://arbitrica.com/blog/tiennara-koh-larn-resort-lowest-price.html), Ko Lan: around $140 a night, 19% less from Serbia
+- [Lanta Top View Resort](https://arbitrica.com/blog/lanta-top-view-resort-lowest-price.html), Ko Lanta Yai: around $140 a night, 20% less from Hungary
+- [Hilton Garden Inn Phuket Bang Tao](https://arbitrica.com/blog/hilton-garden-inn-phuket-bang-tao-lowest-price.html), Phuket: around $140 a night, 17% less from Vietnam
+- [Sindhorn Midtown Hotel Bangkok](https://arbitrica.com/blog/sindhorn-midtown-hotel-bangkok-lowest-price.html), Bangkok: around $90 a night, 22% less from Morocco
+- [Dhevaraj Hotel](https://arbitrica.com/blog/dhevaraj-hotel-lowest-price.html), Nan: around $90 a night, 16% less from Kenya
+- [Krabi Seabass Hotel](https://arbitrica.com/blog/krabi-seabass-hotel-lowest-price.html), Pak Nam: around $90 a night, 27% less from Australia
+- [Canopy by Hilton Bangkok Sukhumvit](https://arbitrica.com/blog/canopy-by-hilton-bangkok-sukhumvit-lowest-price.html), Bangkok: around $140 a night, 20% less from Costa Rica
+- [Tonsai Bay Resort](https://arbitrica.com/blog/tonsai-bay-resort-lowest-price.html), Ao Nang: around $140 a night, 26% less from Poland
+- [Baan Perm Sook Hotel](https://arbitrica.com/blog/baan-perm-sook-hotel-lowest-price.html), Bangkok: around $90 a night, 25% less from New Zealand
+- [Lareena Resort By The Sea](https://arbitrica.com/blog/lareena-resort-by-the-sea-lowest-price.html), Ko Lan: around $140 a night, 24% less from Pakistan
+- [Tawaen Beach Resort](https://arbitrica.com/blog/tawaen-beach-resort-lowest-price.html), Ko Lan: around $140 a night, 17% less from Romania
+- [Hilton Bangkok Suvarnabhumi Golf Resort & Spa](https://arbitrica.com/blog/hilton-bangkok-suvarnabhumi-golf-resort-spa-lowest-price.html), Bangkok: around $140 a night, 26% less from India
+- [Avatar Railay Resort](https://arbitrica.com/blog/avatar-railay-resort-lowest-price.html), Railay Beach: around $140 a night, 16% less from Papua New Guinea
+- [Pimalai Resort & Spa](https://arbitrica.com/blog/pimalai-resort-spa-lowest-price.html), Ko Lanta Yai: around $140 a night, 21% less from Egypt
+- [Royal Lanta Resort & Spa](https://arbitrica.com/blog/royal-lanta-resort-spa-lowest-price.html), Sala Dan: around $140 a night, 20% less from Kenya
+- [DoubleTree by Hilton Bangkok Ploenchit](https://arbitrica.com/blog/doubletree-by-hilton-bangkok-ploenchit-lowest-price.html), Bangkok: around $140 a night, 26% less from Chile
+- [Suntosa Resort](https://arbitrica.com/blog/suntosa-resort-lowest-price.html), Ko Lan: around $140 a night, 23% less from Philippines
+- [Aleenta Hua Hin–Pranburi Resort & Spa](https://arbitrica.com/blog/aleenta-hua-hinpranburi-resort-spa-lowest-price.html), Prachuap Khiri Khan: around $140 a night, 19% less from Morocco
+- [Nan Boutique Hotel](https://arbitrica.com/blog/nan-boutique-hotel-lowest-price.html), Nan: around $90 a night, 27% less from Poland
+- [Hilton Bangkok Grande Asoke](https://arbitrica.com/blog/hilton-bangkok-grande-asoke-lowest-price.html), Bangkok: around $140 a night, 24% less from Egypt
+- [Mango House Villas and Suites](https://arbitrica.com/blog/mango-house-villas-and-suites-lowest-price.html), Ko Lanta Yai: around $90 a night, 25% less from Canada
+- [Hilton Garden Inn Rayong](https://arbitrica.com/blog/hilton-garden-inn-rayong-lowest-price.html): around $140 a night, 22% less from Colombia
+- [APO Hotel](https://arbitrica.com/blog/apo-hotel-lowest-price.html), Pak Nam: around $90 a night, 24% less from Tanzania
+- [Rimtalay Resort](https://arbitrica.com/blog/rimtalay-resort-lowest-price.html), Ko Lan: around $140 a night, 14% less from Egypt
+- [Varana Krabi Hotel](https://arbitrica.com/blog/varana-krabi-hotel-lowest-price.html), Nong Thale: around $90 a night, 24% less from Romania
+- [KROMO Bangkok, Curio Collection by Hilton](https://arbitrica.com/blog/kromo-bangkok-curio-collection-by-hilton-lowest-price.html), Bangkok: around $140 a night, 20% less from Costa Rica
+- [Hilton Hua Hin Resort & Spa](https://arbitrica.com/blog/hilton-hua-hin-resort-spa-lowest-price.html), Hua Hin: around $140 a night, 21% less from Vietnam

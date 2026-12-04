@@ -1,4 +1,4 @@
-# Lowest hotel prices in Sri Lanka: 16 popular hotels
+# Lowest hotel prices in Sri Lanka: 20 popular hotels
 
 - [Shangri-La Hotel](https://arbitrica.com/blog/shangri-la-hotel-lowest-price.html), Colombo: around $380 a night, 22% less from Canada
 - [Cinnamon Grand Colombo](https://arbitrica.com/blog/cinnamon-grand-colombo-lowest-price.html), Colombo: around $180 a night, 26% less from Indonesia
@@ -16,3 +16,7 @@
 - [The Mansion Kandy Sri Lanka](https://arbitrica.com/blog/the-mansion-kandy-sri-lanka-lowest-price.html), Kandy: around $120 a night, 26% less from Thailand
 - [The Kandy House](https://arbitrica.com/blog/the-kandy-house-lowest-price.html), Kandy: around $120 a night, 27% less from India
 - [Mahaweli Reach Hotel](https://arbitrica.com/blog/mahaweli-reach-hotel-lowest-price.html): around $120 a night, 26% less from Paraguay
+- [Hilton Yala Resort](https://arbitrica.com/blog/hilton-yala-resort-lowest-price.html), Yala: around $180 a night, 18% less from Bulgaria
+- [Amanwella](https://arbitrica.com/blog/amanwella-lowest-price.html): around $380 a night, 23% less from Paraguay
+- [Hotel Riu Sri Lanka](https://arbitrica.com/blog/hotel-riu-sri-lanka-lowest-price.html), Ahungalla: around $120 a night, 21% less from Brazil
+- [Hilton Colombo](https://arbitrica.com/blog/hilton-colombo-lowest-price.html), Colombo: around $180 a night, 17% less from Philippines

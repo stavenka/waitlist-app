@@ -1,4 +1,4 @@
-# Lowest hotel prices in Norway: 32 popular hotels
+# Lowest hotel prices in Norway: 33 popular hotels
 
 - [Oslo Plaza](https://arbitrica.com/blog/oslo-plaza-lowest-price.html), Oslo: around $270 a night, 25% less from Mexico
 - [Dalen Hotel](https://arbitrica.com/blog/dalen-hotel-lowest-price.html), Tokke: around $180 a night, 26% less from Malaysia
@@ -32,3 +32,4 @@
 - [Bårdshaug Herregård](https://arbitrica.com/blog/bardshaug-herregard-lowest-price.html), Orkland: around $180 a night, 27% less from Fiji
 - [Hardanger Hotel, Odda](https://arbitrica.com/blog/hardanger-hotel-odda-lowest-price.html), Odda: around $180 a night, 27% less from Canada
 - [Radisson Blu Hotel Tromsø](https://arbitrica.com/blog/radisson-blu-hotel-troms-lowest-price.html), Tromsø: around $270 a night, 23% less from Malaysia
+- [Pers Hotell](https://arbitrica.com/blog/pers-hotell-lowest-price.html), Gol: around $180 a night, 26% less from Australia

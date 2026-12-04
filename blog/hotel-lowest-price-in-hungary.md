@@ -1,4 +1,4 @@
-# Lowest hotel prices in Hungary: 34 popular hotels
+# Lowest hotel prices in Hungary: 40 popular hotels
 
 - [Four Seasons Hotel Gresham Palace Budapest](https://arbitrica.com/blog/four-seasons-hotel-gresham-palace-budapest-lowest-price.html), Budapest: around $700 a night, 21% less from Canada
 - [Corinthia Hotel Budapest](https://arbitrica.com/blog/corinthia-hotel-budapest-lowest-price.html), Budapest: around $300 a night, 25% less from Ghana
@@ -34,3 +34,9 @@
 - [Grand Hotel Aranybika](https://arbitrica.com/blog/grand-hotel-aranybika-lowest-price.html), Debrecen: around $180 a night, 25% less from Poland
 - [Hotel Annabella](https://arbitrica.com/blog/hotel-annabella-lowest-price.html), Balatonfüred: around $120 a night, 24% less from Sri Lanka
 - [Round Hotel](https://arbitrica.com/blog/round-hotel-lowest-price.html), Budapest: around $120 a night, 17% less from Malaysia
+- [Hotel Helikon](https://arbitrica.com/blog/hotel-helikon-lowest-price.html), Keszthely: around $120 a night, 21% less from Papua New Guinea
+- [Hotel Zugló](https://arbitrica.com/blog/hotel-zuglo-lowest-price.html), Budapest: around $120 a night, 20% less from Pakistan
+- [Hotel Szarvaskút](https://arbitrica.com/blog/hotel-szarvaskut-lowest-price.html), Zirc: around $120 a night, 22% less from Kenya
+- [Danubius Hotel Hungaria City Center, Budapest](https://arbitrica.com/blog/danubius-hotel-hungaria-city-center-budapest-lowest-price.html), Budapest: around $120 a night, 24% less from Tunisia
+- [Castellum Hotel Hollókő](https://arbitrica.com/blog/castellum-hotel-holloko-lowest-price.html), Hollókő: around $120 a night, 25% less from Bangladesh
+- [Bakony Resort +16](https://arbitrica.com/blog/bakony-resort-16-lowest-price.html), Zirc: around $180 a night, 23% less from Guatemala

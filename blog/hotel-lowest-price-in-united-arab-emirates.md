@@ -1,4 +1,4 @@
-# Lowest hotel prices in United Arab Emirates: 46 popular hotels
+# Lowest hotel prices in United Arab Emirates: 67 popular hotels
 
 - [Atlantis The Palm](https://arbitrica.com/blog/atlantis-the-palm-lowest-price.html), Dubai: around $650 a night, 27% less from Bulgaria
 - [Burj Al Arab Jumeirah](https://arbitrica.com/blog/burj-al-arab-jumeirah-lowest-price.html), Dubai: around $1,800 a night, 23% less from Dominican Republic
@@ -46,3 +46,24 @@
 - [Rosewood Abu Dhabi](https://arbitrica.com/blog/rosewood-abu-dhabi-lowest-price.html), Abu Dhabi: around $640 a night, 23% less from Thailand
 - [Hilton Garden Inn Ras Al Khaimah](https://arbitrica.com/blog/hilton-garden-inn-ras-al-khaimah-lowest-price.html), Ras Al Khaimah: around $300 a night, 22% less from Argentina
 - [Emerald Palace Kempinski Dubai](https://arbitrica.com/blog/emerald-palace-kempinski-dubai-lowest-price.html): around $640 a night, 24% less from Bolivia
+- [DoubleTree by Hilton Sharjah Waterfront Hotel & Residences](https://arbitrica.com/blog/doubletree-by-hilton-sharjah-waterfront-hotel-residences-lowest-price.html), Dubai: around $300 a night, 23% less from Argentina
+- [Ramada Downtown Dubai](https://arbitrica.com/blog/ramada-downtown-dubai-lowest-price.html), Dubai: around $200 a night, 24% less from Colombia
+- [Hilton Garden Inn Dubai Al Jadaf Culture Village](https://arbitrica.com/blog/hilton-garden-inn-dubai-al-jadaf-culture-village-lowest-price.html), Dubai: around $300 a night, 24% less from Malaysia
+- [V Hotel Dubai, Curio Collection by Hilton](https://arbitrica.com/blog/v-hotel-dubai-curio-collection-by-hilton-lowest-price.html), Dubai: around $300 a night, 24% less from Sri Lanka
+- [Hilton Al Ain](https://arbitrica.com/blog/hilton-al-ain-lowest-price.html), Al Ain: around $300 a night, 26% less from Panama
+- [Hilton Capital Grand Abu Dhabi](https://arbitrica.com/blog/hilton-capital-grand-abu-dhabi-lowest-price.html), Abu Dhabi: around $300 a night, 27% less from Chile
+- [Hilton Garden Inn Dubai Business Bay](https://arbitrica.com/blog/hilton-garden-inn-dubai-business-bay-lowest-price.html), Dubai: around $300 a night, 26% less from Brazil
+- [Hampton by Hilton Dubai Al Barsha](https://arbitrica.com/blog/hampton-by-hilton-dubai-al-barsha-lowest-price.html), Dubai: around $120 a night, 24% less from Sri Lanka
+- [Park Hyatt Dubai Creek Golf & Yatch Club](https://arbitrica.com/blog/park-hyatt-dubai-creek-golf-yatch-club-lowest-price.html), Dubai: around $640 a night, 18% less from Dominican Republic
+- [Anantara Downtown Dubai Hotel](https://arbitrica.com/blog/anantara-downtown-dubai-hotel-lowest-price.html), Business Bay: around $640 a night, 23% less from Paraguay
+- [Hampton by Hilton Marjan Island](https://arbitrica.com/blog/hampton-by-hilton-marjan-island-lowest-price.html): around $120 a night, 27% less from Tunisia
+- [DoubleTree by Hilton Fujairah City](https://arbitrica.com/blog/doubletree-by-hilton-fujairah-city-lowest-price.html): around $300 a night, 27% less from Peru
+- [Hyatt Place Dubai Jumeirah](https://arbitrica.com/blog/hyatt-place-dubai-jumeirah-lowest-price.html), Dubai: around $640 a night, 26% less from Panama
+- [DoubleTree by Hilton Resort & Spa Marjan Island](https://arbitrica.com/blog/doubletree-by-hilton-resort-spa-marjan-island-lowest-price.html), Ras Al Khaimah: around $300 a night, 26% less from Fiji
+- [Park Hyatt Dubai](https://arbitrica.com/blog/park-hyatt-dubai-lowest-price.html), Dubai: around $640 a night, 26% less from New Zealand
+- [Grand Hyatt Abu Dhabi Hotel & Residences Emirates Pearl](https://arbitrica.com/blog/grand-hyatt-abu-dhabi-hotel-residences-emirates-pearl-lowest-price.html), Abu Dhabi: around $300 a night, 20% less from Papua New Guinea
+- [Embassy Suites by Hilton Dubai Business Bay](https://arbitrica.com/blog/embassy-suites-by-hilton-dubai-business-bay-lowest-price.html), Dubai: around $300 a night, 23% less from New Zealand
+- [Aman Dubai](https://arbitrica.com/blog/aman-dubai-lowest-price.html), Dubai: around $640 a night, 13% less from Kenya
+- [Royal Rose Abu Dhabi, a Curio Collection by Hilton Affiliated Hotel](https://arbitrica.com/blog/royal-rose-abu-dhabi-a-curio-collection-by-hilton-affiliated-hotel-lowest-price.html), Abu Dhabi: around $300 a night, 26% less from Philippines
+- [Al Seef Heritage Hotel Dubai, Curio Collection by Hilton](https://arbitrica.com/blog/al-seef-heritage-hotel-dubai-curio-collection-by-hilton-lowest-price.html), Dubai: around $300 a night, 23% less from New Zealand
+- [Hilton Dubai The Walk](https://arbitrica.com/blog/hilton-dubai-the-walk-lowest-price.html), Dubai: around $300 a night, 26% less from Panama

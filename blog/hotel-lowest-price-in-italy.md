@@ -1,4 +1,4 @@
-# Lowest hotel prices in Italy: 91 popular hotels
+# Lowest hotel prices in Italy: 171 popular hotels
 
 - [Hotel Artemide](https://arbitrica.com/blog/hotel-artemide-lowest-price.html), Rome: around $280 a night, 22% less from Australia
 - [Rome Cavalieri](https://arbitrica.com/blog/rome-cavalieri-lowest-price.html), Rome: around $620 a night, 21% less from South Africa
@@ -91,3 +91,83 @@
 - [Catania International Airport Hotel](https://arbitrica.com/blog/catania-international-airport-hotel-lowest-price.html), Catania: around $180 a night, 27% less from Czechia
 - [Hotel Villa Pannonia](https://arbitrica.com/blog/hotel-villa-pannonia-lowest-price.html), Venice: around $180 a night, 27% less from Fiji
 - [Hotel Papadopoli Venezia - MGallery by Sofitel](https://arbitrica.com/blog/hotel-papadopoli-venezia-mgallery-by-sofitel-lowest-price.html), Venice: around $270 a night, 22% less from Egypt
+- [Hotel Villa Laguna](https://arbitrica.com/blog/hotel-villa-laguna-lowest-price.html), Venice: around $180 a night, 25% less from Indonesia
+- [Victoria Hotel Letterario](https://arbitrica.com/blog/victoria-hotel-letterario-lowest-price.html), Trieste: around $180 a night, 22% less from Sri Lanka
+- [Hotel Antiche Figure](https://arbitrica.com/blog/hotel-antiche-figure-lowest-price.html), Venice: around $180 a night, 26% less from Romania
+- [Sonnenhotel Adler](https://arbitrica.com/blog/sonnenhotel-adler-lowest-price.html), Villanders: around $180 a night, 27% less from Papua New Guinea
+- [Grand Hotel & La Pace](https://arbitrica.com/blog/grand-hotel-la-pace-lowest-price.html), Montecatini Terme: around $270 a night, 26% less from Papua New Guinea
+- [Hotel Metropole Suisse](https://arbitrica.com/blog/hotel-metropole-suisse-lowest-price.html), Como: around $180 a night, 23% less from Serbia
+- [Hotel Ca' Nigra Lagoon](https://arbitrica.com/blog/hotel-ca-nigra-lagoon-lowest-price.html), Venice: around $180 a night, 27% less from Poland
+- [Grand Hotel della Posta](https://arbitrica.com/blog/grand-hotel-della-posta-lowest-price.html), Sondrio: around $270 a night, 26% less from Bulgaria
+- [San Domenico Hotel](https://arbitrica.com/blog/san-domenico-hotel-lowest-price.html), Taormina: around $180 a night, 26% less from Bolivia
+- [Hotel San Michele](https://arbitrica.com/blog/hotel-san-michele-lowest-price.html), Anacapri: around $180 a night, 27% less from Panama
+- [Rosa Grand](https://arbitrica.com/blog/rosa-grand-lowest-price.html), Milan: around $270 a night, 12% less from Guatemala
+- [Hotel Ercolini e Savi](https://arbitrica.com/blog/hotel-ercolini-e-savi-lowest-price.html), Montecatini Terme: around $180 a night, 23% less from Australia
+- [Grand Hotel Villa Torretta Milan Sesto, Curio Collection by Hilton](https://arbitrica.com/blog/grand-hotel-villa-torretta-milan-sesto-curio-collection-by-hilton-lowest-price.html), Sesto San Giovanni: around $270 a night, 25% less from Paraguay
+- [Hotel Monaco Grand Canal](https://arbitrica.com/blog/hotel-monaco-grand-canal-lowest-price.html), Venezia-Murano-Burano: around $270 a night, 27% less from Argentina
+- [Hotel Biasutti](https://arbitrica.com/blog/hotel-biasutti-lowest-price.html), Venice: around $180 a night, 18% less from Guatemala
+- [Hotel La Baja](https://arbitrica.com/blog/hotel-la-baja-lowest-price.html), Cuglieri: around $180 a night, 10% less from Dominican Republic
+- [Renaissance Tuscany Il Ciocco Resort & Spa](https://arbitrica.com/blog/renaissance-tuscany-il-ciocco-resort-spa-lowest-price.html): around $270 a night, 20% less from Ghana
+- [Hotel Carlton Grand Canal](https://arbitrica.com/blog/hotel-carlton-grand-canal-lowest-price.html), Venice: around $270 a night, 25% less from Egypt
+- [Hotel Principe](https://arbitrica.com/blog/hotel-principe-lowest-price.html), Venice: around $180 a night, 27% less from Bulgaria
+- [Hotel Villa Cipro](https://arbitrica.com/blog/hotel-villa-cipro-lowest-price.html), Venice: around $180 a night, 26% less from Canada
+- [Albergo San Lorenzo](https://arbitrica.com/blog/albergo-san-lorenzo-lowest-price.html), Grosseto: around $180 a night, 27% less from Panama
+- [Castello del Capitano delle Artiglierie](https://arbitrica.com/blog/castello-del-capitano-delle-artiglierie-lowest-price.html), Castrocaro Terme e Terra del Sole: around $180 a night, 25% less from Canada
+- [voco Milan-Fiere](https://arbitrica.com/blog/voco-milan-fiere-lowest-price.html), Milan: around $180 a night, 25% less from Brazil
+- [Complesso termale di Fratta Terme](https://arbitrica.com/blog/complesso-termale-di-fratta-terme-lowest-price.html), Bertinoro: around $180 a night, 23% less from Croatia
+- [Palazzo Soranzo a San Stin](https://arbitrica.com/blog/palazzo-soranzo-a-san-stin-lowest-price.html), Venice: around $180 a night, 26% less from Costa Rica
+- [Palazzo Barbarigo](https://arbitrica.com/blog/palazzo-barbarigo-lowest-price.html), Venice: around $180 a night, 24% less from Honduras
+- [Tenute Bonaria](https://arbitrica.com/blog/tenute-bonaria-lowest-price.html), Alghero: around $180 a night, 22% less from Peru
+- [Ca' Polacco](https://arbitrica.com/blog/ca-polacco-lowest-price.html), Venice: around $180 a night, 24% less from Guatemala
+- [Palazzo Bacchini delle Palme](https://arbitrica.com/blog/palazzo-bacchini-delle-palme-lowest-price.html), Venice: around $180 a night, 18% less from Tanzania
+- [Palazzo Dragoni](https://arbitrica.com/blog/palazzo-dragoni-lowest-price.html), Spoleto: around $180 a night, 23% less from Romania
+- [Al Palazzo Lion Morosini](https://arbitrica.com/blog/al-palazzo-lion-morosini-lowest-price.html), Venice: around $180 a night, 25% less from Philippines
+- [Park Hyatt Milan](https://arbitrica.com/blog/park-hyatt-milan-lowest-price.html), Lombardy: around $580 a night, 25% less from Mexico
+- [Hilton Garden Inn Rome Colosseum](https://arbitrica.com/blog/hilton-garden-inn-rome-colosseum-lowest-price.html), Rome: around $270 a night, 21% less from Chile
+- [We.Me Suite Hotel](https://arbitrica.com/blog/we-me-suite-hotel-lowest-price.html), Riccione: around $180 a night, 26% less from New Zealand
+- [DoubleTree by Hilton Brescia](https://arbitrica.com/blog/doubletree-by-hilton-brescia-lowest-price.html), Brescia: around $270 a night, 20% less from Brazil
+- [The Spring House Hotel Rome Vatican, Tapestry Collection by Hilton](https://arbitrica.com/blog/the-spring-house-hotel-rome-vatican-tapestry-collection-by-hilton-lowest-price.html): around $270 a night, 27% less from Australia
+- [Grand Hotel Savoia Genova, Curio Collection by Hilton](https://arbitrica.com/blog/grand-hotel-savoia-genova-curio-collection-by-hilton-lowest-price.html), Genoa: around $270 a night, 17% less from Kazakhstan
+- [River Chateau Hotel](https://arbitrica.com/blog/river-chateau-hotel-lowest-price.html): around $180 a night, 18% less from Panama
+- [Hotel 500 Firenze](https://arbitrica.com/blog/hotel-500-firenze-lowest-price.html), Campi Bisenzio: around $180 a night, 26% less from Malaysia
+- [River Palace Hotel](https://arbitrica.com/blog/river-palace-hotel-lowest-price.html): around $580 a night, 21% less from Philippines
+- [The Tribune - JDV by Hyatt](https://arbitrica.com/blog/the-tribune-jdv-by-hyatt-lowest-price.html), Rome: around $270 a night, 27% less from Papua New Guinea
+- [Funivia Bormio Active Hotel](https://arbitrica.com/blog/funivia-bormio-active-hotel-lowest-price.html), Bormio: around $180 a night, 26% less from Pakistan
+- [DoubleTree by Hilton Florence Metropole](https://arbitrica.com/blog/doubletree-by-hilton-florence-metropole-lowest-price.html), Florence: around $270 a night, 27% less from Sri Lanka
+- [Antalia Boutique Hotel](https://arbitrica.com/blog/antalia-boutique-hotel-lowest-price.html), Positano: around $180 a night, 25% less from Bangladesh
+- [Hilton Rome Eur La Lama](https://arbitrica.com/blog/hilton-rome-eur-la-lama-lowest-price.html), Rome: around $270 a night, 22% less from New Zealand
+- [Hilton Garden Inn Venice Mestre San Giuliano](https://arbitrica.com/blog/hilton-garden-inn-venice-mestre-san-giuliano-lowest-price.html), Venice: around $270 a night, 23% less from Peru
+- [Hotel Roma](https://arbitrica.com/blog/hotel-roma-lowest-price.html), Bologna: around $180 a night, 19% less from Costa Rica
+- [Chalet Hotel Hartmann](https://arbitrica.com/blog/chalet-hotel-hartmann-lowest-price.html), Urtijëi: around $180 a night, 27% less from Canada
+- [Hilton Rome Airport](https://arbitrica.com/blog/hilton-rome-airport-lowest-price.html), Fiumicino: around $270 a night, 23% less from Ecuador
+- [SHG Hotel Antonella](https://arbitrica.com/blog/shg-hotel-antonella-lowest-price.html): around $180 a night, 25% less from Kenya
+- [The St. Regis Rome](https://arbitrica.com/blog/the-st-regis-rome-lowest-price.html): around $580 a night, 27% less from Tunisia
+- [Westin Palace Milan](https://arbitrica.com/blog/westin-palace-milan-lowest-price.html), Milan: around $580 a night, 21% less from Philippines
+- [Mangia's Santa Teresa Sardinia, Curio Collection by Hilton](https://arbitrica.com/blog/mangia-s-santa-teresa-sardinia-curio-collection-by-hilton-lowest-price.html), Santa Teresa Gallura: around $270 a night, 24% less from Ecuador
+- [Bvlgari Hotel & Resort Milano](https://arbitrica.com/blog/bvlgari-hotel-resort-milano-lowest-price.html): around $270 a night, 27% less from Pakistan
+- [Hotel Arnolfo](https://arbitrica.com/blog/hotel-arnolfo-lowest-price.html), Montecatini Terme: around $180 a night, 25% less from Chile
+- [Hotel Olivedo](https://arbitrica.com/blog/hotel-olivedo-lowest-price.html), Varenna: around $180 a night, 23% less from Chile
+- [Hilton Garden Inn Milan Malpensa](https://arbitrica.com/blog/hilton-garden-inn-milan-malpensa-lowest-price.html), Varese: around $270 a night, 24% less from Costa Rica
+- [Hotel Royal Palace](https://arbitrica.com/blog/hotel-royal-palace-lowest-price.html), Montecatini Terme: around $580 a night, 23% less from Tanzania
+- [Hotel Brötz](https://arbitrica.com/blog/hotel-brotz-lowest-price.html): around $180 a night, 23% less from Brazil
+- [Hilton Garden Inn Bologna North](https://arbitrica.com/blog/hilton-garden-inn-bologna-north-lowest-price.html): around $270 a night, 26% less from South Africa
+- [Anglo American Hotel Florence, Curio Collection by Hilton](https://arbitrica.com/blog/anglo-american-hotel-florence-curio-collection-by-hilton-lowest-price.html), Florence: around $270 a night, 25% less from Costa Rica
+- [Valentino Spa Resort](https://arbitrica.com/blog/valentino-spa-resort-lowest-price.html), Grottammare: around $270 a night, 24% less from Portugal
+- [Grand Hotel et de Milan - The Leading Hotels of the World](https://arbitrica.com/blog/grand-hotel-et-de-milan-the-leading-hotels-of-the-world-lowest-price.html), Milan: around $270 a night, 26% less from Tunisia
+- [Hilton Garden Inn Florence Novoli](https://arbitrica.com/blog/hilton-garden-inn-florence-novoli-lowest-price.html), Province of Florence: around $270 a night, 27% less from Costa Rica
+- [Hotel La Villa](https://arbitrica.com/blog/hotel-la-villa-lowest-price.html), Martinsicuro: around $180 a night, 23% less from Lithuania
+- [Hotel d'Inghilterra Roma – Starhotels Collezione](https://arbitrica.com/blog/hotel-d-inghilterra-roma-starhotels-collezione-lowest-price.html): around $180 a night, 25% less from Vietnam
+- [Hampton by Hilton Venice Isola Nuova](https://arbitrica.com/blog/hampton-by-hilton-venice-isola-nuova-lowest-price.html), Venice: around $110 a night, 27% less from Nigeria
+- [DoubleTree by Hilton Hotel Olbia - Sardinia](https://arbitrica.com/blog/doubletree-by-hilton-hotel-olbia-sardinia-lowest-price.html), Olbia: around $270 a night, 25% less from Tunisia
+- [Hotel Acadia Mountain Home](https://arbitrica.com/blog/hotel-acadia-mountain-home-lowest-price.html), Selva di Val Gardena: around $180 a night, 24% less from Fiji
+- [Hotel Papadopoli Venezia - MGallery Collection](https://arbitrica.com/blog/hotel-papadopoli-venezia-mgallery-collection-lowest-price.html), Venice: around $180 a night, 27% less from Argentina
+- [Naturhotel Weihrerhof](https://arbitrica.com/blog/naturhotel-weihrerhof-lowest-price.html), Ritten: around $180 a night, 22% less from Poland
+- [Hilton Garden Inn Matera](https://arbitrica.com/blog/hilton-garden-inn-matera-lowest-price.html), province of Matera: around $270 a night, 22% less from India
+- [Victoria Terme Hotel](https://arbitrica.com/blog/victoria-terme-hotel-lowest-price.html), Tivoli: around $180 a night, 26% less from New Zealand
+- [Hampton by Hilton Rome North Fiano Romano](https://arbitrica.com/blog/hampton-by-hilton-rome-north-fiano-romano-lowest-price.html), Fiano Romano: around $110 a night, 27% less from Costa Rica
+- [Quiete Taormina Naxos, Tapestry Collection by Hilton](https://arbitrica.com/blog/quiete-taormina-naxos-tapestry-collection-by-hilton-lowest-price.html), Taormina: around $270 a night, 26% less from Indonesia
+- [Hotel Cerretani Mgallery Collection](https://arbitrica.com/blog/hotel-cerretani-mgallery-collection-lowest-price.html): around $180 a night, 23% less from Bulgaria
+- [DoubleTree by Hilton Hotel Milan](https://arbitrica.com/blog/doubletree-by-hilton-hotel-milan-lowest-price.html), Milan: around $270 a night, 23% less from Ecuador
+- [Smart Hotel Saslong](https://arbitrica.com/blog/smart-hotel-saslong-lowest-price.html), Selva di Val Gardena: around $180 a night, 26% less from India
+- [Hotel Masl](https://arbitrica.com/blog/hotel-masl-lowest-price.html): around $180 a night, 22% less from Nigeria
+- [Aman Venice](https://arbitrica.com/blog/aman-venice-lowest-price.html), Venice: around $580 a night, 27% less from Argentina

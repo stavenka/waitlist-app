@@ -1,5 +1,37 @@
-# Lowest hotel prices in Nigeria: 3 popular hotels
+# Lowest hotel prices in Nigeria: 35 popular hotels
 
 - [Eko Hotels and Suites](https://arbitrica.com/blog/eko-hotels-and-suites-lowest-price.html), Lagos: around $180 a night, 27% less from Honduras
 - [Federal Palace Hotel](https://arbitrica.com/blog/federal-palace-hotel-lowest-price.html), Lagos: around $380 a night, 25% less from Dominican Republic
 - [Premier Hotel](https://arbitrica.com/blog/premier-hotel-lowest-price.html), Oyo State: around $120 a night, 27% less from Poland
+- [Transcorp Hilton Abuja](https://arbitrica.com/blog/transcorp-hilton-abuja-lowest-price.html), Abuja: around $180 a night, 21% less from Costa Rica
+- [Landmark Hotel](https://arbitrica.com/blog/landmark-hotel-lowest-price.html), Rivers State: around $120 a night, 24% less from Costa Rica
+- [Vegas Astoria Hotel & Suites](https://arbitrica.com/blog/vegas-astoria-hotel-suites-lowest-price.html), Anambra State: around $120 a night, 18% less from Morocco
+- [Sefcon Suites & Apartments](https://arbitrica.com/blog/sefcon-suites-apartments-lowest-price.html), Abuja: around $120 a night, 26% less from Argentina
+- [Deja vu hotel and suites, Akure, Ondo state](https://arbitrica.com/blog/deja-vu-hotel-and-suites-akure-ondo-state-lowest-price.html), Akure: around $120 a night, 27% less from Indonesia
+- [Royalton Hotels Abuja](https://arbitrica.com/blog/royalton-hotels-abuja-lowest-price.html): around $120 a night, 26% less from Dominican Republic
+- [HOTEL 69 PALMS, kogi state](https://arbitrica.com/blog/hotel-69-palms-kogi-state-lowest-price.html), Kogi State: around $120 a night, 22% less from Mexico
+- [Ritman Hotels](https://arbitrica.com/blog/ritman-hotels-lowest-price.html): around $120 a night, 24% less from Indonesia
+- [Imperial Boni Hotel and Resorts, Akure](https://arbitrica.com/blog/imperial-boni-hotel-and-resorts-akure-lowest-price.html), Akure: around $180 a night, 16% less from Australia
+- [Lilygate | Hotel in Lekki Phase 1](https://arbitrica.com/blog/lilygate-hotel-in-lekki-phase-1-lowest-price.html), Lagos: around $120 a night, 25% less from Pakistan
+- [MNS Resort Rayfield Jos](https://arbitrica.com/blog/mns-resort-rayfield-jos-lowest-price.html), Jos: around $180 a night, 17% less from Panama
+- [Prestige Hotels&Suites Benin](https://arbitrica.com/blog/prestige-hotels-suites-benin-lowest-price.html), Edo State: around $120 a night, 20% less from Sri Lanka
+- [Jara Beach Resort](https://arbitrica.com/blog/jara-beach-resort-lowest-price.html), Lagos State: around $180 a night, 26% less from South Africa
+- [Villa Rica Resorts](https://arbitrica.com/blog/villa-rica-resorts-lowest-price.html), Lagos State: around $180 a night, 20% less from Brazil
+- [Edgedrive Hotels](https://arbitrica.com/blog/edgedrive-hotels-lowest-price.html), Kogi State: around $120 a night, 26% less from Bolivia
+- [Chelsea Hotels](https://arbitrica.com/blog/chelsea-hotels-lowest-price.html): around $120 a night, 24% less from Tunisia
+- [Dilic Hotel](https://arbitrica.com/blog/dilic-hotel-lowest-price.html): around $120 a night, 24% less from Mexico
+- [Grand Cubana Hotels](https://arbitrica.com/blog/grand-cubana-hotels-lowest-price.html), Abuja: around $180 a night, 16% less from Chile
+- [HoneyLand Beach Resort](https://arbitrica.com/blog/honeyland-beach-resort-lowest-price.html), Lagos State: around $180 a night, 16% less from Bolivia
+- [3H Villas Boutique Hotel Lekki Phase 1Opens in new window](https://arbitrica.com/blog/3h-villas-boutique-hotel-lekki-phase-1opens-in-new-window-lowest-price.html), Lagos: around $120 a night, 26% less from Malaysia
+- [Green Legacy Resort](https://arbitrica.com/blog/green-legacy-resort-lowest-price.html), Ogun State: around $180 a night, 26% less from Philippines
+- [Senate Hotel Gwari Avenue, Kaduna](https://arbitrica.com/blog/senate-hotel-gwari-avenue-kaduna-lowest-price.html), Kaduna: around $120 a night, 25% less from Indonesia
+- [Hotel de Bently](https://arbitrica.com/blog/hotel-de-bently-lowest-price.html), Abuja: around $180 a night, 27% less from Guatemala
+- [Novatel Hotel](https://arbitrica.com/blog/novatel-hotel-lowest-price.html), Lekki: around $120 a night, 25% less from Kazakhstan
+- [Terraform Hotel](https://arbitrica.com/blog/terraform-hotel-lowest-price.html), Lekki: around $120 a night, 24% less from Australia
+- [Nordic Hotel](https://arbitrica.com/blog/nordic-hotel-lowest-price.html), Abuja: around $120 a night, 19% less from New Zealand
+- [IRIS Hotel Abuja](https://arbitrica.com/blog/iris-hotel-abuja-lowest-price.html), Abuja: around $120 a night, 24% less from Paraguay
+- [Omu Resort Ibeju Lekki](https://arbitrica.com/blog/omu-resort-ibeju-lekki-lowest-price.html), Lagos State: around $180 a night, 25% less from Tanzania
+- [Silk Suites](https://arbitrica.com/blog/silk-suites-lowest-price.html), Jos: around $120 a night, 25% less from Thailand
+- [Legend Hotel Lagos Airport, Curio Collection by Hilton](https://arbitrica.com/blog/legend-hotel-lagos-airport-curio-collection-by-hilton-lowest-price.html), Ikeja: around $180 a night, 19% less from Ghana
+- [Hyatt Regency Lagos Ikeja](https://arbitrica.com/blog/hyatt-regency-lagos-ikeja-lowest-price.html), Lagos: around $180 a night, 16% less from Australia
+- [VirginRose Resorts](https://arbitrica.com/blog/virginrose-resorts-lowest-price.html), Lagos State: around $180 a night, 25% less from Bangladesh

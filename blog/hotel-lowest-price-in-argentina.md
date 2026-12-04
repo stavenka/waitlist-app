@@ -1,4 +1,4 @@
-# Lowest hotel prices in Argentina: 26 popular hotels
+# Lowest hotel prices in Argentina: 29 popular hotels
 
 - [Alvear Palace Hotel](https://arbitrica.com/blog/alvear-palace-hotel-lowest-price.html), Buenos Aires: around $500 a night, 27% less from Ghana
 - [Four Seasons Hotel Buenos Aires](https://arbitrica.com/blog/four-seasons-hotel-buenos-aires-lowest-price.html), Buenos Aires: around $500 a night, 25% less from Romania
@@ -26,3 +26,6 @@
 - [Patios de Cafayate](https://arbitrica.com/blog/patios-de-cafayate-lowest-price.html), Cafayate: around $120 a night, 20% less from Costa Rica
 - [City Center Rosario](https://arbitrica.com/blog/city-center-rosario-lowest-price.html), Rosario: around $120 a night, 27% less from Fiji
 - [Hotel Club Francés Buenos Aires](https://arbitrica.com/blog/hotel-club-frances-buenos-aires-lowest-price.html), Buenos Aires: around $120 a night, 19% less from Nigeria
+- [Hotel NH Tango](https://arbitrica.com/blog/hotel-nh-tango-lowest-price.html), Buenos Aires: around $120 a night, 27% less from South Africa
+- [Ros Tower Hotel](https://arbitrica.com/blog/ros-tower-hotel-lowest-price.html), Rosario: around $120 a night, 26% less from Bangladesh
+- [Piscis Hotel](https://arbitrica.com/blog/piscis-hotel-lowest-price.html), Mendoza Province: around $120 a night, 23% less from Tunisia

@@ -1,4 +1,4 @@
-# Lowest hotel prices in Saudi Arabia: 30 popular hotels
+# Lowest hotel prices in Saudi Arabia: 45 popular hotels
 
 - [Raffles Makkah Palace](https://arbitrica.com/blog/raffles-makkah-palace-lowest-price.html), Makkah: around $500 a night, 22% less from Romania
 - [Fairmont Makkah Clock Royal Tower](https://arbitrica.com/blog/fairmont-makkah-clock-royal-tower-lowest-price.html), Makkah: around $450 a night, 27% less from Colombia
@@ -30,3 +30,18 @@
 - [Waldorf Astoria Jeddah - Qasr Al Sharq](https://arbitrica.com/blog/waldorf-astoria-jeddah-qasr-al-sharq-lowest-price.html), Jeddah: around $450 a night, 24% less from Vietnam
 - [The Ritz-Carlton, Jeddah](https://arbitrica.com/blog/the-ritz-carlton-jeddah-lowest-price.html), Jeddah: around $400 a night, 26% less from Vietnam
 - [Six Senses Southern Dunes, The Red Sea](https://arbitrica.com/blog/six-senses-southern-dunes-the-red-sea-lowest-price.html), Red Sea: around $1,500 a night, 25% less from Egypt
+- [Jeddah Hilton](https://arbitrica.com/blog/jeddah-hilton-lowest-price.html), Jeddah: around $260 a night, 27% less from Ecuador
+- [Hilton Garden Inn Al Khobar King Fahd Causeway](https://arbitrica.com/blog/hilton-garden-inn-al-khobar-king-fahd-causeway-lowest-price.html), Khobar: around $260 a night, 25% less from Argentina
+- [Grand Hyatt The Red Sea](https://arbitrica.com/blog/grand-hyatt-the-red-sea-lowest-price.html), Tabuk Province: around $260 a night, 26% less from Poland
+- [DoubleTree by Hilton Riyadh - Al Muroj Business Gate](https://arbitrica.com/blog/doubletree-by-hilton-riyadh-al-muroj-business-gate-lowest-price.html), Riyadh: around $260 a night, 27% less from Guatemala
+- [Hyatt Regency Riyadh Olaya](https://arbitrica.com/blog/hyatt-regency-riyadh-olaya-lowest-price.html), Riyadh Province: around $260 a night, 26% less from Mexico
+- [Hilton Garden Inn Riyadh Olaya](https://arbitrica.com/blog/hilton-garden-inn-riyadh-olaya-lowest-price.html), Riyadh: around $260 a night, 23% less from Mexico
+- [Hyatt Place Riyadh Al Sulaimania](https://arbitrica.com/blog/hyatt-place-riyadh-al-sulaimania-lowest-price.html), Riyadh: around $260 a night, 19% less from Pakistan
+- [Hampton by Hilton Sharma](https://arbitrica.com/blog/hampton-by-hilton-sharma-lowest-price.html), Sharma: around $100 a night, 16% less from Fiji
+- [Hilton Al Khobar King Fahd Causeway](https://arbitrica.com/blog/hilton-al-khobar-king-fahd-causeway-lowest-price.html), Khobar: around $260 a night, 22% less from Bangladesh
+- [Hampton by Hilton Jeddah Souq7](https://arbitrica.com/blog/hampton-by-hilton-jeddah-souq7-lowest-price.html), Jeddah: around $100 a night, 26% less from Philippines
+- [Hilton Riyadh Olaya](https://arbitrica.com/blog/hilton-riyadh-olaya-lowest-price.html), Riyadh Province: around $260 a night, 27% less from Brazil
+- [Wirgan Al Noor, Tapestry Collection by Hilton](https://arbitrica.com/blog/wirgan-al-noor-tapestry-collection-by-hilton-lowest-price.html): around $260 a night, 25% less from Pakistan
+- [Diyar Ajwa, Tapestry Collection by Hilton](https://arbitrica.com/blog/diyar-ajwa-tapestry-collection-by-hilton-lowest-price.html), Medina: around $260 a night, 23% less from Australia
+- [DoubleTree by Hilton Hotel Dhahran](https://arbitrica.com/blog/doubletree-by-hilton-hotel-dhahran-lowest-price.html), Dhahran: around $260 a night, 27% less from Panama
+- [DoubleTree by Hilton Madinah Gate](https://arbitrica.com/blog/doubletree-by-hilton-madinah-gate-lowest-price.html), Medina: around $260 a night, 24% less from Vietnam

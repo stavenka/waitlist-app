@@ -1,4 +1,4 @@
-# Lowest hotel prices in China: 69 popular hotels
+# Lowest hotel prices in China: 88 popular hotels
 
 - [MGM Macau](https://arbitrica.com/blog/mgm-macau-lowest-price.html), Macau: around $150 a night, 25% less from Guatemala
 - [Sheraton Huzhou Hot Spring Resort](https://arbitrica.com/blog/sheraton-huzhou-hot-spring-resort-lowest-price.html), Huzhou: around $150 a night, 22% less from Dominican Republic
@@ -69,3 +69,22 @@
 - [Crowne Plaza Beijing Wangfujing](https://arbitrica.com/blog/crowne-plaza-beijing-wangfujing-lowest-price.html), Dongcheng: around $150 a night, 19% less from South Africa
 - [Amitabha Hotel](https://arbitrica.com/blog/amitabha-hotel-lowest-price.html), Cangshan: around $100 a night, 20% less from Ecuador
 - [DoubleTree by Hilton Hotel Shanghai - Pudong](https://arbitrica.com/blog/doubletree-by-hilton-hotel-shanghai-pudong-lowest-price.html), Pudong: around $150 a night, 22% less from South Africa
+- [Hotel Guia](https://arbitrica.com/blog/hotel-guia-lowest-price.html), Macau: around $100 a night, 21% less from Costa Rica
+- [Amanyangyun](https://arbitrica.com/blog/amanyangyun-lowest-price.html): around $320 a night, 21% less from South Africa
+- [Xitan Beijing Hotel](https://arbitrica.com/blog/xitan-beijing-hotel-lowest-price.html), Tanzhesi: around $100 a night, 16% less from Guatemala
+- [Mandarin Oriental, Shenzhen](https://arbitrica.com/blog/mandarin-oriental-shenzhen-lowest-price.html), Shenzhen: around $320 a night, 24% less from Colombia
+- [Dorsett Tsuen Wan, Hong Kong](https://arbitrica.com/blog/dorsett-tsuen-wan-hong-kong-lowest-price.html), Hong Kong: around $100 a night, 26% less from Ukraine
+- [Conrad Beijing](https://arbitrica.com/blog/conrad-beijing-lowest-price.html), Beijing: around $320 a night, 22% less from Vietnam
+- [New Era Hotel](https://arbitrica.com/blog/new-era-hotel-lowest-price.html), Kunming: around $100 a night, 24% less from Papua New Guinea
+- [Lijiang Waterfall Hotel](https://arbitrica.com/blog/lijiang-waterfall-hotel-lowest-price.html), Guilin: around $100 a night, 22% less from Dominican Republic
+- [Aman Summer Palace, Beijing](https://arbitrica.com/blog/aman-summer-palace-beijing-lowest-price.html), Haidian: around $320 a night, 26% less from Ukraine
+- [Intercontinental Xishuangbanna Resort](https://arbitrica.com/blog/intercontinental-xishuangbanna-resort-lowest-price.html), Jinghong: around $150 a night, 27% less from Nigeria
+- [The Bulgari Hotel Beijing](https://arbitrica.com/blog/the-bulgari-hotel-beijing-lowest-price.html), Beijing: around $320 a night, 21% less from Malaysia
+- [Grand Hyatt Kunming](https://arbitrica.com/blog/grand-hyatt-kunming-lowest-price.html), Panlong: around $150 a night, 24% less from Morocco
+- [Crowne Plaza Resort Xishuangbanna Parkview by IHG](https://arbitrica.com/blog/crowne-plaza-resort-xishuangbanna-parkview-by-ihg-lowest-price.html), Jinghong: around $150 a night, 27% less from Panama
+- [Hilton Shanghai Hongqiao](https://arbitrica.com/blog/hilton-shanghai-hongqiao-lowest-price.html), Shanghai: around $150 a night, 26% less from Lithuania
+- [Worldhotel Grand Juna](https://arbitrica.com/blog/worldhotel-grand-juna-lowest-price.html), Wuxi: around $150 a night, 25% less from New Zealand
+- [Kunming Kai Wah Plaza Hotel](https://arbitrica.com/blog/kunming-kai-wah-plaza-hotel-lowest-price.html), Kunming: around $100 a night, 26% less from Bolivia
+- [Amanfayun](https://arbitrica.com/blog/amanfayun-lowest-price.html): around $320 a night, 24% less from Panama
+- [Kunming Jinjiang Hotel](https://arbitrica.com/blog/kunming-jinjiang-hotel-lowest-price.html), Kunming: around $100 a night, 27% less from Argentina
+- [Hilton Beijing Capital Airport](https://arbitrica.com/blog/hilton-beijing-capital-airport-lowest-price.html): around $150 a night, 25% less from Bolivia

@@ -1,4 +1,4 @@
-# Lowest hotel prices in Japan: 364 popular hotels
+# Lowest hotel prices in Japan: 574 popular hotels
 
 - [Hotel Gracery Shinjuku](https://arbitrica.com/blog/hotel-gracery-shinjuku-lowest-price.html), Tokyo: around $190 a night, 26% less from Paraguay
 - [Keio Plaza Hotel Tokyo](https://arbitrica.com/blog/keio-plaza-hotel-tokyo-lowest-price.html), Tokyo: around $250 a night, 26% less from Papua New Guinea
@@ -364,3 +364,213 @@
 - [Hotel JAL City Naha](https://arbitrica.com/blog/hotel-jal-city-naha-lowest-price.html), Okinawa: around $150 a night, 25% less from Australia
 - [Richmond Hotel Premier Asakusa International](https://arbitrica.com/blog/richmond-hotel-premier-asakusa-international-lowest-price.html), Taitō-ku: around $150 a night, 25% less from Egypt
 - [Art Hotel Asahikawa](https://arbitrica.com/blog/art-hotel-asahikawa-lowest-price.html), Asahikawa: around $150 a night, 25% less from Fiji
+- [Hotel East 21 Tokyo](https://arbitrica.com/blog/hotel-east-21-tokyo-lowest-price.html), Tōyō: around $150 a night, 27% less from South Africa
+- [ANA Holiday Inn Resort Shinano-omachi Kuroyon](https://arbitrica.com/blog/ana-holiday-inn-resort-shinano-omachi-kuroyon-lowest-price.html), Ōmachi-shi: around $220 a night, 27% less from Bangladesh
+- [Nagoya Flower Hotel](https://arbitrica.com/blog/nagoya-flower-hotel-lowest-price.html), Tsubakchō: around $150 a night, 27% less from Peru
+- [Hotel Kajikaso](https://arbitrica.com/blog/hotel-kajikaso-lowest-price.html), Yumoto: around $150 a night, 26% less from Costa Rica
+- [Urayasu Brighton Hotel Tokyo Bay](https://arbitrica.com/blog/urayasu-brighton-hotel-tokyo-bay-lowest-price.html): around $150 a night, 24% less from Tanzania
+- [Tosei Hotel Cocone Ueno](https://arbitrica.com/blog/tosei-hotel-cocone-ueno-lowest-price.html), Higashi-Ueno: around $150 a night, 21% less from Czechia
+- [Hotel Crescent Asahikawa](https://arbitrica.com/blog/hotel-crescent-asahikawa-lowest-price.html), Asahikawa: around $150 a night, 13% less from Panama
+- [The Strings by InterContinental Tokyo](https://arbitrica.com/blog/the-strings-by-intercontinental-tokyo-lowest-price.html), Kōnan: around $220 a night, 24% less from Ecuador
+- [Hotel New Akao](https://arbitrica.com/blog/hotel-new-akao-lowest-price.html), Atami: around $150 a night, 27% less from Guatemala
+- [Hotel Metropolitan Tokyo Marunouchi](https://arbitrica.com/blog/hotel-metropolitan-tokyo-marunouchi-lowest-price.html), Marunouchi: around $150 a night, 22% less from Panama
+- [Hakodate Danshaku Club Hotel & Resorts](https://arbitrica.com/blog/hakodate-danshaku-club-hotel-resorts-lowest-price.html), Hakodate: around $220 a night, 26% less from Ghana
+- [Osaka International Center Hotel](https://arbitrica.com/blog/osaka-international-center-hotel-lowest-price.html), Tennōji Ward: around $150 a night, 26% less from Vietnam
+- [Hakodate-Onuma Prince Hotel](https://arbitrica.com/blog/hakodate-onuma-prince-hotel-lowest-price.html), Nanae: around $150 a night, 24% less from Malaysia
+- [THE HOTEL YAKUSHIMA OCEAN ＆ FOREST](https://arbitrica.com/blog/the-hotel-yakushima-ocean-forest-lowest-price.html), Yakushima: around $150 a night, 26% less from India
+- [Richmond Hotel Premier Musashikosugi](https://arbitrica.com/blog/richmond-hotel-premier-musashikosugi-lowest-price.html), Nakahara-ku: around $150 a night, 23% less from Poland
+- [Nishitetsu Grand Hotel](https://arbitrica.com/blog/nishitetsu-grand-hotel-lowest-price.html), Daimyō: around $220 a night, 26% less from Romania
+- [Jozankei Hotel](https://arbitrica.com/blog/jozankei-hotel-lowest-price.html), Minami-ku: around $150 a night, 27% less from Ghana
+- [Hotel Kinparo](https://arbitrica.com/blog/hotel-kinparo-lowest-price.html), Toyooka: around $150 a night, 27% less from Argentina
+- [Solaria Nishitetsu Hotel Kyoto Premier Sanjo Kamo-gawa](https://arbitrica.com/blog/solaria-nishitetsu-hotel-kyoto-premier-sanjo-kamo-gawa-lowest-price.html), Nakagyō Ward: around $150 a night, 27% less from Papua New Guinea
+- [Sendai Royal Park Hotel](https://arbitrica.com/blog/sendai-royal-park-hotel-lowest-price.html), Izumi-ku: around $150 a night, 23% less from Papua New Guinea
+- [Courtyard by Marriott Tokyo Ginza Hotel](https://arbitrica.com/blog/courtyard-by-marriott-tokyo-ginza-hotel-lowest-price.html), Chūō: around $220 a night, 23% less from Ecuador
+- [Hokkaido Hotel](https://arbitrica.com/blog/hokkaido-hotel-lowest-price.html): around $150 a night, 26% less from Serbia
+- [Hotel Sunroute Plaza Shinjuku](https://arbitrica.com/blog/hotel-sunroute-plaza-shinjuku-lowest-price.html), Yoyogi: around $150 a night, 27% less from Paraguay
+- [Kyoto Century Hotel](https://arbitrica.com/blog/kyoto-century-hotel-lowest-price.html), Shimogyō-ku: around $150 a night, 19% less from Ghana
+- [Hotel Forza Nagasaki](https://arbitrica.com/blog/hotel-forza-nagasaki-lowest-price.html), Nagasaki: around $150 a night, 24% less from Ghana
+- [Kawasaki Nikko Hotel](https://arbitrica.com/blog/kawasaki-nikko-hotel-lowest-price.html), Nisshin-chō: around $150 a night, 12% less from Czechia
+- [Ark Hotel Royal Fukuoka Tenjin](https://arbitrica.com/blog/ark-hotel-royal-fukuoka-tenjin-lowest-price.html), Tenjin: around $150 a night, 23% less from Thailand
+- [Hotel Fukuracia Osaka Bay](https://arbitrica.com/blog/hotel-fukuracia-osaka-bay-lowest-price.html), Nankō-kita: around $150 a night, 26% less from South Africa
+- [THE TOWER HOTEL NAGOYA](https://arbitrica.com/blog/the-tower-hotel-nagoya-lowest-price.html), Naka-ku: around $150 a night, 27% less from Argentina
+- [Narita Gateway Hotel](https://arbitrica.com/blog/narita-gateway-hotel-lowest-price.html), Narita: around $150 a night, 27% less from Brazil
+- [Four Seasons Hotel Kyoto](https://arbitrica.com/blog/four-seasons-hotel-kyoto-lowest-price.html), Higashiyama-ku: around $480 a night, 22% less from Chile
+- [Comfort Hotel Osaka Shinsaibashi](https://arbitrica.com/blog/comfort-hotel-osaka-shinsaibashi-lowest-price.html), Chūō-ku: around $150 a night, 23% less from Bolivia
+- [Miyako Hotel Gifu Nagaragawa](https://arbitrica.com/blog/miyako-hotel-gifu-nagaragawa-lowest-price.html), Gifu: around $150 a night, 25% less from Peru
+- [Hotel Hotaka](https://arbitrica.com/blog/hotel-hotaka-lowest-price.html), Takayama: around $150 a night, 18% less from Fiji
+- [Daiwa Roynet Hotel Yokohama-Koen](https://arbitrica.com/blog/daiwa-roynet-hotel-yokohama-koen-lowest-price.html), Naka-ku: around $150 a night, 20% less from Ecuador
+- [Grand Hotel New Oji](https://arbitrica.com/blog/grand-hotel-new-oji-lowest-price.html), Tomakomai: around $220 a night, 25% less from Poland
+- [Hotel Emion Kyoto](https://arbitrica.com/blog/hotel-emion-kyoto-lowest-price.html), Shimogyō-ku: around $150 a night, 18% less from Indonesia
+- [Shibuya Stream Hotel](https://arbitrica.com/blog/shibuya-stream-hotel-lowest-price.html), Shibuya: around $150 a night, 27% less from New Zealand
+- [Hotel Monterey Sapporo](https://arbitrica.com/blog/hotel-monterey-sapporo-lowest-price.html), Chūō-ku: around $150 a night, 26% less from Portugal
+- [Mitsui Garden Hotel Nagoya Premier](https://arbitrica.com/blog/mitsui-garden-hotel-nagoya-premier-lowest-price.html): around $150 a night, 24% less from Bolivia
+- [Candeo Hotels Tokyo Roppongi](https://arbitrica.com/blog/candeo-hotels-tokyo-roppongi-lowest-price.html), Roppongi: around $150 a night, 24% less from New Zealand
+- [Hotel Nikko Kanazawa](https://arbitrica.com/blog/hotel-nikko-kanazawa-lowest-price.html), Kanazawa: around $150 a night, 27% less from South Africa
+- [Mitsui Garden Hotel Prana Tokyo Bay](https://arbitrica.com/blog/mitsui-garden-hotel-prana-tokyo-bay-lowest-price.html), Urayasu: around $150 a night, 23% less from Tunisia
+- [Kanazawa Tokyu Hotel](https://arbitrica.com/blog/kanazawa-tokyu-hotel-lowest-price.html), Kōrinbō: around $150 a night, 22% less from New Zealand
+- [Hotel Nikko Osak](https://arbitrica.com/blog/hotel-nikko-osak-lowest-price.html), Chūō-ku: around $150 a night, 24% less from Sri Lanka
+- [The Yokohama Bay Hotel Tokyu](https://arbitrica.com/blog/the-yokohama-bay-hotel-tokyu-lowest-price.html), Minatomirai: around $150 a night, 19% less from Pakistan
+- [Hilton Odawara Resort & Spa](https://arbitrica.com/blog/hilton-odawara-resort-spa-lowest-price.html), Odawara: around $220 a night, 27% less from Paraguay
+- [Castle Plaza](https://arbitrica.com/blog/castle-plaza-lowest-price.html), Nakamura-ku: around $150 a night, 25% less from Argentina
+- [Renaissance Okinawa Resort](https://arbitrica.com/blog/renaissance-okinawa-resort-lowest-price.html), Onna: around $220 a night, 21% less from Egypt
+- [Atami New Fujiya Hotel](https://arbitrica.com/blog/atami-new-fujiya-hotel-lowest-price.html), Atami: around $150 a night, 16% less from Sri Lanka
+- [Ibusuki Iwasaki Hotel](https://arbitrica.com/blog/ibusuki-iwasaki-hotel-lowest-price.html), Jūnichō: around $150 a night, 27% less from Dominican Republic
+- [Shirakabako View Hotel](https://arbitrica.com/blog/shirakabako-view-hotel-lowest-price.html), Tateshina: around $480 a night, 18% less from Paraguay
+- [JR INN Sapporo](https://arbitrica.com/blog/jr-inn-sapporo-lowest-price.html), Chūō-ku: around $150 a night, 18% less from Bolivia
+- [Richmond Hotel Premier Kyoto Ekimae](https://arbitrica.com/blog/richmond-hotel-premier-kyoto-ekimae-lowest-price.html), Shimogyō-ku: around $150 a night, 26% less from Fiji
+- [SAPPORO VIEW HOTEL](https://arbitrica.com/blog/sapporo-view-hotel-lowest-price.html), Chūō-ku: around $480 a night, 25% less from Egypt
+- [Irago Ocean Resort](https://arbitrica.com/blog/irago-ocean-resort-lowest-price.html), Aichi: around $220 a night, 19% less from Dominican Republic
+- [Hotel The Mitsui Kyoto](https://arbitrica.com/blog/hotel-the-mitsui-kyoto-lowest-price.html), Nakagyō Ward: around $150 a night, 27% less from Poland
+- [Mitsui Garden Hotel Ginza-gochome](https://arbitrica.com/blog/mitsui-garden-hotel-ginza-gochome-lowest-price.html), Chūō: around $150 a night, 27% less from Philippines
+- [New Otani Inn Sapporo](https://arbitrica.com/blog/new-otani-inn-sapporo-lowest-price.html), Chūō-ku: around $150 a night, 27% less from Serbia
+- [Rihga Royal Hotel Kyoto](https://arbitrica.com/blog/rihga-royal-hotel-kyoto-lowest-price.html), Shimogyō-ku: around $150 a night, 24% less from Fiji
+- [Shimoda Prince Hotel](https://arbitrica.com/blog/shimoda-prince-hotel-lowest-price.html), Shirahama: around $150 a night, 25% less from Malaysia
+- [Mercure Tokyo Ginza](https://arbitrica.com/blog/mercure-tokyo-ginza-lowest-price.html), Chūō: around $150 a night, 21% less from Costa Rica
+- [Hotel Monterey Sendai](https://arbitrica.com/blog/hotel-monterey-sendai-lowest-price.html): around $150 a night, 11% less from New Zealand
+- [Hotel Grand Arc Hanzomon](https://arbitrica.com/blog/hotel-grand-arc-hanzomon-lowest-price.html), Hayabusachō: around $220 a night, 21% less from Kenya
+- [JR Hotel Clement Uwajima](https://arbitrica.com/blog/jr-hotel-clement-uwajima-lowest-price.html), Uwajima: around $150 a night, 20% less from Panama
+- [Richmond Hotel Premier Tokyo Oshiage](https://arbitrica.com/blog/richmond-hotel-premier-tokyo-oshiage-lowest-price.html), Sumida: around $150 a night, 27% less from Australia
+- [Cross Hotel Kyoto](https://arbitrica.com/blog/cross-hotel-kyoto-lowest-price.html), Nakagyō Ward: around $150 a night, 27% less from Hungary
+- [Hotel Nagoya Garden Palace](https://arbitrica.com/blog/hotel-nagoya-garden-palace-lowest-price.html), Nishiki 3-chōme: around $480 a night, 23% less from Kenya
+- [Hotel Mystays Sapporo Aspen](https://arbitrica.com/blog/hotel-mystays-sapporo-aspen-lowest-price.html), Kita-ku: around $150 a night, 25% less from New Zealand
+- [Nishitetsu Hotel Croom Hakata](https://arbitrica.com/blog/nishitetsu-hotel-croom-hakata-lowest-price.html), Hakata-ku: around $150 a night, 26% less from Serbia
+- [Mitsui Garden Hotel Chiba](https://arbitrica.com/blog/mitsui-garden-hotel-chiba-lowest-price.html), Chūō-ku: around $150 a night, 26% less from Australia
+- [Hoshino Resorts Risonare Kohamajima](https://arbitrica.com/blog/hoshino-resorts-risonare-kohamajima-lowest-price.html), Taketomi: around $220 a night, 24% less from Hungary
+- [Hotel Oriental Express Tokyo Kamata](https://arbitrica.com/blog/hotel-oriental-express-tokyo-kamata-lowest-price.html), Ota: around $150 a night, 27% less from Philippines
+- [Art Hotel Narita](https://arbitrica.com/blog/art-hotel-narita-lowest-price.html), Kosuge: around $150 a night, 27% less from Kazakhstan
+- [Osaka Dai-ichi Hotel](https://arbitrica.com/blog/osaka-dai-ichi-hotel-lowest-price.html), Kita-ku: around $150 a night, 26% less from Czechia
+- [Fruit Park Fujiya Hotel](https://arbitrica.com/blog/fruit-park-fujiya-hotel-lowest-price.html), Yamanashi: around $150 a night, 24% less from Ecuador
+- [Canal City Fukuoka Washington Hotel](https://arbitrica.com/blog/canal-city-fukuoka-washington-hotel-lowest-price.html), Sumiyoshi: around $150 a night, 27% less from Peru
+- [Good Nature Hotel Kyoto](https://arbitrica.com/blog/good-nature-hotel-kyoto-lowest-price.html), Shimogyō-ku: around $150 a night, 24% less from Colombia
+- [Hotel Elsereine Osaka](https://arbitrica.com/blog/hotel-elsereine-osaka-lowest-price.html), Kita-ku: around $150 a night, 25% less from Canada
+- [ANA Crowne Plaza Grand Court Nagoya](https://arbitrica.com/blog/ana-crowne-plaza-grand-court-nagoya-lowest-price.html), Naka-ku: around $220 a night, 27% less from Peru
+- [Hotel Yakushima](https://arbitrica.com/blog/hotel-yakushima-lowest-price.html), Yakushima: around $150 a night, 23% less from New Zealand
+- [Pullman Tokyo Tamachi](https://arbitrica.com/blog/pullman-tokyo-tamachi-lowest-price.html), Shibaura: around $220 a night, 23% less from Argentina
+- [InterContinental Yokohama Pier 8](https://arbitrica.com/blog/intercontinental-yokohama-pier-8-lowest-price.html), Shinkō: around $220 a night, 27% less from Guatemala
+- [Hotel Green Plaza Hakone](https://arbitrica.com/blog/hotel-green-plaza-hakone-lowest-price.html), Sengokuhara: around $150 a night, 27% less from Kazakhstan
+- [Hotel & Resorts Kyoto-Miyazu](https://arbitrica.com/blog/hotel-resorts-kyoto-miyazu-lowest-price.html), Miyazu: around $220 a night, 23% less from Ecuador
+- [Miyako Hotel Yokkaichi](https://arbitrica.com/blog/miyako-hotel-yokkaichi-lowest-price.html), Yokkaichi: around $150 a night, 26% less from New Zealand
+- [Vessel Inn Sakae Ekimae](https://arbitrica.com/blog/vessel-inn-sakae-ekimae-lowest-price.html), Nishiki 3-chōme: around $150 a night, 24% less from Fiji
+- [Art Hotel Ishigakijima](https://arbitrica.com/blog/art-hotel-ishigakijima-lowest-price.html), Ishigaki: around $150 a night, 23% less from Mexico
+- [Minami Sanriku Hotel Kanyo](https://arbitrica.com/blog/minami-sanriku-hotel-kanyo-lowest-price.html), Miyagi: around $150 a night, 27% less from Mexico
+- [PREMIER HOTEL NAKAJIMA PARK SAPPORO](https://arbitrica.com/blog/premier-hotel-nakajima-park-sapporo-lowest-price.html), Chūō-ku: around $150 a night, 19% less from Honduras
+- [Royal Pines Hotel Urawa](https://arbitrica.com/blog/royal-pines-hotel-urawa-lowest-price.html), Nakachō: around $150 a night, 20% less from Chile
+- [Hotel Nikko Kochi Asahi Royal](https://arbitrica.com/blog/hotel-nikko-kochi-asahi-royal-lowest-price.html), Kōchi-shi: around $150 a night, 16% less from New Zealand
+- [Otaru Asari Classe Hotel](https://arbitrica.com/blog/otaru-asari-classe-hotel-lowest-price.html), Otaru: around $150 a night, 24% less from Ecuador
+- [Mitsui Garden Hotel Osaka Premier](https://arbitrica.com/blog/mitsui-garden-hotel-osaka-premier-lowest-price.html), Nakanoshima: around $150 a night, 26% less from Kazakhstan
+- [Hotel Metropolitan Saitama-Shintoshin](https://arbitrica.com/blog/hotel-metropolitan-saitama-shintoshin-lowest-price.html), Chūō-ku: around $150 a night, 17% less from Pakistan
+- [Miyako Resort Shima Bayside Terrace](https://arbitrica.com/blog/miyako-resort-shima-bayside-terrace-lowest-price.html), Agochō-Ugata: around $220 a night, 22% less from Dominican Republic
+- [Matsudaya Hotel](https://arbitrica.com/blog/matsudaya-hotel-lowest-price.html), Yamaguchi: around $150 a night, 23% less from Guatemala
+- [Beppu Kamenoi Hotel](https://arbitrica.com/blog/beppu-kamenoi-hotel-lowest-price.html), Beppu: around $150 a night, 24% less from Colombia
+- [Mitsui Garden Hotel Kanazawa](https://arbitrica.com/blog/mitsui-garden-hotel-kanazawa-lowest-price.html), Kanazawa: around $150 a night, 26% less from Serbia
+- [Kobe PortTower Hotel](https://arbitrica.com/blog/kobe-porttower-hotel-lowest-price.html), Hatobachō: around $150 a night, 27% less from Morocco
+- [Koriyama View Hotel Annex](https://arbitrica.com/blog/koriyama-view-hotel-annex-lowest-price.html), Fukushima: around $480 a night, 23% less from South Africa
+- [Yumoto Fujiya Hotel](https://arbitrica.com/blog/yumoto-fujiya-hotel-lowest-price.html), Yumoto: around $150 a night, 13% less from Panama
+- [Sanco Inn Nagoya Shinkansenguchi ANNEX](https://arbitrica.com/blog/sanco-inn-nagoya-shinkansenguchi-annex-lowest-price.html), Tsubakchō: around $150 a night, 26% less from Ukraine
+- [9 Hotel Hakata](https://arbitrica.com/blog/9-hotel-hakata-lowest-price.html), Reisenmachi: around $150 a night, 17% less from Poland
+- [Hyatt Regency Yokohama](https://arbitrica.com/blog/hyatt-regency-yokohama-lowest-price.html), Yamashitachō: around $220 a night, 21% less from Ecuador
+- [The Royal Park Hotel Iconic Osaka Midosuji](https://arbitrica.com/blog/the-royal-park-hotel-iconic-osaka-midosuji-lowest-price.html), Chūō-ku: around $150 a night, 26% less from Ghana
+- [ANA Crowne Plaza Kumamoto New Sky](https://arbitrica.com/blog/ana-crowne-plaza-kumamoto-new-sky-lowest-price.html), Chūō-ku: around $220 a night, 19% less from New Zealand
+- [Sumiyoshi Ryokan](https://arbitrica.com/blog/sumiyoshi-ryokan-lowest-price.html), Takayama: around $150 a night, 21% less from Papua New Guinea
+- [Toba Seaside Hotel](https://arbitrica.com/blog/toba-seaside-hotel-lowest-price.html), Toba: around $150 a night, 26% less from Papua New Guinea
+- [Shiba Park Hotel](https://arbitrica.com/blog/shiba-park-hotel-lowest-price.html): around $150 a night, 27% less from Fiji
+- [La Vista Hakodate Bay](https://arbitrica.com/blog/la-vista-hakodate-bay-lowest-price.html), Hakodate: around $150 a night, 27% less from Tunisia
+- [Umekoji Potel Kyoto](https://arbitrica.com/blog/umekoji-potel-kyoto-lowest-price.html), Shimogyō-ku: around $150 a night, 27% less from Papua New Guinea
+- [The Naha Terrace](https://arbitrica.com/blog/the-naha-terrace-lowest-price.html), Naha: around $150 a night, 24% less from Fiji
+- [Hakone Suishoen](https://arbitrica.com/blog/hakone-suishoen-lowest-price.html), Kowakudani: around $150 a night, 27% less from Bangladesh
+- [OMO7 Yokohama](https://arbitrica.com/blog/omo7-yokohama-lowest-price.html), Minatochō: around $150 a night, 22% less from Pakistan
+- [Miyako City Tokyo Takanawa](https://arbitrica.com/blog/miyako-city-tokyo-takanawa-lowest-price.html), Minato: around $150 a night, 26% less from Czechia
+- [Miyako City Tsu](https://arbitrica.com/blog/miyako-city-tsu-lowest-price.html), Tsu: around $150 a night, 26% less from Papua New Guinea
+- [NIDOM](https://arbitrica.com/blog/nidom-lowest-price.html), Tomakomai: around $150 a night, 24% less from Lithuania
+- [Hôtel de Maya](https://arbitrica.com/blog/hotel-de-maya-lowest-price.html), Mayasan-chō: around $150 a night, 26% less from Canada
+- [TIAD, Autograph Collection](https://arbitrica.com/blog/tiad-autograph-collection-lowest-price.html), Sakae 5-chōme: around $150 a night, 27% less from Australia
+- [Haimurubushi](https://arbitrica.com/blog/haimurubushi-lowest-price.html), Taketomi: around $150 a night, 27% less from Argentina
+- [Dhawa Yura Kyoto](https://arbitrica.com/blog/dhawa-yura-kyoto-lowest-price.html), Higashiyama-ku: around $150 a night, 26% less from Ecuador
+- [XIV Kyoto Yase Rikyu](https://arbitrica.com/blog/xiv-kyoto-yase-rikyu-lowest-price.html), Sakyō-ku: around $150 a night, 20% less from Papua New Guinea
+- [The Blossom Hibiya](https://arbitrica.com/blog/the-blossom-hibiya-lowest-price.html), Shinbashi: around $150 a night, 25% less from Ghana
+- [Kawazu Sakura no Sato Shibuya](https://arbitrica.com/blog/kawazu-sakura-no-sato-shibuya-lowest-price.html), Kawazu: around $150 a night, 22% less from Malaysia
+- [Iseebisou](https://arbitrica.com/blog/iseebisou-lowest-price.html), Minamikyushu: around $150 a night, 24% less from Tanzania
+- [Ibusuki Hakusuikan](https://arbitrica.com/blog/ibusuki-hakusuikan-lowest-price.html), Higashikata: around $150 a night, 24% less from Morocco
+- [Sun Hatoya](https://arbitrica.com/blog/sun-hatoya-lowest-price.html), Ito: around $150 a night, 18% less from Australia
+- [Sansuikan Kawayu Midoriya](https://arbitrica.com/blog/sansuikan-kawayu-midoriya-lowest-price.html), Tanabe: around $150 a night, 27% less from Tanzania
+- [Hoshinoya Okinawa](https://arbitrica.com/blog/hoshinoya-okinawa-lowest-price.html), Yomitan: around $150 a night, 27% less from Tanzania
+- [Takayama Ouan](https://arbitrica.com/blog/takayama-ouan-lowest-price.html), Takayama: around $150 a night, 24% less from Panama
+- [Suimeikan](https://arbitrica.com/blog/suimeikan-lowest-price.html), Gero: around $150 a night, 19% less from Kenya
+- [Mielparque Hiroshima](https://arbitrica.com/blog/mielparque-hiroshima-lowest-price.html), Motomachi: around $150 a night, 27% less from Morocco
+- [XIV Toba](https://arbitrica.com/blog/xiv-toba-lowest-price.html): around $150 a night, 27% less from Romania
+- [Hoshinoya Tokyo](https://arbitrica.com/blog/hoshinoya-tokyo-lowest-price.html), Ōtemachi: around $150 a night, 25% less from Tunisia
+- [Shirasagiyu Tawaraya](https://arbitrica.com/blog/shirasagiyu-tawaraya-lowest-price.html): around $150 a night, 15% less from Croatia
+- [Laforet Fukiya](https://arbitrica.com/blog/laforet-fukiya-lowest-price.html), Takahashi: around $150 a night, 27% less from Australia
+- [Jyoumon no Yado Manten](https://arbitrica.com/blog/jyoumon-no-yado-manten-lowest-price.html), Yakushima: around $150 a night, 27% less from Papua New Guinea
+- [The Prince Gallery Tokyo Kioicho](https://arbitrica.com/blog/the-prince-gallery-tokyo-kioicho-lowest-price.html), Kioichō: around $150 a night, 27% less from Malaysia
+- [Dormy Inn Express Matsue](https://arbitrica.com/blog/dormy-inn-express-matsue-lowest-price.html), Matsue: around $150 a night, 26% less from Romania
+- [Hilton Garden Inn Kyoto Shijo Karasuma](https://arbitrica.com/blog/hilton-garden-inn-kyoto-shijo-karasuma-lowest-price.html), Shimogyō-ku: around $220 a night, 19% less from Brazil
+- [Hotel Mystays Premier Kanazawa](https://arbitrica.com/blog/hotel-mystays-premier-kanazawa-lowest-price.html), Kanazawa: around $150 a night, 27% less from Morocco
+- [Hotel Dormy Inn Nagasaki Shinchichukagai](https://arbitrica.com/blog/hotel-dormy-inn-nagasaki-shinchichukagai-lowest-price.html), Nagasaki: around $150 a night, 26% less from Portugal
+- [Grand Chariot Hokutoshichisei 135°](https://arbitrica.com/blog/grand-chariot-hokutoshichisei-135-lowest-price.html), Awaji: around $220 a night, 21% less from Brazil
+- [Southern Beach Hotel & Resort](https://arbitrica.com/blog/southern-beach-hotel-resort-lowest-price.html), Itoman: around $220 a night, 27% less from South Africa
+- [KAGANHOTEL](https://arbitrica.com/blog/kaganhotel-lowest-price.html): around $150 a night, 24% less from Paraguay
+- [Hotel Francs](https://arbitrica.com/blog/hotel-francs-lowest-price.html), Mihama-ku: around $150 a night, 26% less from South Africa
+- [Okunoin Hotel Tokugawa](https://arbitrica.com/blog/okunoin-hotel-tokugawa-lowest-price.html), Nikkō-shi: around $150 a night, 23% less from Peru
+- [Nagoya JR Gate Tower Hotel](https://arbitrica.com/blog/nagoya-jr-gate-tower-hotel-lowest-price.html), Nakamura-ku: around $150 a night, 25% less from Mexico
+- [Dormy Inn Kurashiki Natural Hot Spring](https://arbitrica.com/blog/dormy-inn-kurashiki-natural-hot-spring-lowest-price.html), Achi: around $150 a night, 25% less from Lithuania
+- [Ana Holiday Inn Resort Miyazaki](https://arbitrica.com/blog/ana-holiday-inn-resort-miyazaki-lowest-price.html), Aoshima: around $220 a night, 25% less from Mexico
+- [Mitsui Garden Hotel Toyosu Premier](https://arbitrica.com/blog/mitsui-garden-hotel-toyosu-premier-lowest-price.html), Kōtō: around $150 a night, 25% less from Pakistan
+- [Hotel Matsushima Taikanso](https://arbitrica.com/blog/hotel-matsushima-taikanso-lowest-price.html), Matsushima: around $150 a night, 9% less from Australia
+- [Dormy Inn Premium Otaru Natural Hot Spring](https://arbitrica.com/blog/dormy-inn-premium-otaru-natural-hot-spring-lowest-price.html), Inaho: around $150 a night, 20% less from India
+- [Huis Ten Bosch Henn na Hotel Nagasaki](https://arbitrica.com/blog/huis-ten-bosch-henn-na-hotel-nagasaki-lowest-price.html), Sasebo: around $150 a night, 23% less from Bolivia
+- [Hotel Mystays Haneda](https://arbitrica.com/blog/hotel-mystays-haneda-lowest-price.html), Haneda: around $150 a night, 26% less from Colombia
+- [Hotel Mystays Premier Omori](https://arbitrica.com/blog/hotel-mystays-premier-omori-lowest-price.html), Shinagawa: around $150 a night, 23% less from Nigeria
+- [Red Roof Inn Kamata / Haneda Tokyo](https://arbitrica.com/blog/red-roof-inn-kamata-haneda-tokyo-lowest-price.html), Nishi-Kamata: around $90 a night, 27% less from Bolivia
+- [Dormy Inn Premium Kanda](https://arbitrica.com/blog/dormy-inn-premium-kanda-lowest-price.html), Kanda-Sudachō: around $150 a night, 26% less from Argentina
+- [Rembrandt Hotel Ebina](https://arbitrica.com/blog/rembrandt-hotel-ebina-lowest-price.html), Ebina: around $150 a night, 26% less from Poland
+- [Dormy Inn Asahikawa](https://arbitrica.com/blog/dormy-inn-asahikawa-lowest-price.html), Asahikawa: around $150 a night, 25% less from Philippines
+- [Toba International Hotel Shiojitei](https://arbitrica.com/blog/toba-international-hotel-shiojitei-lowest-price.html), Toba: around $150 a night, 27% less from Croatia
+- [Turtle Inn Nikko](https://arbitrica.com/blog/turtle-inn-nikko-lowest-price.html), Nikkō-shi: around $150 a night, 22% less from Chile
+- [Miyajima Seaside Hotel](https://arbitrica.com/blog/miyajima-seaside-hotel-lowest-price.html), Hatsukaichi: around $150 a night, 27% less from Tanzania
+- [Kyoto Tokyu Hotel](https://arbitrica.com/blog/kyoto-tokyu-hotel-lowest-price.html), Shimogyō-ku: around $150 a night, 19% less from Chile
+- [Dormy Inn Higashi Muroran](https://arbitrica.com/blog/dormy-inn-higashi-muroran-lowest-price.html), Muroran: around $150 a night, 23% less from Australia
+- [DoubleTree by Hilton Hotel Naha](https://arbitrica.com/blog/doubletree-by-hilton-hotel-naha-lowest-price.html), Okinawa: around $220 a night, 27% less from Ghana
+- [Hotel Hana-An](https://arbitrica.com/blog/hotel-hana-an-lowest-price.html), Nikkō-shi: around $150 a night, 25% less from Paraguay
+- [Amanemu](https://arbitrica.com/blog/amanemu-lowest-price.html): around $480 a night, 23% less from Costa Rica
+- [Dormy Inn Hiroshima](https://arbitrica.com/blog/dormy-inn-hiroshima-lowest-price.html), Naka-ku: around $150 a night, 19% less from Lithuania
+- [Hotel Miyarikyu](https://arbitrica.com/blog/hotel-miyarikyu-lowest-price.html), Hatsukaichi: around $150 a night, 26% less from Hungary
+- [Aman Kyoto](https://arbitrica.com/blog/aman-kyoto-lowest-price.html), Kita-ku: around $480 a night, 18% less from Kenya
+- [Hotel Mystays Matsuyama](https://arbitrica.com/blog/hotel-mystays-matsuyama-lowest-price.html), Matsuyama: around $150 a night, 27% less from Paraguay
+- [Kamogawa Sea World Hotel](https://arbitrica.com/blog/kamogawa-sea-world-hotel-lowest-price.html), Kamogawa: around $150 a night, 27% less from Paraguay
+- [Hotel Mystays Kanazawa Castle](https://arbitrica.com/blog/hotel-mystays-kanazawa-castle-lowest-price.html), Kanazawa: around $150 a night, 25% less from Vietnam
+- [Hyatt Centric Kanazawa](https://arbitrica.com/blog/hyatt-centric-kanazawa-lowest-price.html), Kanazawa: around $220 a night, 27% less from Kenya
+- [Hotel Route inn Grand Muroran](https://arbitrica.com/blog/hotel-route-inn-grand-muroran-lowest-price.html), Muroran: around $220 a night, 25% less from Honduras
+- [Dormy Inn Kagoshima](https://arbitrica.com/blog/dormy-inn-kagoshima-lowest-price.html), Nishisengoku-chō: around $150 a night, 23% less from Paraguay
+- [Dormy Inn Wakkanai](https://arbitrica.com/blog/dormy-inn-wakkanai-lowest-price.html), Wakkanai: around $150 a night, 26% less from Serbia
+- [Hotel Toukouen](https://arbitrica.com/blog/hotel-toukouen-lowest-price.html), Yonago: around $150 a night, 21% less from Ghana
+- [Terminal Hotel Matsuyama](https://arbitrica.com/blog/terminal-hotel-matsuyama-lowest-price.html), Matsuyama: around $150 a night, 23% less from Colombia
+- [Dormy Inn Premium Sapporo Hot Spring](https://arbitrica.com/blog/dormy-inn-premium-sapporo-hot-spring-lowest-price.html), Chūō-ku: around $150 a night, 25% less from Pakistan
+- [Dormy Inn Premium Nagoya Sakae](https://arbitrica.com/blog/dormy-inn-premium-nagoya-sakae-lowest-price.html), Nishiki 2-chōme: around $150 a night, 24% less from Hungary
+- [Hanahotel Takinoya](https://arbitrica.com/blog/hanahotel-takinoya-lowest-price.html), Yanaizu: around $150 a night, 23% less from Egypt
+- [Dormy Inn Takamatsuchuokoenmae Natural Hot Spring](https://arbitrica.com/blog/dormy-inn-takamatsuchuokoenmae-natural-hot-spring-lowest-price.html), Tenjinmae: around $150 a night, 17% less from Dominican Republic
+- [Dormy Inn Hakata Gion](https://arbitrica.com/blog/dormy-inn-hakata-gion-lowest-price.html), Reisenmachi: around $150 a night, 21% less from Portugal
+- [Dormy Inn Tomakomai](https://arbitrica.com/blog/dormy-inn-tomakomai-lowest-price.html), Tomakomai: around $150 a night, 27% less from Canada
+- [ALPICO Plaza Hotel](https://arbitrica.com/blog/alpico-plaza-hotel-lowest-price.html): around $150 a night, 26% less from Czechia
+- [Hilton Kyoto](https://arbitrica.com/blog/hilton-kyoto-lowest-price.html), Kyoto: around $220 a night, 26% less from Philippines
+- [Minn Haneda Airport](https://arbitrica.com/blog/minn-haneda-airport-lowest-price.html), Haneda: around $150 a night, 16% less from Czechia
+- [Richmond Hotel Kagoshima Tenmonkan](https://arbitrica.com/blog/richmond-hotel-kagoshima-tenmonkan-lowest-price.html): around $150 a night, 26% less from Nigeria
+- [Miyajima Grand Hotel Arimoto](https://arbitrica.com/blog/miyajima-grand-hotel-arimoto-lowest-price.html), Hatsukaichi: around $220 a night, 25% less from Fiji
+- [Dormy Inn Premium Hakata Canal City Mae Natural Hot Spring](https://arbitrica.com/blog/dormy-inn-premium-hakata-canal-city-mae-natural-hot-spring-lowest-price.html), Gionmachi: around $150 a night, 25% less from Fiji
+- [Daiwa Roynet Hotel Kanazawa](https://arbitrica.com/blog/daiwa-roynet-hotel-kanazawa-lowest-price.html), Kanazawa: around $150 a night, 18% less from Kazakhstan
+- [Hotel Hikyounoyu](https://arbitrica.com/blog/hotel-hikyounoyu-lowest-price.html), Miyoshi: around $150 a night, 23% less from Ecuador
+- [Canopy by Hilton Okinawa Miyako Island Resort](https://arbitrica.com/blog/canopy-by-hilton-okinawa-miyako-island-resort-lowest-price.html), Okinawa: around $220 a night, 22% less from Ukraine
+- [Hotel Hokke Club Kagoshima](https://arbitrica.com/blog/hotel-hokke-club-kagoshima-lowest-price.html): around $150 a night, 26% less from Bolivia
+- [Dormy Inn Kanazawa Natural Hot Spring](https://arbitrica.com/blog/dormy-inn-kanazawa-natural-hot-spring-lowest-price.html), Horikawa‐Shimmachi: around $150 a night, 24% less from Indonesia
+- [Sakura Garden Hotel](https://arbitrica.com/blog/sakura-garden-hotel-lowest-price.html), Miyakojima Ward: around $150 a night, 23% less from Serbia
+- [Hotel Vista Ebina](https://arbitrica.com/blog/hotel-vista-ebina-lowest-price.html), Ebina: around $150 a night, 27% less from India
+- [Dormy Inn Izumo](https://arbitrica.com/blog/dormy-inn-izumo-lowest-price.html): around $150 a night, 24% less from Czechia
+- [Center Hotel Narita 2 R51](https://arbitrica.com/blog/center-hotel-narita-2-r51-lowest-price.html), Narita: around $150 a night, 24% less from South Africa
+- [Hilton Nagasaki](https://arbitrica.com/blog/hilton-nagasaki-lowest-price.html), Nagasaki: around $220 a night, 23% less from Canada
+- [Dormy Inn Tokyo Hatchobori](https://arbitrica.com/blog/dormy-inn-tokyo-hatchobori-lowest-price.html), Shinkawa: around $150 a night, 26% less from Ukraine
+- [Hoshino Resorts BEB5 Karuizawa](https://arbitrica.com/blog/hoshino-resorts-beb5-karuizawa-lowest-price.html), Nagakura: around $220 a night, 26% less from New Zealand
+- [Dormy Inn Akihabara](https://arbitrica.com/blog/dormy-inn-akihabara-lowest-price.html), Soto-Kanda: around $150 a night, 20% less from Bolivia
+- [Matsushima Century Hotel](https://arbitrica.com/blog/matsushima-century-hotel-lowest-price.html), Matsushima: around $150 a night, 26% less from South Africa
+- [Super Hotel Lohas JR Nara Eki](https://arbitrica.com/blog/super-hotel-lohas-jr-nara-eki-lowest-price.html), Nara: around $150 a night, 18% less from Australia
+- [Hilton Hiroshima](https://arbitrica.com/blog/hilton-hiroshima-lowest-price.html), Hiroshima: around $220 a night, 24% less from Fiji
+- [Kanazawa Hakuchoro Hotel Sanraku](https://arbitrica.com/blog/kanazawa-hakuchoro-hotel-sanraku-lowest-price.html), Kanazawa: around $150 a night, 25% less from Poland

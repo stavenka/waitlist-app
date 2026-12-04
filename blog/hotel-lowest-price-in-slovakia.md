@@ -1,4 +1,4 @@
-# Lowest hotel prices in Slovakia: 14 popular hotels
+# Lowest hotel prices in Slovakia: 25 popular hotels
 
 - [Grand Hotel Kempinski High Tatras](https://arbitrica.com/blog/grand-hotel-kempinski-high-tatras-lowest-price.html), Štrba: around $380 a night, 25% less from Ukraine
 - [Chata pod Soliskom](https://arbitrica.com/blog/chata-pod-soliskom-lowest-price.html), Štrbské Pleso: around $120 a night, 27% less from Egypt
@@ -14,3 +14,14 @@
 - [Hotel Jelen](https://arbitrica.com/blog/hotel-jelen-lowest-price.html), Hlohovec: around $120 a night, 27% less from Bulgaria
 - [Hotel Bratislava](https://arbitrica.com/blog/hotel-bratislava-lowest-price.html), Bratislava: around $120 a night, 26% less from Chile
 - [Hotel Stefanik](https://arbitrica.com/blog/hotel-stefanik-lowest-price.html), Myjava: around $120 a night, 27% less from Poland
+- [Hotel Toliar](https://arbitrica.com/blog/hotel-toliar-lowest-price.html), Štrba: around $120 a night, 27% less from Kazakhstan
+- [Hotel Magnólia](https://arbitrica.com/blog/hotel-magnolia-lowest-price.html), Piešťany: around $120 a night, 23% less from Philippines
+- [Hotel Elizabeth](https://arbitrica.com/blog/hotel-elizabeth-lowest-price.html), Trenčín: around $120 a night, 27% less from Egypt
+- [Hotel Zochova Chata - Adult Friendly](https://arbitrica.com/blog/hotel-zochova-chata-adult-friendly-lowest-price.html): around $120 a night, 27% less from Romania
+- [Hotel Malina](https://arbitrica.com/blog/hotel-malina-lowest-price.html), Ružomberok: around $120 a night, 25% less from Croatia
+- [Penzión Topky](https://arbitrica.com/blog/penzion-topky-lowest-price.html), Banská Štiavnica: around $120 a night, 27% less from Fiji
+- [Chateau Appony](https://arbitrica.com/blog/chateau-appony-lowest-price.html), Oponice: around $120 a night, 27% less from Indonesia
+- [Villa Sandy](https://arbitrica.com/blog/villa-sandy-lowest-price.html), Košice: around $120 a night, 26% less from Sri Lanka
+- [Fuggerov Dvor](https://arbitrica.com/blog/fuggerov-dvor-lowest-price.html), Selce: around $120 a night, 24% less from Paraguay
+- [Ski & Wellness Residence Družba](https://arbitrica.com/blog/ski-wellness-residence-druzba-lowest-price.html), Demänovská Dolina: around $120 a night, 22% less from Indonesia
+- [Hotel Park](https://arbitrica.com/blog/hotel-park-lowest-price.html), Piešťany: around $120 a night, 24% less from Portugal

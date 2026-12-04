@@ -1,4 +1,4 @@
-# Lowest hotel prices in Qatar: 20 popular hotels
+# Lowest hotel prices in Qatar: 26 popular hotels
 
 - [Mandarin Oriental, Doha](https://arbitrica.com/blog/mandarin-oriental-doha-lowest-price.html), Doha: around $400 a night, 27% less from Mexico
 - [The St. Regis Doha](https://arbitrica.com/blog/the-st-regis-doha-lowest-price.html), Doha: around $300 a night, 17% less from Morocco
@@ -20,3 +20,9 @@
 - [Banana Island Resort Doha by Anantara](https://arbitrica.com/blog/banana-island-resort-doha-by-anantara-lowest-price.html), Doha: around $400 a night, 24% less from Paraguay
 - [Zulal Wellness Resort by Chiva-Som](https://arbitrica.com/blog/zulal-wellness-resort-by-chiva-som-lowest-price.html), Al Ruwais: around $600 a night, 23% less from Malaysia
 - [Rixos Gulf Hotel Doha](https://arbitrica.com/blog/rixos-gulf-hotel-doha-lowest-price.html), Doha: around $200 a night, 24% less from Morocco
+- [Abraj Suites Hotel](https://arbitrica.com/blog/abraj-suites-hotel-lowest-price.html), Doha: around $170 a night, 27% less from Australia
+- [Alwadi Hotel Doha - MGallery](https://arbitrica.com/blog/alwadi-hotel-doha-mgallery-lowest-price.html), Doha: around $170 a night, 27% less from Kenya
+- [Hilton Salwa Beach Resort & Villas](https://arbitrica.com/blog/hilton-salwa-beach-resort-villas-lowest-price.html), Al Rayyan: around $260 a night, 27% less from Papua New Guinea
+- [Maysan Doha, LXR Hotels & Resorts](https://arbitrica.com/blog/maysan-doha-lxr-hotels-resorts-lowest-price.html), Doha: around $260 a night, 20% less from Indonesia
+- [Grand Hyatt Doha Hotel & Villas](https://arbitrica.com/blog/grand-hyatt-doha-hotel-villas-lowest-price.html), Doha: around $260 a night, 21% less from Philippines
+- [The Plaza Doha, LXR Hotels & Resorts](https://arbitrica.com/blog/the-plaza-doha-lxr-hotels-resorts-lowest-price.html), Doha: around $260 a night, 23% less from Colombia

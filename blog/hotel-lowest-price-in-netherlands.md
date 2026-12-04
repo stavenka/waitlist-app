@@ -1,4 +1,4 @@
-# Lowest hotel prices in Netherlands: 56 popular hotels
+# Lowest hotel prices in Netherlands: 100 popular hotels
 
 - [Waldorf Astoria Amsterdam](https://arbitrica.com/blog/waldorf-astoria-amsterdam-lowest-price.html), Amsterdam: around $1,100 a night, 26% less from Ecuador
 - [Hotel Okura Amsterdam](https://arbitrica.com/blog/hotel-okura-amsterdam-lowest-price.html), Amsterdam: around $450 a night, 26% less from Australia
@@ -56,3 +56,47 @@
 - [NH Collection Amsterdam Barbizon Palace](https://arbitrica.com/blog/nh-collection-amsterdam-barbizon-palace-lowest-price.html), Amsterdam: around $580 a night, 20% less from Nigeria
 - [NH Groningen Hotel de Ville](https://arbitrica.com/blog/nh-groningen-hotel-de-ville-lowest-price.html), Groningen: around $270 a night, 26% less from Papua New Guinea
 - [Aruba Marriott Resort & Stellaris Casino](https://arbitrica.com/blog/aruba-marriott-resort-stellaris-casino-lowest-price.html): around $270 a night, 24% less from Canada
+- [Hotel Artemis Amsterdam](https://arbitrica.com/blog/hotel-artemis-amsterdam-lowest-price.html), Amsterdam: around $180 a night, 24% less from Bolivia
+- [Hotel de Bovenste Molen](https://arbitrica.com/blog/hotel-de-bovenste-molen-lowest-price.html), Venlo: around $270 a night, 16% less from Lithuania
+- [Hotel ten Cate](https://arbitrica.com/blog/hotel-ten-cate-lowest-price.html), Emmen: around $180 a night, 25% less from Ghana
+- [Hilton Garden Inn Leiden](https://arbitrica.com/blog/hilton-garden-inn-leiden-lowest-price.html), Leiden: around $270 a night, 26% less from Morocco
+- [Postillion Amersfoort Veluwemeer](https://arbitrica.com/blog/postillion-amersfoort-veluwemeer-lowest-price.html), Putten: around $180 a night, 26% less from Ghana
+- [The Social Hub Maastricht](https://arbitrica.com/blog/the-social-hub-maastricht-lowest-price.html), Maastricht: around $180 a night, 26% less from Egypt
+- [De Beukenhof](https://arbitrica.com/blog/de-beukenhof-lowest-price.html), Oegstgeest: around $180 a night, 25% less from Bolivia
+- [Ernst Sillem Hoeve](https://arbitrica.com/blog/ernst-sillem-hoeve-lowest-price.html), Zeist: around $180 a night, 27% less from Canada
+- [Café Centraal](https://arbitrica.com/blog/cafe-centraal-lowest-price.html), Venlo: around $180 a night, 22% less from Paraguay
+- [The Social Hub Groningen](https://arbitrica.com/blog/the-social-hub-groningen-lowest-price.html), Groningen: around $180 a night, 19% less from Ghana
+- [The Social Hub Amsterdam City](https://arbitrica.com/blog/the-social-hub-amsterdam-city-lowest-price.html), Amsterdam: around $180 a night, 26% less from Tunisia
+- [Dorhout Mees BV](https://arbitrica.com/blog/dorhout-mees-bv-lowest-price.html): around $180 a night, 27% less from Pakistan
+- [The Social Hub The Hague](https://arbitrica.com/blog/the-social-hub-the-hague-lowest-price.html), The Hague: around $180 a night, 20% less from Guatemala
+- [Van der Valk Hotel Ridderkerk](https://arbitrica.com/blog/van-der-valk-hotel-ridderkerk-lowest-price.html), Ridderkerk: around $180 a night, 24% less from Dominican Republic
+- [NH Amersfoort](https://arbitrica.com/blog/nh-amersfoort-lowest-price.html), Amersfoort: around $180 a night, 23% less from Fiji
+- [Van der Valk hotel Arnhem](https://arbitrica.com/blog/van-der-valk-hotel-arnhem-lowest-price.html): around $180 a night, 27% less from Thailand
+- [Hotel Vossius Vondelpark](https://arbitrica.com/blog/hotel-vossius-vondelpark-lowest-price.html), Amsterdam: around $180 a night, 26% less from Croatia
+- [Van der Valk Hotel Veenendaal](https://arbitrica.com/blog/van-der-valk-hotel-veenendaal-lowest-price.html), Veenendaal: around $180 a night, 22% less from Dominican Republic
+- [Grand Hotel Amrâth Amsterdam](https://arbitrica.com/blog/grand-hotel-amrath-amsterdam-lowest-price.html), Amsterdam: around $270 a night, 25% less from Malaysia
+- [Van der Valk Hotel Ara](https://arbitrica.com/blog/van-der-valk-hotel-ara-lowest-price.html), Zwijndrecht: around $180 a night, 25% less from Kenya
+- [Van der Valk Hotel Venlo](https://arbitrica.com/blog/van-der-valk-hotel-venlo-lowest-price.html), Venlo: around $180 a night, 23% less from Egypt
+- [Van der Valk Hotel Nijmegen - Lent](https://arbitrica.com/blog/van-der-valk-hotel-nijmegen-lent-lowest-price.html), Nijmegen: around $180 a night, 26% less from Pakistan
+- [Hyatt Place Amsterdam Airport](https://arbitrica.com/blog/hyatt-place-amsterdam-airport-lowest-price.html), Hoofddorp: around $270 a night, 25% less from Bolivia
+- [Van der Valk Hotel De Bilt Utrecht](https://arbitrica.com/blog/van-der-valk-hotel-de-bilt-utrecht-lowest-price.html), De Bilt: around $270 a night, 23% less from Guatemala
+- [Corendon Village Hotel Amsterdam](https://arbitrica.com/blog/corendon-village-hotel-amsterdam-lowest-price.html), Haarlemmermeer: around $180 a night, 27% less from Bulgaria
+- [Amrâth Berghotel Amersfoort](https://arbitrica.com/blog/amrath-berghotel-amersfoort-lowest-price.html), Amersfoort: around $180 a night, 22% less from Sri Lanka
+- [DoubleTree by Hilton Royal Parc Soestduinen](https://arbitrica.com/blog/doubletree-by-hilton-royal-parc-soestduinen-lowest-price.html), Soest: around $270 a night, 20% less from Panama
+- [Van der Valk Hotel Den Haag Wassenaar](https://arbitrica.com/blog/van-der-valk-hotel-den-haag-wassenaar-lowest-price.html), Wassenaar: around $270 a night, 26% less from Poland
+- [DoubleTree by Hilton Sittard](https://arbitrica.com/blog/doubletree-by-hilton-sittard-lowest-price.html), Sittard: around $270 a night, 15% less from New Zealand
+- [Hyatt Regency Amsterdam](https://arbitrica.com/blog/hyatt-regency-amsterdam-lowest-price.html), Amsterdam: around $270 a night, 25% less from Argentina
+- [Van der Valk Hotel Amersfoort A1](https://arbitrica.com/blog/van-der-valk-hotel-amersfoort-a1-lowest-price.html): around $180 a night, 19% less from Guatemala
+- [Hotel Het Galjoen](https://arbitrica.com/blog/hotel-het-galjoen-lowest-price.html), Dronten: around $180 a night, 27% less from Costa Rica
+- [Van der Valk Hotel Gilze Tilburg](https://arbitrica.com/blog/van-der-valk-hotel-gilze-tilburg-lowest-price.html), Gilze en Rijen: around $180 a night, 20% less from Argentina
+- [Hotel de Tabaksplant](https://arbitrica.com/blog/hotel-de-tabaksplant-lowest-price.html), Amersfoort: around $270 a night, 25% less from Romania
+- [Van der Valk Hotel De Molenhoek - Nijmegen](https://arbitrica.com/blog/van-der-valk-hotel-de-molenhoek-nijmegen-lowest-price.html): around $270 a night, 25% less from Peru
+- [Van der Valk Hotel Hoorn](https://arbitrica.com/blog/van-der-valk-hotel-hoorn-lowest-price.html), Hoorn: around $180 a night, 24% less from Hungary
+- [Van der Valk Hotel Cuijk Nijmegen](https://arbitrica.com/blog/van-der-valk-hotel-cuijk-nijmegen-lowest-price.html), Cuijk: around $180 a night, 27% less from Canada
+- [Hotel Duin & Kruidberg](https://arbitrica.com/blog/hotel-duin-kruidberg-lowest-price.html), Velsen: around $180 a night, 24% less from Kenya
+- [Van der Valk Hotel Zaltbommel](https://arbitrica.com/blog/van-der-valk-hotel-zaltbommel-lowest-price.html), Zaltbommel: around $180 a night, 20% less from Honduras
+- [Van der Valk Hotel Arresthuis](https://arbitrica.com/blog/van-der-valk-hotel-arresthuis-lowest-price.html), Roermond: around $180 a night, 22% less from Vietnam
+- [Luxury Suites Amsterdam](https://arbitrica.com/blog/luxury-suites-amsterdam-lowest-price.html), Amsterdam: around $180 a night, 27% less from New Zealand
+- [Van der Valk Hotel Leusden - Amersfoort](https://arbitrica.com/blog/van-der-valk-hotel-leusden-amersfoort-lowest-price.html), Leusden: around $180 a night, 24% less from Egypt
+- [Van der Valk Hotel Hardegarijp Leeuwarden](https://arbitrica.com/blog/van-der-valk-hotel-hardegarijp-leeuwarden-lowest-price.html), Hurdegaryp: around $180 a night, 23% less from Peru
+- [PLAZA Premium Grand Winston](https://arbitrica.com/blog/plaza-premium-grand-winston-lowest-price.html), Rijswijk: around $270 a night, 19% less from Australia

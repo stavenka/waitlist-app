@@ -1,4 +1,4 @@
-# Lowest hotel prices in Ireland: 31 popular hotels
+# Lowest hotel prices in Ireland: 53 popular hotels
 
 - [The Shelbourne, Autograph Collection](https://arbitrica.com/blog/the-shelbourne-autograph-collection-lowest-price.html), Dublin: around $500 a night, 21% less from Czechia
 - [The Merrion Hotel](https://arbitrica.com/blog/the-merrion-hotel-lowest-price.html), Dublin: around $600 a night, 25% less from Ghana
@@ -31,3 +31,25 @@
 - [Cliff House Hotel](https://arbitrica.com/blog/cliff-house-hotel-lowest-price.html): around $190 a night, 24% less from Tanzania
 - [McSweeney Arms Hotel](https://arbitrica.com/blog/mcsweeney-arms-hotel-lowest-price.html), County Kerry: around $190 a night, 27% less from Poland
 - [Aran Islands Hotel](https://arbitrica.com/blog/aran-islands-hotel-lowest-price.html): around $190 a night, 17% less from Kenya
+- [Abbeyglen Castle Hotel](https://arbitrica.com/blog/abbeyglen-castle-hotel-lowest-price.html), Clifden: around $190 a night, 23% less from Morocco
+- [Clayton Hotel Ballsbridge](https://arbitrica.com/blog/clayton-hotel-ballsbridge-lowest-price.html), Dublin: around $190 a night, 18% less from Panama
+- [Rockhill House Estate](https://arbitrica.com/blog/rockhill-house-estate-lowest-price.html), Letterkenny: around $190 a night, 25% less from Romania
+- [Morehampton Townhouse](https://arbitrica.com/blog/morehampton-townhouse-lowest-price.html), Dublin: around $110 a night, 27% less from Thailand
+- [Conrad Dublin](https://arbitrica.com/blog/conrad-dublin-lowest-price.html), Dublin: around $610 a night, 24% less from Honduras
+- [Lyrath House](https://arbitrica.com/blog/lyrath-house-lowest-price.html), County Kilkenny: around $190 a night, 20% less from Honduras
+- [Sandhouse Hotel](https://arbitrica.com/blog/sandhouse-hotel-lowest-price.html), Rossnowlagh Upper: around $190 a night, 20% less from India
+- [The Mont Hotel](https://arbitrica.com/blog/the-mont-hotel-lowest-price.html), Dublin: around $190 a night, 20% less from Tanzania
+- [Radisson Blu St. Helen's Hotel](https://arbitrica.com/blog/radisson-blu-st-helen-s-hotel-lowest-price.html), Dublin: around $280 a night, 26% less from Hungary
+- [Ard Rí House Hotel](https://arbitrica.com/blog/ard-ri-house-hotel-lowest-price.html), Blackacre: around $190 a night, 24% less from Panama
+- [Clanard Court Hotel](https://arbitrica.com/blog/clanard-court-hotel-lowest-price.html), Gallowshill: around $190 a night, 18% less from Australia
+- [Radisson Blu Royal Hotel, Dublin](https://arbitrica.com/blog/radisson-blu-royal-hotel-dublin-lowest-price.html), Dublin: around $280 a night, 27% less from Argentina
+- [The Morgan Hotel](https://arbitrica.com/blog/the-morgan-hotel-lowest-price.html), Dublin: around $190 a night, 24% less from Philippines
+- [Hilton Dublin Airport](https://arbitrica.com/blog/hilton-dublin-airport-lowest-price.html), Dublin: around $280 a night, 27% less from Bolivia
+- [Coach House Hotel Sligo](https://arbitrica.com/blog/coach-house-hotel-sligo-lowest-price.html), Rathnakelliga: around $190 a night, 23% less from Argentina
+- [Scholars Townhouse Hotel](https://arbitrica.com/blog/scholars-townhouse-hotel-lowest-price.html): around $190 a night, 24% less from Papua New Guinea
+- [Radisson Blu Hotel Dublin Airport](https://arbitrica.com/blog/radisson-blu-hotel-dublin-airport-lowest-price.html), Dublin: around $280 a night, 26% less from Papua New Guinea
+- [Beresford Hotel](https://arbitrica.com/blog/beresford-hotel-lowest-price.html), Dublin: around $190 a night, 15% less from Malaysia
+- [Powerscourt Arms Hotel](https://arbitrica.com/blog/powerscourt-arms-hotel-lowest-price.html), Dublin: around $190 a night, 12% less from Egypt
+- [The Farmer's Kitchen Hotel](https://arbitrica.com/blog/the-farmer-s-kitchen-hotel-lowest-price.html), Drinagh North: around $190 a night, 27% less from Nigeria
+- [The Alex Hotel](https://arbitrica.com/blog/the-alex-hotel-lowest-price.html), Dublin: around $190 a night, 26% less from Ghana
+- [Hampton Hotel](https://arbitrica.com/blog/hampton-hotel-lowest-price.html), Dublin: around $110 a night, 26% less from Dominican Republic

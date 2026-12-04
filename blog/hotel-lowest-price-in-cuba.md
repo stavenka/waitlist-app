@@ -1,4 +1,4 @@
-# Lowest hotel prices in Cuba: 9 popular hotels
+# Lowest hotel prices in Cuba: 19 popular hotels
 
 - [Hotel Nacional de Cuba](https://arbitrica.com/blog/hotel-nacional-de-cuba-lowest-price.html), Havana: around $180 a night, 27% less from Guatemala
 - [Hotel Tryp Habana Libre](https://arbitrica.com/blog/hotel-tryp-habana-libre-lowest-price.html), Havana: around $180 a night, 27% less from Fiji
@@ -9,3 +9,13 @@
 - [Iberostar Selection La Habana](https://arbitrica.com/blog/iberostar-selection-la-habana-lowest-price.html), Havana: around $120 a night, 24% less from Czechia
 - [Meliá Cohiba Hotel](https://arbitrica.com/blog/melia-cohiba-hotel-lowest-price.html), Havana: around $120 a night, 26% less from Ghana
 - [Hotel Deauville](https://arbitrica.com/blog/hotel-deauville-lowest-price.html), Centro Habana: around $180 a night, 23% less from Honduras
+- [Iberostar Origin Bella Vista Varadero](https://arbitrica.com/blog/iberostar-origin-bella-vista-varadero-lowest-price.html), Varadero: around $120 a night, 20% less from Indonesia
+- [Iberostar Selection Ensenachos](https://arbitrica.com/blog/iberostar-selection-ensenachos-lowest-price.html): around $120 a night, 23% less from Serbia
+- [Iberostar Origin Tainos](https://arbitrica.com/blog/iberostar-origin-tainos-lowest-price.html), Varadero: around $120 a night, 27% less from Canada
+- [Iberostar Coral Holguín](https://arbitrica.com/blog/iberostar-coral-holguin-lowest-price.html), Holguin: around $120 a night, 27% less from Pakistan
+- [Iberostar Selection Varadero](https://arbitrica.com/blog/iberostar-selection-varadero-lowest-price.html), Varadero: around $120 a night, 27% less from Costa Rica
+- [Iberostar Marqués de la Torre](https://arbitrica.com/blog/iberostar-marques-de-la-torre-lowest-price.html), Havana: around $120 a night, 22% less from Nigeria
+- [Gran Hotel Manzana Kempinski La Habana](https://arbitrica.com/blog/gran-hotel-manzana-kempinski-la-habana-lowest-price.html), Havana Province: around $380 a night, 24% less from Tanzania
+- [Iberostar Coral Esmeralda](https://arbitrica.com/blog/iberostar-coral-esmeralda-lowest-price.html), Villa Clara Province: around $120 a night, 25% less from Bangladesh
+- [Iberostar Coral Ensenachos](https://arbitrica.com/blog/iberostar-coral-ensenachos-lowest-price.html), Villa Clara Province: around $120 a night, 11% less from Argentina
+- [Iberostar Selection Esmeralda](https://arbitrica.com/blog/iberostar-selection-esmeralda-lowest-price.html), Villa Clara Province: around $120 a night, 20% less from Czechia

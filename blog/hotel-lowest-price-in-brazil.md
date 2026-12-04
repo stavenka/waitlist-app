@@ -1,4 +1,4 @@
-# Lowest hotel prices in Brazil: 35 popular hotels
+# Lowest hotel prices in Brazil: 49 popular hotels
 
 - [Copacabana Palace, A Belmond Hotel](https://arbitrica.com/blog/copacabana-palace-a-belmond-hotel-lowest-price.html), Rio de Janeiro: around $650 a night, 20% less from Panama
 - [Fairmont Rio de Janeiro Copacabana](https://arbitrica.com/blog/fairmont-rio-de-janeiro-copacabana-lowest-price.html), Rio de Janeiro: around $350 a night, 21% less from New Zealand
@@ -35,3 +35,17 @@
 - [Parque do Avestruz resort hotel](https://arbitrica.com/blog/parque-do-avestruz-resort-hotel-lowest-price.html), Esmeraldas: around $150 a night, 26% less from Mexico
 - [Hotel Baiazinha](https://arbitrica.com/blog/hotel-baiazinha-lowest-price.html), Cáceres: around $100 a night, 24% less from Mexico
 - [Ouro Minas Palace Hotel](https://arbitrica.com/blog/ouro-minas-palace-hotel-lowest-price.html), Belo Horizonte: around $320 a night, 24% less from Canada
+- [Hotel Solar do Rosário](https://arbitrica.com/blog/hotel-solar-do-rosario-lowest-price.html), Sede de Ouro Preto: around $100 a night, 24% less from New Zealand
+- [Bahia Othon Palace](https://arbitrica.com/blog/bahia-othon-palace-lowest-price.html), Salvador: around $320 a night, 24% less from Tunisia
+- [Monreale Hotel Resort](https://arbitrica.com/blog/monreale-hotel-resort-lowest-price.html), Poços de Caldas: around $150 a night, 24% less from Philippines
+- [Palace Hotel Poços de Caldas](https://arbitrica.com/blog/palace-hotel-pocos-de-caldas-lowest-price.html), Poços de Caldas: around $320 a night, 19% less from Argentina
+- [Hotel Ca'd'Oro São Paulo](https://arbitrica.com/blog/hotel-ca-d-oro-sao-paulo-lowest-price.html), São Paulo: around $100 a night, 27% less from Poland
+- [Pousada da Marquesa](https://arbitrica.com/blog/pousada-da-marquesa-lowest-price.html), Paraty: around $100 a night, 27% less from Papua New Guinea
+- [Iberostar Selection Praia do Forte](https://arbitrica.com/blog/iberostar-selection-praia-do-forte-lowest-price.html), Bahia: around $100 a night, 27% less from Ghana
+- [Hotel Primavera](https://arbitrica.com/blog/hotel-primavera-lowest-price.html), Laranjal Paulista: around $100 a night, 23% less from Australia
+- [Hotel Pousada do Sol Ubá](https://arbitrica.com/blog/hotel-pousada-do-sol-uba-lowest-price.html), Minas Gerais: around $100 a night, 24% less from South Africa
+- [Hotel Internacional Gravatal](https://arbitrica.com/blog/hotel-internacional-gravatal-lowest-price.html): around $100 a night, 20% less from Hungary
+- [Iberostar Waves Bahia](https://arbitrica.com/blog/iberostar-waves-bahia-lowest-price.html), Bahia: around $100 a night, 27% less from Paraguay
+- [K-Platz Hotel Florianópolis](https://arbitrica.com/blog/k-platz-hotel-florianopolis-lowest-price.html), São José: around $100 a night, 24% less from Chile
+- [Four Seasons Hotel São Paulo at Nações Unidas](https://arbitrica.com/blog/four-seasons-hotel-sao-paulo-at-nacoes-unidas-lowest-price.html), São Paulo: around $320 a night, 22% less from Honduras
+- [Vale Verde Palace Hotel](https://arbitrica.com/blog/vale-verde-palace-hotel-lowest-price.html), Laranjal Paulista: around $320 a night, 26% less from Australia

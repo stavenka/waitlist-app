@@ -1,4 +1,4 @@
-# Lowest hotel prices in Sweden: 50 popular hotels
+# Lowest hotel prices in Sweden: 79 popular hotels
 
 - [Grand Hotel Saltsjöbaden](https://arbitrica.com/blog/grand-hotel-saltsjobaden-lowest-price.html), Nacka: around $240 a night, 25% less from Philippines
 - [Grand Hotel, Jönköping](https://arbitrica.com/blog/grand-hotel-jonkoping-lowest-price.html), Jönköping: around $240 a night, 24% less from Tanzania
@@ -50,3 +50,32 @@
 - [Hotel Kullaberg](https://arbitrica.com/blog/hotel-kullaberg-lowest-price.html), Höganäs: around $160 a night, 27% less from Kenya
 - [Sands hotel](https://arbitrica.com/blog/sands-hotel-lowest-price.html), Värmdö: around $160 a night, 24% less from Morocco
 - [Sandhamn's sailing hotel](https://arbitrica.com/blog/sandhamn-s-sailing-hotel-lowest-price.html), Värmdö: around $160 a night, 21% less from Malaysia
+- [Svartsö Archipelago Hotel and Hostel](https://arbitrica.com/blog/svartso-archipelago-hotel-and-hostel-lowest-price.html), Värmdö: around $100 a night, 26% less from Hungary
+- [Sälens Högfjällshotell](https://arbitrica.com/blog/salens-hogfjallshotell-lowest-price.html), Malung-Sälen: around $160 a night, 26% less from Sri Lanka
+- [Best Western Malmö Arena Hotel](https://arbitrica.com/blog/best-western-malmo-arena-hotel-lowest-price.html), Malmö: around $160 a night, 27% less from Kenya
+- [Utö inn](https://arbitrica.com/blog/uto-inn-lowest-price.html), Haninge: around $160 a night, 25% less from Chile
+- [Quality Hotel 11](https://arbitrica.com/blog/quality-hotel-11-lowest-price.html), Gothenburg: around $160 a night, 27% less from Mexico
+- [Hotel Kung Carl](https://arbitrica.com/blog/hotel-kung-carl-lowest-price.html), Stockholm: around $160 a night, 26% less from Egypt
+- [Grinda Inn](https://arbitrica.com/blog/grinda-inn-lowest-price.html), Värmdö: around $160 a night, 23% less from Bolivia
+- [Scandic Wallin](https://arbitrica.com/blog/scandic-wallin-lowest-price.html), Stockholm: around $160 a night, 27% less from Bangladesh
+- [Arholma Nord](https://arbitrica.com/blog/arholma-nord-lowest-price.html), Norrtälje: around $160 a night, 26% less from Ecuador
+- [Scandic Gothenburg Central](https://arbitrica.com/blog/scandic-gothenburg-central-lowest-price.html), Gothenburg: around $160 a night, 18% less from Dominican Republic
+- [Svedtiljas Lotstornet](https://arbitrica.com/blog/svedtiljas-lotstornet-lowest-price.html), Nynäshamn: around $160 a night, 26% less from Sri Lanka
+- [Tjörns Havspensionat](https://arbitrica.com/blog/tjorns-havspensionat-lowest-price.html), Tjörn: around $100 a night, 16% less from South Africa
+- [Nya Pallas Hotel](https://arbitrica.com/blog/nya-pallas-hotel-lowest-price.html), Falkenberg: around $160 a night, 24% less from Bulgaria
+- [Home Hotel Temperance](https://arbitrica.com/blog/home-hotel-temperance-lowest-price.html), Malmö: around $160 a night, 22% less from Serbia
+- [Hotel Surte](https://arbitrica.com/blog/hotel-surte-lowest-price.html), Ale: around $160 a night, 26% less from Bolivia
+- [Helsingborg Hostel](https://arbitrica.com/blog/helsingborg-hostel-lowest-price.html): around $100 a night, 27% less from Kenya
+- [Stora Hotellet i Fjällbacka](https://arbitrica.com/blog/stora-hotellet-i-fjallbacka-lowest-price.html), Tanum: around $160 a night, 23% less from Tanzania
+- [Story Hotel Riddargatan](https://arbitrica.com/blog/story-hotel-riddargatan-lowest-price.html), Stockholm: around $160 a night, 27% less from Malaysia
+- [Hotell Vänerport](https://arbitrica.com/blog/hotell-vanerport-lowest-price.html): around $160 a night, 25% less from Bolivia
+- [Hyatt Place Gothenburg Central](https://arbitrica.com/blog/hyatt-place-gothenburg-central-lowest-price.html), Gothenburg: around $240 a night, 23% less from Czechia
+- [Vann Spa Hotell & Konferens](https://arbitrica.com/blog/vann-spa-hotell-konferens-lowest-price.html), Västra Götaland: around $240 a night, 27% less from Paraguay
+- [Vox Hotel](https://arbitrica.com/blog/vox-hotel-lowest-price.html): around $160 a night, 22% less from Papua New Guinea
+- [Story Hotel Studio Malmö](https://arbitrica.com/blog/story-hotel-studio-malmo-lowest-price.html), Malmö: around $160 a night, 24% less from Nigeria
+- [Hotel Södra Berget](https://arbitrica.com/blog/hotel-sodra-berget-lowest-price.html), Sundsvall: around $160 a night, 23% less from Fiji
+- [Hotell Briggen I Åhus](https://arbitrica.com/blog/hotell-briggen-i-ahus-lowest-price.html), Kristianstad: around $160 a night, 21% less from Romania
+- [Hotel Birger Jarl](https://arbitrica.com/blog/hotel-birger-jarl-lowest-price.html), Stockholm: around $160 a night, 19% less from Fiji
+- [Grand Hotel Falkenberg](https://arbitrica.com/blog/grand-hotel-falkenberg-lowest-price.html), Falkenberg: around $240 a night, 27% less from Papua New Guinea
+- [Story Hotel Signalfabriken](https://arbitrica.com/blog/story-hotel-signalfabriken-lowest-price.html), Stockholm: around $160 a night, 26% less from South Africa
+- [Elite Hotel Ideon, Lund](https://arbitrica.com/blog/elite-hotel-ideon-lund-lowest-price.html), Lund: around $160 a night, 24% less from Hungary

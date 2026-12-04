@@ -1,4 +1,4 @@
-# Lowest hotel prices in Singapore: 39 popular hotels
+# Lowest hotel prices in Singapore: 57 popular hotels
 
 - [Marina Bay Sands](https://arbitrica.com/blog/marina-bay-sands-lowest-price.html), Singapore: around $700 a night, 26% less from Czechia
 - [Raffles Hotel Singapore](https://arbitrica.com/blog/raffles-hotel-singapore-lowest-price.html), Singapore: around $1,100 a night, 24% less from Australia
@@ -39,3 +39,21 @@
 - [Ibis Singapore on Bencoolen](https://arbitrica.com/blog/ibis-singapore-on-bencoolen-lowest-price.html), Singapore: around $140 a night, 25% less from Peru
 - [Studio M Hotel](https://arbitrica.com/blog/studio-m-hotel-lowest-price.html), Singapore: around $230 a night, 24% less from Bolivia
 - [Sheraton Towers Singapore](https://arbitrica.com/blog/sheraton-towers-singapore-lowest-price.html), Singapore: around $340 a night, 26% less from Tanzania
+- [Hotel 1900](https://arbitrica.com/blog/hotel-1900-lowest-price.html), Singapore: around $230 a night, 20% less from Ukraine
+- [The Keong Saik Hotel](https://arbitrica.com/blog/the-keong-saik-hotel-lowest-price.html), Singapore: around $230 a night, 22% less from Indonesia
+- [Four Seasons Hotel Singapore](https://arbitrica.com/blog/four-seasons-hotel-singapore-lowest-price.html), Singapore: around $740 a night, 26% less from Kazakhstan
+- [Mondrian Singapore Duxton](https://arbitrica.com/blog/mondrian-singapore-duxton-lowest-price.html), Singapore: around $230 a night, 23% less from Peru
+- [Tiny Away Escape](https://arbitrica.com/blog/tiny-away-escape-lowest-price.html), Singapore: around $230 a night, 20% less from Bangladesh
+- [Into the Woods](https://arbitrica.com/blog/into-the-woods-lowest-price.html), Singapore: around $230 a night, 27% less from Argentina
+- [YMCA @ One Orchard](https://arbitrica.com/blog/ymca-one-orchard-lowest-price.html), Singapore: around $230 a night, 26% less from Pakistan
+- [Fragrance Hotel - Oasis](https://arbitrica.com/blog/fragrance-hotel-oasis-lowest-price.html), Singapore: around $230 a night, 25% less from Papua New Guinea
+- [Hotel 1929](https://arbitrica.com/blog/hotel-1929-lowest-price.html), Singapore: around $230 a night, 24% less from Panama
+- [Hotel Nuve Urbane Singapore](https://arbitrica.com/blog/hotel-nuve-urbane-singapore-lowest-price.html), Singapore: around $230 a night, 25% less from Australia
+- [Equarius Hotel](https://arbitrica.com/blog/equarius-hotel-lowest-price.html), Singapore: around $230 a night, 24% less from Fiji
+- [D'Resort @ Downtown East](https://arbitrica.com/blog/d-resort-downtown-east-lowest-price.html), Singapore: around $340 a night, 27% less from Sri Lanka
+- [Fragrance Hotel - Balestier](https://arbitrica.com/blog/fragrance-hotel-balestier-lowest-price.html), Singapore: around $230 a night, 26% less from Australia
+- [Naumi Hotel Singapore](https://arbitrica.com/blog/naumi-hotel-singapore-lowest-price.html), Singapore: around $230 a night, 23% less from Lithuania
+- [Park View Hotel](https://arbitrica.com/blog/park-view-hotel-lowest-price.html), Singapore: around $740 a night, 24% less from Ghana
+- [One Farrer Hotel](https://arbitrica.com/blog/one-farrer-hotel-lowest-price.html), Singapore: around $230 a night, 18% less from Chile
+- [Hilton Garden Inn Singapore Serangoon](https://arbitrica.com/blog/hilton-garden-inn-singapore-serangoon-lowest-price.html), Singapore: around $340 a night, 27% less from New Zealand
+- [The Capitol Kempinski Hotel Singapore](https://arbitrica.com/blog/the-capitol-kempinski-hotel-singapore-lowest-price.html), Singapore: around $740 a night, 27% less from Costa Rica

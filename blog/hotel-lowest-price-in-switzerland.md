@@ -1,4 +1,4 @@
-# Lowest hotel prices in Switzerland: 73 popular hotels
+# Lowest hotel prices in Switzerland: 98 popular hotels
 
 - [Baur au Lac](https://arbitrica.com/blog/baur-au-lac-lowest-price.html), Zurich: around $1,100 a night, 26% less from Bulgaria
 - [The Dolder Grand](https://arbitrica.com/blog/the-dolder-grand-lowest-price.html), Zurich: around $1,000 a night, 24% less from Guatemala
@@ -73,3 +73,28 @@
 - [Rosenlaui Hotel](https://arbitrica.com/blog/rosenlaui-hotel-lowest-price.html), Schattenhalb: around $260 a night, 26% less from Tanzania
 - [Hotel Metropol](https://arbitrica.com/blog/hotel-metropol-lowest-price.html), St. Gallen: around $260 a night, 27% less from Nigeria
 - [Hotel Oberländerhof](https://arbitrica.com/blog/hotel-oberlanderhof-lowest-price.html), Bönigen: around $260 a night, 25% less from Papua New Guinea
+- [Hotel Neu-Schönstatt](https://arbitrica.com/blog/hotel-neu-schonstatt-lowest-price.html), Canton of St. Gallen: around $260 a night, 19% less from Hungary
+- [Hotel Bad Bubendorf](https://arbitrica.com/blog/hotel-bad-bubendorf-lowest-price.html), Bubendorf: around $260 a night, 23% less from Brazil
+- [Hotel Walhalla](https://arbitrica.com/blog/hotel-walhalla-lowest-price.html), St. Gallen: around $260 a night, 23% less from Kazakhstan
+- [Hôtel Lausanne-Palace](https://arbitrica.com/blog/hotel-lausanne-palace-lowest-price.html), Lausanne: around $830 a night, 27% less from Kenya
+- [Sorell Hotel City Weissenstein](https://arbitrica.com/blog/sorell-hotel-city-weissenstein-lowest-price.html), St. Gallen: around $260 a night, 25% less from Romania
+- [Hotel Vadian](https://arbitrica.com/blog/hotel-vadian-lowest-price.html), St. Gallen: around $260 a night, 20% less from Nigeria
+- [Englisberg Castle](https://arbitrica.com/blog/englisberg-castle-lowest-price.html), Ueberstorf: around $260 a night, 27% less from Tunisia
+- [Battista house](https://arbitrica.com/blog/battista-house-lowest-price.html), Bregaglia: around $260 a night, 27% less from Sri Lanka
+- [La Cordée des Alpes](https://arbitrica.com/blog/la-cordee-des-alpes-lowest-price.html), Bagnes: around $260 a night, 27% less from Portugal
+- [Guarda Val](https://arbitrica.com/blog/guarda-val-lowest-price.html), Vaz/Obervaz: around $260 a night, 26% less from Portugal
+- [Tiffany Hôtel](https://arbitrica.com/blog/tiffany-hotel-lowest-price.html), Geneva: around $260 a night, 26% less from New Zealand
+- [Hilton Garden Inn Zurich Limmattal](https://arbitrica.com/blog/hilton-garden-inn-zurich-limmattal-lowest-price.html), Zurich: around $390 a night, 20% less from Ecuador
+- [Hotel Zugertor](https://arbitrica.com/blog/hotel-zugertor-lowest-price.html), Zurich: around $260 a night, 19% less from Brazil
+- [B2 Boutique Hotel + Spa](https://arbitrica.com/blog/b2-boutique-hotel-spa-lowest-price.html), Zurich: around $390 a night, 21% less from Kenya
+- [Hotel Eastside](https://arbitrica.com/blog/hotel-eastside-lowest-price.html), St. Gallen: around $260 a night, 27% less from Lithuania
+- [Hotel Aarauerhof](https://arbitrica.com/blog/hotel-aarauerhof-lowest-price.html), Aarau: around $260 a night, 27% less from Argentina
+- [Hotel Militärkantine](https://arbitrica.com/blog/hotel-militarkantine-lowest-price.html), St. Gallen: around $260 a night, 18% less from Honduras
+- [Me and All Hotel Flims](https://arbitrica.com/blog/me-and-all-hotel-flims-lowest-price.html), Canton of the Grisons: around $260 a night, 27% less from Bangladesh
+- [Hyatt Place Zurich Airport The Circle](https://arbitrica.com/blog/hyatt-place-zurich-airport-the-circle-lowest-price.html), Zurich: around $390 a night, 27% less from Czechia
+- [Romantik Hotel Muottas Muragl](https://arbitrica.com/blog/romantik-hotel-muottas-muragl-lowest-price.html), Samedan: around $260 a night, 26% less from Vietnam
+- [Best Western Mirabeau](https://arbitrica.com/blog/best-western-mirabeau-lowest-price.html), Lausanne: around $260 a night, 25% less from Fiji
+- [Hotel Belvédère](https://arbitrica.com/blog/hotel-belvedere-lowest-price.html), Lauterbrunnen: around $260 a night, 25% less from Poland
+- [Hotel one66](https://arbitrica.com/blog/hotel-one66-lowest-price.html), St. Gallen: around $260 a night, 25% less from Portugal
+- [Hotel Falken](https://arbitrica.com/blog/hotel-falken-lowest-price.html), Lauterbrunnen: around $260 a night, 19% less from Panama
+- [City Garden Hotel](https://arbitrica.com/blog/city-garden-hotel-lowest-price.html), Zurich: around $260 a night, 25% less from Brazil

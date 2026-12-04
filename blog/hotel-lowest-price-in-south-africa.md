@@ -1,4 +1,4 @@
-# Lowest hotel prices in South Africa: 27 popular hotels
+# Lowest hotel prices in South Africa: 37 popular hotels
 
 - [The Silo Hotel](https://arbitrica.com/blog/the-silo-hotel-lowest-price.html), Cape Town: around $1,100 a night, 23% less from Papua New Guinea
 - [One&Only Cape Town](https://arbitrica.com/blog/one-and-only-cape-town-lowest-price.html), Cape Town: around $700 a night, 24% less from Tunisia
@@ -27,3 +27,13 @@
 - [Hilton Sandton](https://arbitrica.com/blog/hilton-sandton-lowest-price.html): around $180 a night, 20% less from Czechia
 - [Pumba Private Game Reserve](https://arbitrica.com/blog/pumba-private-game-reserve-lowest-price.html), Eastern Cape: around $120 a night, 27% less from Tunisia
 - [Dutch Manor Antique Hotel](https://arbitrica.com/blog/dutch-manor-antique-hotel-lowest-price.html), Cape Town: around $120 a night, 21% less from Serbia
+- [Lanzerac Hotel](https://arbitrica.com/blog/lanzerac-hotel-lowest-price.html): around $120 a night, 13% less from Panama
+- [Hilton Durban](https://arbitrica.com/blog/hilton-durban-lowest-price.html): around $180 a night, 25% less from Argentina
+- [DoubleTree by Hilton Cape Town - Upper Eastside](https://arbitrica.com/blog/doubletree-by-hilton-cape-town-upper-eastside-lowest-price.html), Cape Town: around $180 a night, 27% less from India
+- [Eco Park Lodge](https://arbitrica.com/blog/eco-park-lodge-lowest-price.html), Centurion: around $120 a night, 22% less from Egypt
+- [Prana Lodge](https://arbitrica.com/blog/prana-lodge-lowest-price.html), Eastern Cape: around $120 a night, 27% less from Brazil
+- [Canopy by Hilton Cape Town Longkloof](https://arbitrica.com/blog/canopy-by-hilton-cape-town-longkloof-lowest-price.html), Cape Town: around $180 a night, 23% less from Australia
+- [Living Hotel Lion´s Eye](https://arbitrica.com/blog/living-hotel-lion-s-eye-lowest-price.html), Cape Town: around $120 a night, 27% less from New Zealand
+- [Park Hyatt Johannesburg](https://arbitrica.com/blog/park-hyatt-johannesburg-lowest-price.html), Gauteng: around $380 a night, 23% less from Nigeria
+- [Laluka Safari Lodge](https://arbitrica.com/blog/laluka-safari-lodge-lowest-price.html), Limpopo: around $120 a night, 19% less from Ghana
+- [Hyatt Regency Cape Town](https://arbitrica.com/blog/hyatt-regency-cape-town-lowest-price.html), Cape Town: around $180 a night, 24% less from Bolivia

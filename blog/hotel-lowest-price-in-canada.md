@@ -1,4 +1,4 @@
-# Lowest hotel prices in Canada: 79 popular hotels
+# Lowest hotel prices in Canada: 122 popular hotels
 
 - [Fairmont Royal York](https://arbitrica.com/blog/fairmont-royal-york-lowest-price.html), Toronto: around $330 a night, 23% less from Tunisia
 - [Shangri-La Toronto](https://arbitrica.com/blog/shangri-la-toronto-lowest-price.html), Toronto: around $450 a night, 27% less from Egypt
@@ -79,3 +79,46 @@
 - [Hotel Gouverneur Place Dupuis](https://arbitrica.com/blog/hotel-gouverneur-place-dupuis-lowest-price.html): around $180 a night, 21% less from Ghana
 - [Admiral Digby Inn](https://arbitrica.com/blog/admiral-digby-inn-lowest-price.html), Digby: around $180 a night, 27% less from Hungary
 - [Brookstreet Hotel](https://arbitrica.com/blog/brookstreet-hotel-lowest-price.html), Kanata: around $180 a night, 26% less from Argentina
+- [Parkside Hotel & Spa](https://arbitrica.com/blog/parkside-hotel-spa-lowest-price.html), Victoria: around $270 a night, 26% less from India
+- [Hotel Selkirk](https://arbitrica.com/blog/hotel-selkirk-lowest-price.html), Edmonton: around $180 a night, 27% less from Pakistan
+- [Holiday Inn Saskatoon Downtown](https://arbitrica.com/blog/holiday-inn-saskatoon-downtown-lowest-price.html), Saskatoon: around $180 a night, 22% less from Kenya
+- [Hotel Omni Mont-Royal](https://arbitrica.com/blog/hotel-omni-mont-royal-lowest-price.html), Ville-Marie: around $180 a night, 20% less from New Zealand
+- [Blomidon Inn](https://arbitrica.com/blog/blomidon-inn-lowest-price.html), Wolfville: around $180 a night, 25% less from Mexico
+- [Hotel Kenney](https://arbitrica.com/blog/hotel-kenney-lowest-price.html), Ontario: around $180 a night, 25% less from Tanzania
+- [The Listel Hotel](https://arbitrica.com/blog/the-listel-hotel-lowest-price.html): around $180 a night, 26% less from Nigeria
+- [Inn on the Lake](https://arbitrica.com/blog/inn-on-the-lake-lowest-price.html): around $180 a night, 24% less from Colombia
+- [Hotel Newfoundland](https://arbitrica.com/blog/hotel-newfoundland-lowest-price.html): around $180 a night, 23% less from Chile
+- [Auberge du Trésor](https://arbitrica.com/blog/auberge-du-tresor-lowest-price.html), Quebec: around $180 a night, 25% less from Vietnam
+- [The Sutton Place](https://arbitrica.com/blog/the-sutton-place-lowest-price.html), British Columbia: around $180 a night, 25% less from South Africa
+- [Hovey Manor](https://arbitrica.com/blog/hovey-manor-lowest-price.html): around $180 a night, 19% less from Panama
+- [Manoir du lac William](https://arbitrica.com/blog/manoir-du-lac-william-lowest-price.html), Saint-Ferdinand: around $180 a night, 27% less from Chile
+- [Château Albert](https://arbitrica.com/blog/chateau-albert-lowest-price.html), New Bandon Parish: around $180 a night, 27% less from Ghana
+- [Hyatt Place Montréal Centre-Ville](https://arbitrica.com/blog/hyatt-place-montreal-centre-ville-lowest-price.html): around $270 a night, 25% less from Romania
+- [Presidents' Suites](https://arbitrica.com/blog/presidents-suites-lowest-price.html), Temiskaming Shores: around $180 a night, 15% less from Sri Lanka
+- [Shangri-La Vancouver](https://arbitrica.com/blog/shangri-la-vancouver-lowest-price.html), Vancouver: around $580 a night, 25% less from Pakistan
+- [Travelodge Hotel by Wyndham Sudbury](https://arbitrica.com/blog/travelodge-hotel-by-wyndham-sudbury-lowest-price.html), Greater Sudbury: around $110 a night, 25% less from Thailand
+- [Basecamp Resorts Canmore](https://arbitrica.com/blog/basecamp-resorts-canmore-lowest-price.html): around $270 a night, 24% less from Malaysia
+- [Fairmont Waterfront](https://arbitrica.com/blog/fairmont-waterfront-lowest-price.html): around $580 a night, 17% less from New Zealand
+- [St Paul Hotel](https://arbitrica.com/blog/st-paul-hotel-lowest-price.html), Montreal: around $180 a night, 18% less from Sri Lanka
+- [Sheraton Vancouver Airport Hotel](https://arbitrica.com/blog/sheraton-vancouver-airport-hotel-lowest-price.html), Richmond: around $270 a night, 21% less from Bangladesh
+- [Opus Hotel](https://arbitrica.com/blog/opus-hotel-lowest-price.html), Vancouver: around $180 a night, 20% less from Guatemala
+- [Billy Barker Casino Hotel](https://arbitrica.com/blog/billy-barker-casino-hotel-lowest-price.html), Quesnel: around $270 a night, 26% less from Pakistan
+- [Best Western Premier Executive Residency Medicine Hat](https://arbitrica.com/blog/best-western-premier-executive-residency-medicine-hat-lowest-price.html): around $180 a night, 19% less from Ukraine
+- [Sheraton Laval Hotel](https://arbitrica.com/blog/sheraton-laval-hotel-lowest-price.html), Laval: around $270 a night, 20% less from Tunisia
+- [Hampton Inn & Suites by Hilton Windsor](https://arbitrica.com/blog/hampton-inn-suites-by-hilton-windsor-lowest-price.html): around $110 a night, 17% less from Costa Rica
+- [InterContinental Montreal](https://arbitrica.com/blog/intercontinental-montreal-lowest-price.html): around $270 a night, 17% less from Panama
+- [Hotel Le St-Martin Montreal downtown](https://arbitrica.com/blog/hotel-le-st-martin-montreal-downtown-lowest-price.html): around $180 a night, 26% less from Bolivia
+- [Le Westin Montreal](https://arbitrica.com/blog/le-westin-montreal-lowest-price.html): around $270 a night, 16% less from Bulgaria
+- [EXchange Hotel Vancouver](https://arbitrica.com/blog/exchange-hotel-vancouver-lowest-price.html), Vancouver: around $180 a night, 25% less from Hungary
+- [Lonsdale Quay Hotel](https://arbitrica.com/blog/lonsdale-quay-hotel-lowest-price.html), North Vancouver: around $180 a night, 23% less from Kenya
+- [Rocky Mountain Ski Lodge](https://arbitrica.com/blog/rocky-mountain-ski-lodge-lowest-price.html): around $180 a night, 27% less from Argentina
+- [Homewood Suites by Hilton Cambridge-Waterloo, Ontario](https://arbitrica.com/blog/homewood-suites-by-hilton-cambridge-waterloo-ontario-lowest-price.html), Cambridge: around $270 a night, 24% less from Australia
+- [Holiday Inn Express Brampton](https://arbitrica.com/blog/holiday-inn-express-brampton-lowest-price.html): around $110 a night, 27% less from Australia
+- [Maurice Hotel](https://arbitrica.com/blog/maurice-hotel-lowest-price.html), Quebec: around $180 a night, 21% less from New Zealand
+- [Hotel Épik Montréal](https://arbitrica.com/blog/hotel-epik-montreal-lowest-price.html): around $180 a night, 25% less from Serbia
+- [SoHo Hotel Toronto](https://arbitrica.com/blog/soho-hotel-toronto-lowest-price.html), Toronto: around $180 a night, 22% less from Vietnam
+- [Hotel Wolfe Island](https://arbitrica.com/blog/hotel-wolfe-island-lowest-price.html), Frontenac Islands: around $180 a night, 24% less from Nigeria
+- [Hotel Zed Kelowna](https://arbitrica.com/blog/hotel-zed-kelowna-lowest-price.html), British Columbia: around $180 a night, 26% less from Australia
+- [Best Western Mermaid](https://arbitrica.com/blog/best-western-mermaid-lowest-price.html), Yarmouth: around $180 a night, 25% less from India
+- [Fairmont Le Chateau Montebello](https://arbitrica.com/blog/fairmont-le-chateau-montebello-lowest-price.html): around $580 a night, 21% less from Tanzania
+- [The Georgetown Inn](https://arbitrica.com/blog/the-georgetown-inn-lowest-price.html): around $180 a night, 22% less from India

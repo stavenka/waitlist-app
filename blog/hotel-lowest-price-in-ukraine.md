@@ -1,4 +1,4 @@
-# Lowest hotel prices in Ukraine: 16 popular hotels
+# Lowest hotel prices in Ukraine: 22 popular hotels
 
 - [Hotel Ukraine](https://arbitrica.com/blog/hotel-ukraine-lowest-price.html), Kyiv: around $180 a night, 27% less from Peru
 - [Villa Elena Hotel](https://arbitrica.com/blog/villa-elena-hotel-lowest-price.html), Yalta: around $120 a night, 27% less from Chile
@@ -16,3 +16,9 @@
 - [Respect Spa Hotel in Skhidnytsia](https://arbitrica.com/blog/respect-spa-hotel-in-skhidnytsia-lowest-price.html), Skhidnytsia: around $180 a night, 20% less from Lithuania
 - [InterContinental Kyiv](https://arbitrica.com/blog/intercontinental-kyiv-lowest-price.html), Kyiv: around $180 a night, 25% less from India
 - [Rudolfo Hotel](https://arbitrica.com/blog/rudolfo-hotel-lowest-price.html), Lviv: around $120 a night, 25% less from Egypt
+- [Arcadia Hotel](https://arbitrica.com/blog/arcadia-hotel-lowest-price.html), Odesa: around $120 a night, 23% less from Kenya
+- [Morskyi Hotel](https://arbitrica.com/blog/morskyi-hotel-lowest-price.html), Odesa: around $120 a night, 25% less from Argentina
+- [Park Inn by Radisson Kyiv Troyitska](https://arbitrica.com/blog/park-inn-by-radisson-kyiv-troyitska-lowest-price.html), Kyiv: around $120 a night, 23% less from Papua New Guinea
+- [Gagarinn Hotel](https://arbitrica.com/blog/gagarinn-hotel-lowest-price.html), Odesa: around $120 a night, 26% less from Panama
+- [Proholoda Aparthotel](https://arbitrica.com/blog/proholoda-aparthotel-lowest-price.html), Odesa: around $120 a night, 20% less from Chile
+- [Metal worker's Palace of Culture](https://arbitrica.com/blog/metal-worker-s-palace-of-culture-lowest-price.html), Nikopol: around $380 a night, 25% less from Nigeria

@@ -1,4 +1,4 @@
-# Lowest hotel prices in Estonia: 12 popular hotels
+# Lowest hotel prices in Estonia: 14 popular hotels
 
 - [Sokos Hotel Viru](https://arbitrica.com/blog/sokos-hotel-viru-lowest-price.html): around $180 a night, 26% less from Thailand
 - [Swissôtel Tallinn](https://arbitrica.com/blog/swissotel-tallinn-lowest-price.html): around $120 a night, 24% less from Fiji
@@ -12,3 +12,5 @@
 - [GO Hotel Snelli](https://arbitrica.com/blog/go-hotel-snelli-lowest-price.html): around $120 a night, 22% less from Costa Rica
 - [Palace Hotel Tallinn](https://arbitrica.com/blog/palace-hotel-tallinn-lowest-price.html): around $380 a night, 22% less from Dominican Republic
 - [Fra Mare](https://arbitrica.com/blog/fra-mare-lowest-price.html), Haapsalu: around $120 a night, 27% less from Czechia
+- [Schlössle Hotel](https://arbitrica.com/blog/schlossle-hotel-lowest-price.html), Tallinn: around $120 a night, 23% less from Chile
+- [Hampton by Hilton Tallinn](https://arbitrica.com/blog/hampton-by-hilton-tallinn-lowest-price.html), Tallinn: around $70 a night, 19% less from Colombia

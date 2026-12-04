@@ -1,4 +1,4 @@
-# Lowest hotel prices in Morocco: 30 popular hotels
+# Lowest hotel prices in Morocco: 46 popular hotels
 
 - [La Mamounia](https://arbitrica.com/blog/la-mamounia-lowest-price.html), Marrakech: around $900 a night, 17% less from Indonesia
 - [Royal Mansour Marrakech](https://arbitrica.com/blog/royal-mansour-marrakech-lowest-price.html), Marrakech: around $2,000 a night, 23% less from Malaysia
@@ -30,3 +30,19 @@
 - [Dar Ahlam](https://arbitrica.com/blog/dar-ahlam-lowest-price.html), Skoura: around $1,500 a night, 25% less from Thailand
 - [Dar Echchaouen](https://arbitrica.com/blog/dar-echchaouen-lowest-price.html), Chefchaouen: around $100 a night, 23% less from Ukraine
 - [Paradis Plage Resort](https://arbitrica.com/blog/paradis-plage-resort-lowest-price.html), Agadir: around $200 a night, 20% less from New Zealand
+- [Riad Zebrakaro](https://arbitrica.com/blog/riad-zebrakaro-lowest-price.html), Marrakesh: around $110 a night, 24% less from Costa Rica
+- [Riad Azzar](https://arbitrica.com/blog/riad-azzar-lowest-price.html), Marrakesh: around $110 a night, 26% less from Mexico
+- [Hôtel Dunes d'or](https://arbitrica.com/blog/hotel-dunes-d-or-lowest-price.html), Agadir: around $110 a night, 26% less from Poland
+- [Park Hyatt Marrakech](https://arbitrica.com/blog/park-hyatt-marrakech-lowest-price.html), Marrakesh: around $350 a night, 21% less from New Zealand
+- [Hotel Riu Tikida Garden](https://arbitrica.com/blog/hotel-riu-tikida-garden-lowest-price.html), Marrakesh: around $110 a night, 22% less from Australia
+- [Iberostar Waves Club Palmeraie Marrakech](https://arbitrica.com/blog/iberostar-waves-club-palmeraie-marrakech-lowest-price.html), Marrakesh: around $110 a night, 27% less from Sri Lanka
+- [Hyatt Regency Taghazout](https://arbitrica.com/blog/hyatt-regency-taghazout-lowest-price.html), Souss-Massa: around $160 a night, 22% less from Fiji
+- [Iberostar Waves Founty Beach](https://arbitrica.com/blog/iberostar-waves-founty-beach-lowest-price.html), Agadir: around $110 a night, 23% less from Papua New Guinea
+- [Le Diwan Rabat - MGallery by Sofitel](https://arbitrica.com/blog/le-diwan-rabat-mgallery-by-sofitel-lowest-price.html): around $160 a night, 22% less from Tanzania
+- [Sunrise Palace Merzouga](https://arbitrica.com/blog/sunrise-palace-merzouga-lowest-price.html), Drâa-Tafilalet: around $350 a night, 21% less from India
+- [Hotel Riu Tikida Beach](https://arbitrica.com/blog/hotel-riu-tikida-beach-lowest-price.html), Agadir: around $110 a night, 23% less from Pakistan
+- [Hilton Tangier Al Houara Resort & Spa](https://arbitrica.com/blog/hilton-tangier-al-houara-resort-spa-lowest-price.html), Tangier: around $160 a night, 26% less from Poland
+- [Hilton Garden Inn Casablanca Sud](https://arbitrica.com/blog/hilton-garden-inn-casablanca-sud-lowest-price.html), Casablanca: around $160 a night, 22% less from Malaysia
+- [Oudaias hotel](https://arbitrica.com/blog/oudaias-hotel-lowest-price.html), Rabat: around $110 a night, 27% less from Panama
+- [Hotel Riu Tikida Dunas](https://arbitrica.com/blog/hotel-riu-tikida-dunas-lowest-price.html), Agadir: around $110 a night, 27% less from New Zealand
+- [Kasbah d'If Agafay, Hotel Kasbah d'If](https://arbitrica.com/blog/kasbah-d-if-agafay-hotel-kasbah-d-if-lowest-price.html), Agafay Desert: around $110 a night, 24% less from Nigeria
