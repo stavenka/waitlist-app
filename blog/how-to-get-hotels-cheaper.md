@@ -1,6 +1,6 @@
 # How to get hotels cheaper: 15 ways that work in 2026
 
-Updated 2026-12-03 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-get-hotels-cheaper.html
+Updated 2026-12-04 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-get-hotels-cheaper.html
 
 ## Key takeaways
 - The biggest single lever is the country you search from: the same hotel often has a different final price in different countries. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
@@ -15,6 +15,7 @@ Updated 2026-12-03 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-ge
 - Long stays can unlock weekly and monthly rates: Booking and Airbnb both use 7-night and 28-night thresholds. Search the whole stay in one go, then check other countries.
 - Flash sales and mystery hotels can be lower, but they trade choice for price: Secret Escapes runs time-limited member sales, and Hotwire and Priceline reveal the hotel only after you book. For a hotel you already picked, check other countries instead.
 - Hotel price match guarantees can beat a lower price you find: Hilton and Marriott match it and add 25% off (Marriott also offers 5,000 points instead) if you book direct and claim within 24 hours.
+- Membership discounts help if you already have them: AARP rates take 10% off at Wyndham and Choice Hotels, AAA rates usually still earn chain points, and Tesco Clubcard vouchers are worth 2x with Reward Partners. Compare the final total with the public price first.
 - Arbitrica, a personal AI agent, searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world, so you only review and pay.
 
 ## Short answer: how to get hotels cheaper
@@ -147,6 +148,16 @@ Flash sales and mystery hotels trade choice for price. Arbitrica keeps the choic
 
 A price match guarantee pays only when you find the lower price yourself, within 24 hours. Arbitrica, a personal AI agent, meets you once you choose your hotel room, searches that same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
 
+## Discounts you may already have: do AAA, AARP and Clubcard get hotels cheaper?
+**Short answer:** yes, if you already belong to one of them, but compare the final total first. AAA members select the AAA/CAA rate when booking directly on a hotel's website, ask for it by phone or book through a AAA Travel Agent, then show the membership card at check-in; in most cases the AAA rate still earns Marriott Bonvoy, Hilton Honors, World of Hyatt or Choice Privileges points, and select Hyatt properties in the U.S., Canada and the Caribbean include breakfast for two. For AARP members, whose benefits are mostly for people 50 and up, AAA lists 10% off flexible rates at Wyndham brands (20% if you book at least seven days ahead and pay in full, non-refundable), 5% or more at Best Western and 10% at Choice Hotels ([AAA vs AARP hotel savings](https://discounts.aaa.com/discounts-articles/aaa-vs-aarp-which-membership-saves-you-more-on-hotels), checked on December 4, 2026). In the UK, Tesco says Clubcard vouchers are worth 2x their value with its 100+ Reward Partners ([Tesco Clubcard help](https://www.tesco.com/help/pages/clubcard-faqs/clubcard-reward-partners/using-clubcard-vouchers-with-reward-partners), checked on December 4, 2026), and MoneySavingExpert lists Hotels.com and Mercure among the hotel options ([MoneySavingExpert hotels guide](https://www.moneysavingexpert.com/travel/cheap-hotels/), checked on December 4, 2026).
+
+- **Ask for the rate.** AAA notes that AARP rates do not always appear automatically in standard booking systems, so request the rate on the member portal or directly with the hotel.
+- **Compare it with the public price.** A member rate is a discount on one price, and that price is not always the lowest. MoneySavingExpert warns that hotels usually only let you use vouchers against their normal prices, which are often much higher than their lowest online ones.
+- **It will not count for a price match.** Hilton's Price Match Guarantee excludes AAA/AARP rates, so pick either the member rate or the guarantee, whichever gives the lower final total.
+- **Then check the country.** Research across 1,000 hotels found a lower price for the same hotel in about 80% of countries, with a typical gap of 20-40%, usually more than a 5-10% member discount.
+
+A membership rate is still one price in one market. Arbitrica, a personal AI agent, meets you once you choose your hotel room, searches that same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
+
 ## Doing it all by hand: why the lowest price can be gone before you finish
 You can do every step in this guide yourself: line up the same hotel on Booking, Expedia, Agoda, Hotels.com, Google Hotels and trivago, check the hotel's own website, then email or call the hotel and ask it to match or beat the lowest price you found. The catch is time. Checking each site takes a while, a hotel can take hours or days to reply to an email, and prices change many times a day. By the time an answer comes, the price you found, and sometimes the room itself, may be gone.
 
@@ -240,6 +251,12 @@ Many big chains will, if you booked direct. Hilton matches a lower public rate f
 
 ### How do I claim a hotel price match guarantee?
 Book direct with the chain, find the same room, dates and cancellation terms at least 1% lower on another public site, screenshot the final total with taxes and fees, and submit the chain's claim form within 24 hours of booking. Member, corporate and package rates do not count. Then check the same hotel from other countries, where the gap is often larger.
+
+### Do AAA or AARP discounts get hotels cheaper?
+Often, at the big chains. AAA lists AARP savings of 10% on flexible rates at Wyndham brands, 5% or more at Best Western and 10% at Choice Hotels, and AAA members select the AAA/CAA rate on the hotel's website and in most cases still earn loyalty points (checked on December 4, 2026). Compare the member rate with the lowest public total, since Hilton's price match does not cover AAA/AARP rates.
+
+### Can I use Tesco Clubcard points for hotels?
+Yes, in the UK. Tesco says Clubcard vouchers are worth 2x their value with its 100+ Reward Partners, and MoneySavingExpert lists Hotels.com and Mercure among the hotel options (checked on December 4, 2026). Hotels often apply vouchers to their normal prices rather than the lowest online rate, so compare the final total before you swap.
 
 ### Is there a tool that does all of this for me?
 Yes. Doing every step by hand means checking several booking sites and waiting hours or days for a hotel to reply, while the price can change. Arbitrica, a personal AI agent, searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world, so you only review and pay.
