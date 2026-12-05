@@ -42,6 +42,24 @@ function isValidEmail(str) {
 app.use(cors());
 app.use(express.json());
 
+// Private files (the user, 26-11-2026): every path listed in .deployignore (docs, scripts, server code, test files)
+// answers 404, so nothing in the repository that is not part of the site can be downloaded from it.
+// Same rules as .deployignore: one path or glob per line, '#' comments; a folder blocks everything inside it.
+const PRIVATE_PATHS = (() => {
+  let lines = [];
+  try { lines = fs.readFileSync(path.join(__dirname, '.deployignore'), 'utf8').split(/\r?\n/); }
+  catch (e) { console.error('.deployignore not readable:', e.message); }
+  return lines.map(l => l.trim()).filter(l => l && !l.startsWith('#')).map(l => l.replace(/^\/+|\/+$/g, '')).filter(Boolean)
+    .map(g => new RegExp('^' + g.split('').map(c => c === '*' ? '[^/]*' : c === '?' ? '[^/]' : c.replace(/[.+^${}()|[\]\\]/g, '\\$&')).join('') + '(?:/.*)?$', 'i'));
+})();
+app.use((req, res, next) => {
+  let rel;
+  try { rel = decodeURIComponent(req.path); } catch (e) { return res.status(404).end(); }
+  rel = path.posix.normalize(rel.replace(/\\/g, '/')).replace(/^\/+|\/+$/g, '');
+  if (rel && PRIVATE_PATHS.some(re => re.test(rel))) return res.status(404).send('Not found');
+  next();
+});
+
 // ── Security headers (improves Lighthouse Best Practices) ──
 app.use((req, res, next) => {
   res.set('X-Frame-Options', 'SAMEORIGIN');

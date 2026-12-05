@@ -1,0 +1,30 @@
+# Paths here are kept in this repository but arbitrica.com answers 404 for them (server.js reads this file at start-up).
+# One path or glob per line.
+
+# Repository docs and tooling
+AGENTS.md
+CLAUDE.md
+README.md
+.env.example
+.deployignore
+scripts
+
+# Server code and setup notes (never needed by a browser)
+server.js
+package.json
+package-lock.json
+node_modules
+DEPLOY_FOR_OTHER_COMPUTERS.md
+KNOWLEDGE_BASE.md
+GOOGLE_CREDENTIALS_SETUP.md
+SETUP_GOOGLE_SHEETS.md
+SERVE_AT_MYGAMBIT_AI.md
+
+# Test files (Arbitrica_logo_test* stay public: pages show them during the colour test)
+colour-test.js
+colour-test-data.json
+ga-test.js
+# test904.html and hotel-db are the live test page you use at arbitrica.com/test904.html.
+# Uncomment the two lines below to stop publishing them.
+# test904.html
+# hotel-db

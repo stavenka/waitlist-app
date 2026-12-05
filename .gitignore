@@ -1,5 +1,22 @@
-node_modules/
+# Secrets: never commit. Real values live in .env (local) and in Render's Environment settings.
 .env
-waitlist-*-*.json
-google-credentials.json
+.env.*
+!.env.example
+*credentials*.json
 ga-key.json
+*service-account*.json
+waitlist-*-*.json
+*.pem
+*.key
+*.p12
+
+# Dependencies and build output
+node_modules/
+dist/
+build/
+.cache/
+
+# OS / editor files and logs
+.DS_Store
+*.log
+npm-debug.log*
