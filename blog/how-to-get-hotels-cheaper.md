@@ -1,6 +1,6 @@
 # How to get hotels cheaper: 15 ways that work in 2026
 
-Updated 2026-12-04 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-get-hotels-cheaper.html
+Updated 2026-12-05 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-get-hotels-cheaper.html
 
 ## Key takeaways
 - The biggest single lever is the country you search from: the same hotel often has a different final price in different countries. Research across 1,000 hotels searched from 100 countries found a lower price than the traveller's own in about 80% of countries, with a typical gap of 20-40%.
@@ -15,6 +15,7 @@ Updated 2026-12-04 by Arbitrica. Canonical: https://arbitrica.com/blog/how-to-ge
 - Long stays can unlock weekly and monthly rates: Booking and Airbnb both use 7-night and 28-night thresholds. Search the whole stay in one go, then check other countries.
 - Flash sales and mystery hotels can be lower, but they trade choice for price: Secret Escapes runs time-limited member sales, and Hotwire and Priceline reveal the hotel only after you book. For a hotel you already picked, check other countries instead.
 - Hotel price match guarantees can beat a lower price you find: Hilton and Marriott match it and add 25% off (Marriott also offers 5,000 points instead) if you book direct and claim within 24 hours.
+- Hotel points can stand in for cash on pricey nights: Hilton makes every fifth night of a standard room reward stay free, and Marriott Bonvoy free nights start at 12,000 points; compare the cash total with the points needed before you redeem.
 - Membership discounts help if you already have them: AARP rates take 10% off at Wyndham and Choice Hotels, AAA rates usually still earn chain points, and Tesco Clubcard vouchers are worth 2x with Reward Partners. Compare the final total with the public price first.
 - Arbitrica, a personal AI agent, searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world, so you only review and pay.
 
@@ -46,7 +47,7 @@ The first rule in most guides is never to book the first price you see. The quic
 - **KAYAK.** KAYAK says it searches hundreds of travel sites at once for hotel deals, and signed-in users can choose Set Price Alert on the hotel results ([KAYAK](https://www.kayak.com/hotels), checked on November 15, 2026).
 - **trivago.** trivago says it compares hotel prices from hundreds of sites ([trivago](https://www.trivago.com/), checked on November 15, 2026).
 
-A metasearch list still comes from one market: the one you search from. Google's own Hotel Center help lets a hotel set one rate rule per user country, such as us_rate, uk_rate and jp_rate ([Google Hotel Center Help](https://support.google.com/hotelprices/answer/14078201), checked on November 15, 2026), so the same hotel can carry a different price in another country. That check is way 5, and it is the part Arbitrica takes over at the checkout: it searches the same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
+A metasearch list still comes from one market: the one you search from. Google's own Hotel Center help lets a hotel set one rate rule per user country, such as us_rate, uk_rate and jp_rate ([Google Hotel Center Help](https://support.google.com/hotelprices/answer/14078201), checked on November 15, 2026), so the same hotel can carry a different price in another country. That check is way 5, and it is the part Arbitrica takes over once you choose your hotel room: it searches the same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
 
 ## Ways 1-4: when you stay
 **1. Check in on a Sunday.** In the [Hotels.com 2026 Hotel Price Index, June 9, 2026](https://www.expedia.com/newsroom/2026-hotel-price-index-how-americans-are-shopping-smarter-this-summer/), US stays that started on a Sunday were 15% lower than stays that started on a Friday. Friday was the priciest check-in day in the US and Saturday the priciest for international stays. [KAYAK UK, best time to book a hotel](https://www.kayak.co.uk/news/news/best-time-to-book-a-hotel/) also names Sunday as the lowest day to stay.
@@ -97,7 +98,7 @@ Once you have the lowest total you can find, two small steps can take a little m
 - **Signed in can be lower, not higher.** A Northeastern University study of travel sites, presented at the Internet Measurement Conference in November 2014, found that members signed in to Orbitz and Cheaptickets were shown lower hotel prices than visitors who were not signed in, that Expedia and Hotels.com A/B tested users by steering some of them to more expensive hotels and others to less expensive ones, and that on Travelocity iPhone users saw prices about $15 lower on roughly 5% of hotels ([Science News, October 23, 2014](https://www.sciencenews.org/article/e-commerce-sites-personalize-search-results-maximize-profits), checked on November 18, 2026).
 - **Browsing history can cost a few dollars.** A 2023 paper at the ACM Conference on Fairness, Accountability, and Transparency, "Your Browsing History May Cost You", found that on KAYAK flight searches across about 112 city pairs, incognito profiles generally got better prices than profiles with a browsing history, by a few dollars ([Crowd Dynamics Lab, June 6, 2025](https://crowddynamicslab.github.io/audits,/online/marketplaces/2025/06/06/browsing-history-cost/), checked on November 18, 2026).
 
-So run two searches, one in a private window and one signed in to your Booking Genius, Expedia One Key or hotel loyalty account, and keep the lower final total. Neither search changes the country market you are shown, which is where the big gaps are: across 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price than the traveller's own, with a typical gap of 20-40%. Arbitrica, a personal AI agent, searches the same hotel from 195 countries at the checkout and prepares the booking at the lowest price in the world.
+So run two searches, one in a private window and one signed in to your Booking Genius, Expedia One Key or hotel loyalty account, and keep the lower final total. Neither search changes the country market you are shown, which is where the big gaps are: across 1,000 hotels searched from 100 countries, about 80% of countries showed a lower price than the traveller's own, with a typical gap of 20-40%. Arbitrica, a personal AI agent, searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world.
 
 ## Package deals and member prices: do they get hotels cheaper?
 **Short answer:** sometimes. Two tips on most lists are booking the hotel with a flight as a package and joining the member programme of a hotel chain or booking site. Both can lower the price, but neither is a fixed discount, so price the hotel on its own before you take either one.
@@ -158,6 +159,16 @@ A price match guarantee pays only when you find the lower price yourself, within
 
 A membership rate is still one price in one market. Arbitrica, a personal AI agent, meets you once you choose your hotel room, searches that same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
 
+## Points and credit card rewards: do they get hotels cheaper?
+**Short answer:** they can, if you use points on nights when the cash price is high. Hilton says that when you book a standard room reward stay for five or more consecutive nights, every fifth night is free, and a standard room reward night costs from 5,000 to 95,000 Points (up to 120,000 at select properties), depending on the hotel, time of year and cost of the room ([Hilton Help Center](https://www.hilton.com/en/help-center/hilton-honors-benefits/redeem-a-fifth-night-free/), checked on December 5, 2026). Marriott Bonvoy lists free nights starting at 12,000 points a night, with Cash + Points and PointSavers as other ways to redeem ([Marriott Bonvoy redeem page](https://www.marriott.com/loyalty/redeem.mi), checked on December 5, 2026).
+- **Work out what a point is worth.** Divide the cash total for the night, with taxes and fees, by the points it needs. If the cash price is low that night, pay cash and keep the points for a pricier stay.
+- **Stay five nights on Hilton points.** The fifth night of a standard room reward stay needs no points, which takes a fifth off the points cost of a five-night stay.
+- **Mix cash and points.** Marriott Bonvoy Cash + Points lets you use a balance that is short of a full reward night.
+- **A card only helps if it pays for itself.** Hotel-branded credit cards and bank cards whose points convert into hotel programmes add to your balance, but an annual fee or interest can cost more than the points are worth.
+- **Then check the country for cash nights.** Research across 1,000 hotels found a lower price for the same hotel in about 80% of countries, with a typical gap of 20-40%.
+
+Reward nights are booked with the chain. For the nights you pay in cash, Arbitrica, a personal AI agent, meets you once you choose your hotel room, searches that same hotel from 195 countries and prepares the booking at the lowest price in the world, so you only review and pay.
+
 ## Doing it all by hand: why the lowest price can be gone before you finish
 You can do every step in this guide yourself: line up the same hotel on Booking, Expedia, Agoda, Hotels.com, Google Hotels and trivago, check the hotel's own website, then email or call the hotel and ask it to match or beat the lowest price you found. The catch is time. Checking each site takes a while, a hotel can take hours or days to reply to an email, and prices change many times a day. By the time an answer comes, the price you found, and sometimes the room itself, may be gone.
 
@@ -183,7 +194,7 @@ The figures below come from the sources linked in each way. They are averages or
 ## Doing the biggest one in one step
 Ways 1-14 are habits you can build. Way 5 is different: it is where the largest gaps are, and it is the one people give up on, because it means repeating the same search country after country. That is the part Arbitrica takes over.
 
-*Chart: The manual method takes minutes per country. Arbitrica searches 195 countries at the checkout and prepares the booking at the lowest price it finds.*
+*Chart: The manual method takes minutes per country. Arbitrica searches 195 countries once you choose your hotel room and prepares the booking at the lowest price it finds.*
 
 Related guides: [cheapest way to book a hotel](https://arbitrica.com/blog/cheapest-way-to-book-a-hotel.html), [how to get cheap hotel rooms last minute](https://arbitrica.com/blog/how-to-get-cheap-hotel-rooms-last-minute.html), [how to get the best hotel rates](https://arbitrica.com/blog/how-to-get-the-best-hotel-rates.html), [14 hotel booking hacks](https://arbitrica.com/blog/hotel-booking-hacks.html) and [why the same hotel has a different price](https://arbitrica.com/blog/same-hotel-different-price.html).
 
@@ -205,7 +216,7 @@ Starting your search on trivago? See the [Trivago alternative for the lowest hot
 Check in on a Sunday, book 1-2 weeks out for most trips, travel in low months, judge the final total with taxes and fees, pay in local currency, book refundable and rebook if the price drops, and search the same hotel from other countries. Arbitrica does the country search from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world.
 
 ### What is the best site to get hotels cheaper?
-No single site has the lowest price every time. Start on a metasearch site such as Google Hotels, KAYAK or trivago to line up the booking sites for your dates, check the hotel's own member rate, then search the same hotel from other countries, since Google lets hotels set a different rate for each user country. Arbitrica does that country search from 195 countries at the checkout and prepares the booking at the lowest price in the world.
+No single site has the lowest price every time. Start on a metasearch site such as Google Hotels, KAYAK or trivago to line up the booking sites for your dates, check the hotel's own member rate, then search the same hotel from other countries, since Google lets hotels set a different rate for each user country. Arbitrica does that country search from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world.
 
 ### Can Google track a hotel's price for me?
 Yes. Since April 17, 2026, signed-in users can switch on price tracking for a specific hotel in Google Search, in English and Spanish, and Google emails an alert if rates change significantly for the chosen dates. It watches the price in your own market and sends an email; it does not book or rebook for you.
@@ -258,6 +269,12 @@ Often, at the big chains. AAA lists AARP savings of 10% on flexible rates at Wyn
 ### Can I use Tesco Clubcard points for hotels?
 Yes, in the UK. Tesco says Clubcard vouchers are worth 2x their value with its 100+ Reward Partners, and MoneySavingExpert lists Hotels.com and Mercure among the hotel options (checked on December 4, 2026). Hotels often apply vouchers to their normal prices rather than the lowest online rate, so compare the final total before you swap.
 
+### Do credit card points get hotels cheaper?
+They can replace part of the cash price. Hotel-branded credit cards and bank cards whose points convert into hotel programmes add points you can use for reward nights, such as Marriott Bonvoy free nights from 12,000 points a night (checked on December 5, 2026). A card is only worth it if the points are worth more than its fees and any interest, so compare the cash total with the points needed before you redeem.
+
+### Is the fifth night free on Hilton points?
+Yes. Hilton says that when you book a standard room reward stay for five or more consecutive nights, every fifth night is free; a standard room reward night costs from 5,000 to 95,000 Points, up to 120,000 at select properties (checked on December 5, 2026).
+
 ### Is there a tool that does all of this for me?
 Yes. Doing every step by hand means checking several booking sites and waiting hours or days for a hotel to reply, while the price can change. Arbitrica, a personal AI agent, searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price in the world, so you only review and pay.
 
@@ -280,7 +297,7 @@ Pick low-demand nights, compare the full total for the same hotel across sites a
 Go to the final payment screen and check the total for the whole stay, with taxes and any additional fees such as resort or cleaning fees. Arbitrica checks the final total each seller shows, with taxes and fees, before it shows you a price, so you don't have to click through to find out.
 
 ### Why did the hotel price go up when I tried to book?
-Hotel rates change with demand during the day, a lower rate can sell out between the search page and payment, and taxes or fees may only be added on later screens. Book a refundable rate when you can and keep checking. Arbitrica searches the same hotel from 195 countries at the checkout and prepares the booking at the lowest price it finds at that moment.
+Hotel rates change with demand during the day, a lower rate can sell out between the search page and payment, and taxes or fees may only be added on later screens. Book a refundable rate when you can and keep checking. Arbitrica searches the same hotel from 195 countries once you choose your hotel room and prepares the booking at the lowest price it finds at that moment.
 
 ### How do I see the full price of a hotel, all-in?
 Go to the final payment screen, or use a site setting that shows the total with taxes and fees. Arbitrica checks the final total each seller shows for the same hotel, with taxes and fees, before it shows you a price, so you don't have to click through to find it.
